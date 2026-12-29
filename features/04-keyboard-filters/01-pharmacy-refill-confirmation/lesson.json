@@ -1,0 +1,44 @@
+{
+  "title": "Pharmacy refill confirmation",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Listen for Escape anywhere on the refill page",
+      "api": "keydown.esc@document",
+      "regions": [
+        {
+          "name": "keydown-esc-document",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Remember which prescription opened the panel",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "refill_dialog_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-esc-document",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Return focus to the right queue button",
+      "api": "dismiss",
+      "regions": [
+        {
+          "name": "refill_dialog_controller.js#dismiss",
+          "role": "primary"
+        },
+        {
+          "name": "refill_dialog_controller.js#currenttarget",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -30,6 +30,8 @@ export default class extends Controller {
     this.writeHash()
   }
 
+  // region: connect
+  // focus: connect
   connect() {
     const params = new URLSearchParams(location.hash.slice(1))
     const route = params.get("route") || this.routeValue
@@ -39,6 +41,7 @@ export default class extends Controller {
     const crossing = night ? "night crossing" : "day crossing"
     this.summaryTarget.textContent = `Restored from the hash: ${name}, draft ${draft} ft, ${crossing}.`
   }
+  // endregion: connect
 
   writeHash() {
     const params = new URLSearchParams()

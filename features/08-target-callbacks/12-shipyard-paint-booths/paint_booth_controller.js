@@ -22,22 +22,33 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: hulltargetconnected
+  // focus: hullTargetConnected
   hullTargetConnected(hull) {
     this.chalk.push(hull.dataset.hullName)
     this.gallons += Number(hull.dataset.gallons)
     this.render()
   }
+  // endregion: hulltargetconnected
 
+  // region: hulltargetdisconnected
+  // focus: hullTargetDisconnected
   hullTargetDisconnected(hull) {
     this.chalk = this.chalk.filter((name) => name !== hull.dataset.hullName)
     this.gallons -= Number(hull.dataset.gallons)
     this.render()
   }
+  // endregion: hulltargetdisconnected
 
+  // region: setattribute
+  // focus: setAttribute
   openBooth() {
     this.element.querySelector("[data-paint-bay]").setAttribute("data-controller", "paint-booth")
   }
+  // endregion: setattribute
 
+  // region: element-append
+  // focus: append(june)
   rollJune() {
     const bay = this.element.querySelector("[data-paint-bay]")
     if (!bay.matches("[data-controller~='paint-booth']")) return
@@ -45,6 +56,7 @@ export default class extends Controller {
     if (!june) return
     bay.querySelector("[data-hull-list]").append(june)
   }
+  // endregion: element-append
 
   readSlip() {
     const names = this.hullTargets.map((hull) => hull.dataset.hullName)

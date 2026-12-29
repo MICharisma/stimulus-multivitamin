@@ -59,11 +59,14 @@
       <section class="scenario" data-controller="trail-kitchen">
         <h2>Cedar Loop crew · Dinner</h2>
         <div class="preset-row">
+          <!-- region: data-param -->
+          <!-- focus: ingredients-param -->
           <button type="button" data-action="trail-kitchen#loadBatch"
                   data-trail-kitchen-meal-name-param="Chili night"
                   data-trail-kitchen-ingredients-param='["kidney beans","tomato","cumin"]'
                   data-trail-kitchen-nutrition-param='{"calories":420,"serve_count":8}'
                   data-trail-kitchen-allergens-param='["gluten"]'>
+          <!-- endregion: data-param -->
             Load chili night
           </button>
           <button type="button" data-action="trail-kitchen#loadBatch"

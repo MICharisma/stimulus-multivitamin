@@ -1,0 +1,58 @@
+{
+  "title": "Turn Point foghorn",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give the horn several sounding tokens",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Expose the second argument’s role as a force flag",
+      "api": "classList.toggle",
+      "regions": [
+        {
+          "name": "foghorn_key_controller.js#classlist-toggle",
+          "role": "primary"
+        },
+        {
+          "name": "data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Toggle each token individually instead",
+      "api": "classList.toggle",
+      "regions": [
+        {
+          "name": "foghorn_key_controller.js#classlist-toggle-3",
+          "role": "primary"
+        },
+        {
+          "name": "foghorn_key_controller.js#classlist-toggle",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check which parts of the signal remain",
+      "api": "soundingClasses",
+      "regions": [
+        {
+          "name": "foghorn_key_controller.js#soundingclasses",
+          "role": "primary"
+        },
+        {
+          "name": "foghorn_key_controller.js#classlist-toggle-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

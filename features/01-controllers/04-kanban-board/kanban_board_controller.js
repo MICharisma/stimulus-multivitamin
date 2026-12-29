@@ -16,6 +16,8 @@ export default class extends Controller {
     this.refresh()
   }
 
+  // region: params
+  // focus: params: { offset }
   moveCard({ currentTarget, params: { offset } }) {
     const card = this.cardContaining(currentTarget)
     const columnIndex = this.columnTargets.indexOf(this.columnContaining(card))
@@ -23,6 +25,7 @@ export default class extends Controller {
     if (!destinationColumn) return
 
     this.columnControllerFor(destinationColumn).acceptCard(card)
+  // endregion: params
     this.refresh()
   }
 

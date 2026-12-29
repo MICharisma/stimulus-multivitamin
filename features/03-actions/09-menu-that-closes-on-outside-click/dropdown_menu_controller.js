@@ -60,9 +60,12 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: target
+  // focus: this.contains(target)
   closeIfOutside({ target }) {
     if (this.isOpen && !this.contains(target)) this.close()
   }
+  // endregion: target
 
   closeIfFocusLeft({ target }) {
     if (this.isOpen && !this.contains(target)) this.close()
@@ -92,9 +95,12 @@ export default class extends Controller {
 
   // A submenu's opener sits outside its element, and the opener's click
   // reaches this menu's click@document action right after openSubmenu().
+  // region: contains
+  // focus: opener?.contains
   contains(target) {
     return this.element.contains(target) || Boolean(this.opener?.contains(target))
   }
+  // endregion: contains
 
   submenuOpenedBy(submenuOpener) {
     const submenuElement = document.getElementById(submenuOpener.getAttribute("aria-controls")).closest('[data-controller~="dropdown-menu"]')

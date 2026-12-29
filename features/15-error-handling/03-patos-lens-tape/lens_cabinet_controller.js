@@ -17,7 +17,10 @@ export default class extends Controller {
 
   breakPrism() {
     this.benchTarget.textContent = "Prism cracked on the bench."
+    // region: throw-2
+    // focus: throw
     throw new Error("prism cracked")
+    // endregion: throw-2
   }
 
   stampBench() {

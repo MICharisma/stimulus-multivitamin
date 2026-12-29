@@ -17,25 +17,34 @@ export default class extends Controller {
   }
 
   showDepartment(event) {
+    // region: piecetargets
+    // focus: pieceTargets
     const department = event.currentTarget.dataset.department
     this.pieceTargets.forEach((piece) => {
       const matches = department === "all" || piece.dataset.department === department
       piece.hidden = !matches
     })
+    // endregion: piecetargets
     this.describe(department)
   }
 
+  // region: piecetargets-3
+  // focus: input
   pullChecked() {
     const names = this.pieceTargets
       .filter((piece) => piece.querySelector("input").checked)
       .map((piece) => piece.dataset.pieceName)
     this.statusTarget.textContent = names.length ? `Pulling ${names.join(", ")}.` : "Nothing checked."
   }
+  // endregion: piecetargets-3
 
+  // region: array-filter
+  // focus: pieceTargets.filter
   describe(department) {
     const pieces = this.pieceTargets.filter((piece) => department === "all" || piece.dataset.department === department)
     const names = pieces.map((piece) => piece.dataset.pieceName)
     const label = department === "all" ? "All pieces, including covered ones" : "Showing"
     this.statusTarget.textContent = `${label}: ${names.join(", ")}. First piece on the page: ${this.pieceTarget.dataset.pieceName}. Pieces in the list: ${this.pieceTargets.length}.`
+  // endregion: array-filter
   }
 }

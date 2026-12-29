@@ -15,7 +15,10 @@ const INCOMING_ACCESSION = "NSGC-4410"
 
 export default class extends Controller {
   static targets = ["trayName", "reading"]
+  // region: array
+  // focus: Array
   static values = { accessions: Array }
+  // endregion: array
 
   connect() {
     this.render("Opened the tray.")
@@ -23,14 +26,20 @@ export default class extends Controller {
 
   pushWithoutRecording() {
     const before = rawAttribute(this, "accessions")
+    // region: array-push
+    // focus: accessionsValue.push
     this.accessionsValue.push(INCOMING_ACCESSION)
+    // endregion: array-push
     const unchanged = rawAttribute(this, "accessions") === before
     this.render(unchanged ? "The push left the attribute unchanged." : "The push changed the attribute.")
   }
 
   recordAccession() {
+    // region: set
+    // focus: accessionsValue =
     const drawer = new Set(this.accessionsValue).add(INCOMING_ACCESSION)
     this.accessionsValue = [...drawer]
+    // endregion: set
     this.render(`Recorded ${INCOMING_ACCESSION}.`)
   }
 

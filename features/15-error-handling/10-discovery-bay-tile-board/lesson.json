@@ -1,0 +1,68 @@
+{
+  "title": "Discovery Bay tile board",
+  "source": "bay_tile_controller.js",
+  "steps": [
+    {
+      "label": "Start with a failed sensor",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "throw",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Send the message back to the controller that failed",
+      "api": "Application.handleError",
+      "regions": [
+        {
+          "name": "index.html#application-handleerror",
+          "role": "primary"
+        },
+        {
+          "name": "throw",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show the offline tile and its fallback",
+      "api": "faultValueChanged",
+      "regions": [
+        {
+          "name": "faultvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#application-handleerror",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Feed a caught fault through the same state",
+      "api": "catch",
+      "regions": [
+        {
+          "name": "catch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Clear the fallback on retry",
+      "api": "faultValue",
+      "regions": [
+        {
+          "name": "faultvalue",
+          "role": "primary"
+        },
+        {
+          "name": "catch",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

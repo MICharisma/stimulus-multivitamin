@@ -1,0 +1,72 @@
+{
+  "title": "Lock gauge house",
+  "source": "gauge_controller.js",
+  "steps": [
+    {
+      "label": "Define the gauge’s house zero",
+      "api": "static values",
+      "regions": [
+        {
+          "name": "static-values",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Define the gauge house’s zero",
+      "api": "static values",
+      "regions": [
+        {
+          "name": "gauge_house_controller.js#static-values-2",
+          "role": "primary"
+        },
+        {
+          "name": "static-values",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Resolve the two names to the same attribute",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "index.html#data-value",
+          "role": "primary"
+        },
+        {
+          "name": "gauge_house_controller.js#static-values-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Reset the shared zero from the gauge",
+      "api": "houseZeroFeetValue",
+      "regions": [
+        {
+          "name": "housezerofeetvalue",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Change just the house pool reading",
+      "api": "poolFeetValue",
+      "regions": [
+        {
+          "name": "gauge_house_controller.js#poolfeetvalue",
+          "role": "primary"
+        },
+        {
+          "name": "housezerofeetvalue",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

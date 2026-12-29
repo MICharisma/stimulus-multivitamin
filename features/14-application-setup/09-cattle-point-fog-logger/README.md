@@ -30,7 +30,8 @@ the page. The browser console is not the logger.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | Debug flag, both loggers, the query string |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | Debug flag, both loggers, the query string |
 | [`fog_desk_controller.js`](fog_desk_controller.js) | Desk, horn, and the breaking action |
 
 **Try it**

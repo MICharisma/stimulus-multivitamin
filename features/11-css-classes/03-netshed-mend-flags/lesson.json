@@ -1,0 +1,58 @@
+{
+  "title": "Netshed mend flags",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give the urgent repair several classes",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add the first token on its own",
+      "api": "urgentClass",
+      "regions": [
+        {
+          "name": "mend_flag_controller.js#urgentclass",
+          "role": "primary"
+        },
+        {
+          "name": "data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Apply the entire stack instead",
+      "api": "urgentClasses",
+      "regions": [
+        {
+          "name": "mend_flag_controller.js#urgentclasses",
+          "role": "primary"
+        },
+        {
+          "name": "mend_flag_controller.js#urgentclass",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remove all of it in one call",
+      "api": "classList.remove",
+      "regions": [
+        {
+          "name": "mend_flag_controller.js#classlist-remove",
+          "role": "primary"
+        },
+        {
+          "name": "mend_flag_controller.js#urgentclasses",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -20,37 +20,52 @@ export default class extends Controller {
 
   sound() {
     const detail = { fathoms: 7, station: "Edmonds" }
+    // region: dispatch
+    // focus: dispatch
     const event = this.dispatch("sounded", { detail })
     this.readingTarget.textContent = `Returned fathoms ${event.detail.fathoms}. Same object ${event.detail === detail}. type ${event.type}.`
+    // endregion: dispatch
   }
 
+  // region: mouseevent
+  // focus: instanceof MouseEvent
   countClick(event) {
     this.clicks += 1
     const kind = event instanceof MouseEvent ? "mouse" : (event instanceof CustomEvent ? "custom" : "other")
-    const horn = event.detail && event.detail.horn ? event.detail.horn : "none"
+    const horn = event.detail?.horn ?? "none"
     this.clickTarget.textContent = `clicks ${this.clicks}. last ${kind}. detail ${horn}.`
   }
+  // endregion: mouseevent
 
   fakeClick() {
+    // region: prefix
+    // focus: prefix: false
     this.dispatch("click", {
       prefix: false,
       target: this.hornButtonTarget,
       detail: { horn: "Edmonds" }
     })
+    // endregion: prefix
   }
 
+  // region: customevent
+  // focus: event.detail?.feet
   readGauge(event) {
     const kind = event instanceof CustomEvent ? "custom" : "native"
-    const feet = event.detail && event.detail.feet ? event.detail.feet : this.gaugeTarget.value
+    const feet = event.detail?.feet ?? this.gaugeTarget.value
     this.gaugeReading = `${kind} ${feet}`
   }
+  // endregion: customevent
 
   postChange() {
+    // region: target
+    // focus: target: this.gaugeTarget
     const event = this.dispatch("change", {
       prefix: false,
       target: this.gaugeTarget,
       detail: { feet: "14.2" }
     })
+    // endregion: target
     this.changeTarget.textContent = `type ${event.type}. custom ${event instanceof CustomEvent}. inputEvent ${event instanceof InputEvent}. reading ${this.gaugeReading}.`
   }
 

@@ -12,24 +12,33 @@ import { report, rawAttribute } from "../../../assets/readout.js"
 
 export default class extends Controller {
   static targets = ["reading"]
+  // region: number
+  // focus: Number
   static values = {
     bushels: Number,
     gallons: Number
   }
+  // endregion: number
 
   connect() {
     this.#paint()
   }
 
+  // region: bushelsvalue
+  // focus: bushelsValue++
   pressAnotherBushel() {
     this.bushelsValue++
     this.#paint()
   }
+  // endregion: bushelsvalue
 
+  // region: gallonsvalue
+  // focus: gallonsValue +=
   drawGallon() {
     this.gallonsValue += 1
     this.#paint()
   }
+  // endregion: gallonsvalue
 
   get #slip() {
     return {

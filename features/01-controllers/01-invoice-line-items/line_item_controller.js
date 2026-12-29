@@ -15,6 +15,8 @@ const priceFormatter = new Intl.NumberFormat("en-US", { style: "currency", curre
 export default class extends Controller {
   static targets = ["quantity", "unitPrice", "subtotal"]
 
+  // region: connect
+  // focus: getControllerForElementAndIdentifier
   connect() {
     const invoiceElement = this.element.closest('[data-controller~="invoice"]')
     this.invoice = invoiceElement
@@ -22,6 +24,7 @@ export default class extends Controller {
       : null
     this.recalculate()
   }
+  // endregion: connect
 
   disconnect() {
     // When the whole invoice leaves the page, its targets are gone too.

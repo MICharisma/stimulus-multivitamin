@@ -90,7 +90,10 @@
           </label>
           <label>
             Note
+            <!-- region: keydown-shift-enter -->
+            <!-- focus: keydown.shift+enter -->
             <textarea name="note" data-clinic-message-target="note" data-action="keydown.enter->clinic-message#sendNote keydown.shift+enter->clinic-message#insertLineBreak" placeholder="Reply to Owen">Please fast 12 hours before the cholesterol panel. Water is fine. The glucose order was cancelled.</textarea>
+            <!-- endregion: keydown-shift-enter -->
           </label>
           <div class="composer-actions">
             <button type="button" data-action="clinic-message#sendNote">Send note</button>

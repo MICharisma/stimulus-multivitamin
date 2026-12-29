@@ -17,16 +17,21 @@ export default class extends Controller {
   static values = { readsOutlets: Boolean }
   static targets = ["log", "haul"]
 
+  // region: baystaffoutletconnected
+  // focus: bayStaffOutletConnected
   bayStaffOutletConnected(outlet, element) {
     const latch = element.dataset.latch || "missing"
     const life = element.dataset.life || "none"
     this.write(`${outlet.stationValue} callback. Latch ${latch}. Life ${life}.`)
   }
+  // endregion: baystaffoutletconnected
 
   bayStaffOutletDisconnected(outlet, element) {
     this.write(`${outlet.stationValue} disconnected. Life ${element.dataset.life || "none"}.`)
   }
 
+  // region: baystaffoutlets
+  // focus: bayStaffOutlets
   connect() {
     if (this.readsOutletsValue) {
       this.write("Early connect start.")
@@ -34,13 +39,20 @@ export default class extends Controller {
       this.write(`Early connect outlets ${summary}.`)
       return
     }
+  // endregion: baystaffoutlets
+    // region: baystaffoutletelements
+    // focus: bayStaffOutletElements
     const summary = this.bayStaffOutletElements.map((element) => `${element.id} latch ${element.dataset.latch || "missing"}`).join(", ")
     this.write(`Late connect has ${this.hasBayStaffOutlet}. Elements ${summary}.`)
+    // endregion: baystaffoutletelements
   }
 
+  // region: baystaffoutletelement
+  // focus: bayStaffOutletElement
   pullStaff() {
     this.heldStaff = this.bayStaffOutletElement
     this.heldStaff.remove()
+  // endregion: baystaffoutletelement
     if (!this.hasHaulTarget) return
     const staff = this.heldStaff
     setTimeout(() => {

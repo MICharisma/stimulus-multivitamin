@@ -13,18 +13,24 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["list", "summary", "notice"]
 
+  // region: private-field
+  // focus: #queuedEpisodes
   #queuedEpisodes = []
+  // endregion: private-field
 
   connect() {
     this.#render()
   }
 
+  // region: array-includes
+  // focus: .includes(episode)
   enqueue(episode) {
     if (this.#queuedEpisodes.includes(episode)) {
       this.noticeTarget.textContent = `“${episode.title}” is already in your queue.`
       return false
     }
     this.#queuedEpisodes.push(episode)
+  // endregion: array-includes
     this.noticeTarget.textContent = `Added “${episode.title}”.`
     this.#render()
     return true

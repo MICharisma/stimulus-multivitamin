@@ -1,0 +1,54 @@
+{
+  "title": "API token copy button",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Attach the action to the copy button",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Copy the complete sample value and refocus its button",
+      "api": "Clipboard.writeText",
+      "regions": [
+        {
+          "name": "api_token_controller.js#clipboard-writetext",
+          "role": "primary"
+        },
+        {
+          "name": "data-action",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Also handle a copy from the masked field",
+      "api": "copy",
+      "regions": [
+        {
+          "name": "copy",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Replace the selected mask with the sample secret",
+      "api": "ClipboardEvent.clipboardData",
+      "regions": [
+        {
+          "name": "api_token_controller.js#clipboardevent-clipboarddata",
+          "role": "primary"
+        },
+        {
+          "name": "copy",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

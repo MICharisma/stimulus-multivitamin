@@ -77,7 +77,10 @@
     </header>
 
     <main>
+      <!-- region: submit -->
+      <!-- focus: stay-survey#submitSurvey -->
       <form class="scenario survey-form" novalidate data-controller="stay-survey" data-action="stay-survey#submitSurvey">
+      <!-- endregion: submit -->
         <h2>Pinecone Lodge · How was your stay?</h2>
         <p class="survey-progress" data-stay-survey-target="progress"></p>
 
@@ -115,7 +118,10 @@
               <label><input type="checkbox" name="disappointment" value="amenities"> Kitchen or dock wasn't ready</label>
             </div>
             <ul class="other-reasons" data-stay-survey-target="otherReasonList" hidden></ul>
+            <!-- region: data-action -->
+            <!-- focus: stay-survey#addOtherReason -->
             <p><button type="button" class="quiet" data-action="stay-survey#addOtherReason">Add another reason</button></p>
+            <!-- endregion: data-action -->
           </fieldset>
 
           <label data-stay-survey-target="midStay" hidden>

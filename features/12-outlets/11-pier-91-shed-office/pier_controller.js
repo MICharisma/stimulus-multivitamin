@@ -9,7 +9,10 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  // region: static-outlets
+  // focus: static outlets
   static outlets = ["shed-lamp", "pile-lamp"]
+  // endregion: static-outlets
   static targets = ["reading"]
 
   connect() {
@@ -25,7 +28,10 @@ export default class extends Controller {
   }
 
   pointAtSpare() {
+    // region: setattribute
+    // focus: setAttribute
     this.element.setAttribute("data-pier-shed-lamp-outlet", "#spare-lamp")
+    // endregion: setattribute
     queueMicrotask(() => {
       this.paint("spare.")
       this.application.getControllerForElementAndIdentifier(this.element, "pier-shed").paint("spare.")
@@ -34,8 +40,11 @@ export default class extends Controller {
 
   paint(reason) {
     this.readingTarget.textContent = [
+      // region: pilelampoutletelement
+      // focus: pileLampOutletElement
       `Pier shed-lamp ${this.shedLampOutletElement.id}.`,
       `Pier pile-lamp ${this.pileLampOutletElement.id}.`,
+      // endregion: pilelampoutletelement
       reason
     ].join(" ")
   }

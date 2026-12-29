@@ -13,6 +13,8 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["subject", "note", "thread", "status"]
 
+  // region: keydown-enter
+  // focus: preventDefault()
   sendNote(event) {
     event.preventDefault()
     const body = this.noteTarget.value.trim()
@@ -21,16 +23,23 @@ export default class extends Controller {
       this.noteTarget.focus()
       return
     }
+  // endregion: keydown-enter
+    // region: target
+    // focus: appendToThread
     const subject = this.subjectTarget.value.trim() || "No subject"
     this.appendToThread("Nurse Priya Nandakumar", subject, body)
     this.noteTarget.value = ""
     this.statusTarget.textContent = `Sent “${subject}” to Owen Havelock.`
     this.noteTarget.focus()
+    // endregion: target
   }
 
+  // region: keydown-shift-enter-4
+  // focus: insertLineBreak
   insertLineBreak() {
     this.statusTarget.textContent = "Shift+Enter keeps a newline in the note. Enter sends."
   }
+  // endregion: keydown-shift-enter-4
 
   appendToThread(author, subject, body) {
     const item = document.createElement("li")

@@ -12,8 +12,11 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["pieceTitle", "movement", "programNote"]
 
+  // region: piecetitletarget
+  // focus: pieceTitleTarget
   reviseTitle() {
     this.pieceTitleTarget.textContent = "Pines of Rome, revised bowings"
     this.programNoteTarget.textContent = `Program: ${this.pieceTitleTarget.textContent}. Movement: ${this.movementTarget.textContent.trim()}.`
   }
+  // endregion: piecetitletarget
 }

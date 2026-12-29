@@ -34,29 +34,7 @@
         }
       }
     </script>
-    <script type="module">
-      import { Application } from "@hotwired/stimulus"
-      import OfficeClockController from "./office_clock_controller.js"
-      import RangeBoardController from "./range_board_controller.js"
-      import RangeLampController from "./range_lamp_controller.js"
-
-      const page = Application.start()
-      const body = Application.start(document.body)
-      const board = Application.start(document.getElementById("range-board"))
-
-      page.register("office-clock", OfficeClockController)
-      body.register("office-clock", OfficeClockController)
-      board.register("range-board", RangeBoardController)
-      board.register("range-lamp", RangeLampController)
-
-      queueMicrotask(() => {
-        const meta = document.getElementById("head-watch")
-        const pageFound = page.getControllerForElementAndIdentifier(meta, "office-clock")
-        const bodyFound = body.getControllerForElementAndIdentifier(meta, "office-clock")
-        document.getElementById("root-note").textContent =
-          `Page found the head watch: ${pageFound !== null}. Body found the head watch: ${bodyFound !== null}.`
-      })
-    </script>
+    <script type="module" src="./application.js"></script>
   </head>
   <body>
     <header class="masthead">
@@ -108,7 +86,7 @@
           <li><a href="office_clock_controller.js"><code>office_clock_controller.js</code></a> — the head watch</li>
           <li><a href="range_board_controller.js"><code>range_board_controller.js</code></a> — controller on the application root</li>
           <li><a href="range_lamp_controller.js"><code>range_lamp_controller.js</code></a> — lamps inside that root</li>
-          <li>This page's source — <code>Application.start()</code>, <code>Application.start(document.body)</code>, and <code>Application.start(board)</code></li>
+          <li><a href="application.js"><code>application.js</code></a> — <code>Application.start()</code>, <code>Application.start(document.body)</code>, and <code>Application.start(board)</code></li>
         </ul>
       </section>
     </main>

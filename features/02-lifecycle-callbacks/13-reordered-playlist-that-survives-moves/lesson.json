@@ -1,0 +1,72 @@
+{
+  "title": "Reordered playlist that survives moves",
+  "source": "playlist_track_controller.js",
+  "steps": [
+    {
+      "label": "Keep the drag session on the track",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Start or stop the on-air clock",
+      "api": "onAirValueChanged",
+      "regions": [
+        {
+          "name": "onairvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Count reattachments during one move",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "onairvaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish a move from a real removal",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "End all remaining pointer listeners together",
+      "api": "AbortController.abort",
+      "regions": [
+        {
+          "name": "abortcontroller-abort",
+          "role": "primary"
+        },
+        {
+          "name": "disconnect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

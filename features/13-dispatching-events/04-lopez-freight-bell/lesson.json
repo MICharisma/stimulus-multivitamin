@@ -1,0 +1,72 @@
+{
+  "title": "Lopez freight bell",
+  "source": "freight_desk_controller.js",
+  "steps": [
+    {
+      "label": "Start at the freight desk",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Start at the shed instead",
+      "api": "target",
+      "regions": [
+        {
+          "name": "target",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Prevent the shed call from traveling up",
+      "api": "bubbles",
+      "regions": [
+        {
+          "name": "bubbles",
+          "role": "primary"
+        },
+        {
+          "name": "target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Ask the document clerk directly",
+      "api": "target",
+      "regions": [
+        {
+          "name": "target-4",
+          "role": "primary"
+        },
+        {
+          "name": "bubbles",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Follow the listener on the window",
+      "api": "@window",
+      "regions": [
+        {
+          "name": "index.html#window",
+          "role": "primary"
+        },
+        {
+          "name": "target-4",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

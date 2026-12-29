@@ -7,5 +7,8 @@
  */
 
 export function setRetortTemperature(retort, temperature) {
+  // region: setattribute
+  // focus: setAttribute
   retort.setAttribute("data-retort-chart-temperature-value", String(temperature))
+  // endregion: setattribute
 }

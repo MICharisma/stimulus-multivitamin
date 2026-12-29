@@ -22,11 +22,16 @@ export default class extends Controller {
     this.sectorCallbacks += 1
   }
 
+  // region: nightorderoutletconnected
+  // focus: nightOrderOutletConnected
   nightOrderOutletConnected() {
     this.nightCallbacks += 1
   }
+  // endregion: nightorderoutletconnected
 
   connect() {
+    // region: nightorderoutletelement
+    // focus: nightOrderOutletElement
     const night = this.nightOrderOutlet
     this.readingTarget.textContent = [
       `Sector bell ${this.sectorBellOutlet.patternValue}.`,
@@ -34,6 +39,7 @@ export default class extends Controller {
       `Night watch ${night.watchValue}.`,
       `Night callbacks ${this.nightCallbacks}.`,
       `Night tag ${this.nightOrderOutletElement.tagName}.`,
+    // endregion: nightorderoutletelement
       `hasNightOrderOutlet ${this.hasNightOrderOutlet}.`
     ].join(" ")
   }

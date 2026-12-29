@@ -1,0 +1,40 @@
+{
+  "title": "Vacation rental cards",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Keep a save click within its button",
+      "api": ":stop",
+      "regions": [
+        {
+          "name": "stop",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Save the rental using the button’s own slug",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "rental_search_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "stop",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare a click that actually reached the card",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "rental_search_controller.js#currenttarget-3",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

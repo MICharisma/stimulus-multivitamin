@@ -15,7 +15,10 @@ export default class extends Controller {
   }
 
   hear(event) {
+    // region: preventdefault
+    // focus: preventDefault
     event.preventDefault()
     this.readingTarget.textContent = `Log heard ${event.detail.flag}. defaultPrevented ${event.defaultPrevented}. composed ${event.composed}.`
+    // endregion: preventdefault
   }
 }

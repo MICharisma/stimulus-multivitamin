@@ -18,12 +18,18 @@ export default class extends Controller {
   }
 
   stampClass() {
+    // region: jammedclass
+    // focus: jammedClass
     this.labelTarget.classList.add(this.jammedClass)
+    // endregion: jammedclass
     this.render("class")
   }
 
   stampList() {
+    // region: jammedclasses
+    // focus: jammedClasses
     this.labelTarget.classList.add(...this.jammedClasses)
+    // endregion: jammedclasses
     this.render("list")
   }
 
@@ -31,10 +37,13 @@ export default class extends Controller {
     report(
       this.readingTarget,
       `${textOf(this.lineNameTarget)} ${how}.`,
+      // region: hasjammedclass
+      // focus: hasJammedClass
       `hasJammedClass ${this.hasJammedClass}.`,
       `jammedClass ${this.hasJammedClass ? String(this.jammedClass) : "(missing)"}.`,
       `jammedClasses ${JSON.stringify(this.jammedClasses)}.`,
       `Label class ${JSON.stringify(this.labelTarget.className)}.`
+      // endregion: hasjammedclass
     )
   }
 }

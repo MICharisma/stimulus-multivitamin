@@ -58,18 +58,24 @@ export default class extends Controller {
     this.renderChangeBadge()
   }
 
+  // region: beforeunload
+  // focus: event.returnValue
   warnBeforeUnload(event) {
     if (!this.hasUnsavedChanges || this.leavingOnPurpose) return
     event.preventDefault()
     event.returnValue = ""
   }
+  // endregion: beforeunload
 
+  // region: currenttarget
+  // focus: event.currentTarget.href
   confirmLeaving(event) {
     if (!this.hasUnsavedChanges) return
     event.preventDefault()
     this.pendingDestination = event.currentTarget.href
     this.leaveDialogTarget.showModal()
   }
+  // endregion: currenttarget
 
   keepEditing() {
     this.pendingDestination = null

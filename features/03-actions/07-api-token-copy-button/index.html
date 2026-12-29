@@ -83,13 +83,19 @@
               <span class="environment live">Live</span>
               <p>read:orders write:shipments · ends in <span data-api-token-target="lastFour"></span> · last used 4 minutes ago</p>
             </div>
+            <!-- region: copy -->
+            <!-- focus: copy->api-token#copyFullSecret -->
             <code class="token-secret" data-api-token-target="display" data-action="copy->api-token#copyFullSecret"></code>
+            <!-- endregion: copy -->
             <div class="token-actions">
               <button type="button" class="quiet" aria-pressed="false" data-api-token-target="revealButton" data-action="api-token#toggleReveal">
                 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 10 Q10 2 19 10 Q10 18 1 10Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="10" r="3" fill="currentColor"/></svg>
                 <span data-api-token-target="revealLabel">Reveal</span>
               </button>
+              <!-- region: data-action -->
+              <!-- focus: api-token#copySecret -->
               <button type="button" data-action="api-token#copySecret">
+              <!-- endregion: data-action -->
                 <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="6" y="6" width="11" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 14 V4 a2 2 0 0 1 2 -2 H13" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
                 <span data-api-token-target="copyLabel">Copy</span>
               </button>

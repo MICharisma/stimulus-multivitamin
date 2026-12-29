@@ -1,0 +1,44 @@
+{
+  "title": "Mukilteo fare banner",
+  "source": "fare_window_controller.js",
+  "steps": [
+    {
+      "label": "Simulate the broken card reader",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "throw",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give the traveler and the clerk different messages",
+      "api": "Application.handleError",
+      "regions": [
+        {
+          "name": "index.html#application-handleerror",
+          "role": "primary"
+        },
+        {
+          "name": "throw",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Advance the departure clock independently",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "departure_clock_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#application-handleerror",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

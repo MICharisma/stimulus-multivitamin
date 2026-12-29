@@ -1,0 +1,44 @@
+{
+  "title": "Bush Point range board",
+  "source": "application.js",
+  "steps": [
+    {
+      "label": "Compare a page, its body and the range board as roots",
+      "api": "Application.start",
+      "regions": [
+        {
+          "name": "application-start",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Register the office clock in both broad scopes",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register",
+          "role": "primary"
+        },
+        {
+          "name": "application-start",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check which application found the watch in the document head",
+      "api": "getControllerForElementAndIdentifier",
+      "regions": [
+        {
+          "name": "getcontrollerforelementandidentifier",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

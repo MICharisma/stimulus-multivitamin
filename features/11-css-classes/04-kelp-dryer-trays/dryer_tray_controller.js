@@ -20,13 +20,19 @@ export default class extends Controller {
 
   connect() {
     const trayName = textOf(this.trayNameTarget)
+    // region: scorchingclass
+    // focus: scorchingClass
     if (!this.guardValue) {
       this.readingTarget.textContent = `${trayName} connect reached the missing class.`
       this.element.classList.add(this.scorchingClass)
     }
+    // endregion: scorchingclass
 
+    // region: hasscorchingclass
+    // focus: hasScorchingClass
     const fallback = !this.hasScorchingClass
     if (fallback) this.element.classList.add(this.steadyClass)
+    // endregion: hasscorchingclass
 
     report(
       this.readingTarget,

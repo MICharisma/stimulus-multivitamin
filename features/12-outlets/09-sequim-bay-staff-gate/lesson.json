@@ -1,0 +1,54 @@
+{
+  "title": "Sequim Bay staff gate",
+  "source": "staff_gate_controller.js",
+  "steps": [
+    {
+      "label": "Read controller instances during an early connection",
+      "api": "bayStaffOutlets",
+      "regions": [
+        {
+          "name": "baystaffoutlets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Trace the observed staff entering the gate",
+      "api": "bayStaffOutletConnected",
+      "regions": [
+        {
+          "name": "baystaffoutletconnected",
+          "role": "primary"
+        },
+        {
+          "name": "baystaffoutlets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare reading only the matching elements",
+      "api": "bayStaffOutletElements",
+      "regions": [
+        {
+          "name": "baystaffoutletelements",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Retain the element before removing the staff",
+      "api": "bayStaffOutletElement",
+      "regions": [
+        {
+          "name": "baystaffoutletelement",
+          "role": "primary"
+        },
+        {
+          "name": "baystaffoutletelements",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

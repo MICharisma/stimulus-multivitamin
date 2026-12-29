@@ -22,7 +22,10 @@ export default class extends Controller {
   }
 
   review(event) {
+    // region: preventdefault
+    // focus: preventDefault
     if (this.refuse) event.preventDefault()
     this.readingTarget.textContent = `Master ${this.refuse ? "refused" : "allowed"}. defaultPrevented ${event.defaultPrevented}.`
+    // endregion: preventdefault
   }
 }

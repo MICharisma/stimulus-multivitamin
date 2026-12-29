@@ -107,11 +107,14 @@
           <span id="clerk-reading" data-document-clerk-target="reading">Clerk is quiet.</span>
         </p>
 
+        <!-- region: window -->
+        <!-- focus: called@window -->
         <p
           class="card"
           data-controller="window-watch"
           data-action="freight-desk:called@window->window-watch#hear freight-desk:cleared@window->window-watch#clear"
         >
+        <!-- endregion: window -->
           <span id="watch-reading" data-window-watch-target="reading">Watch is quiet.</span>
         </p>
       </div>

@@ -13,15 +13,21 @@ export default class extends Controller {
   static targets = ["markOption"]
   static values = { studentId: String }
 
+  // region: connect
+  // focus: getControllerForElementAndIdentifier
   connect() {
     const rosterElement = this.element.closest('[data-controller~="attendance-roster"]')
     this.roster = rosterElement
       ? this.application.getControllerForElementAndIdentifier(rosterElement, "attendance-roster")
       : null
+  // endregion: connect
 
+    // region: value
+    // focus: studentIdValue
     const savedMark = this.roster?.markFor(this.studentIdValue) ?? null
     for (const option of this.markOptionTargets) option.checked = option.value === savedMark
     if (this.roster?.isCurrentPeriodSubmitted) this.lock()
+    // endregion: value
 
     this.render()
     this.roster?.renderTally()

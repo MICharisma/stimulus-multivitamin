@@ -18,15 +18,21 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: event-params
+  // focus: event.params.station
   localSign(event) {
     this.lines.push(`local ${event.type} keeper ${event.detail.keeper} station ${event.params.station}`)
     this.render()
   }
+  // endregion: event-params
 
+  // region: event-type
+  // focus: event.type
   fromDocument(event) {
     this.lines.push(`document ${event.type}`)
     this.render()
   }
+  // endregion: event-type
 
   fromWindow(event) {
     this.lines.push(`window ${event.type}`)

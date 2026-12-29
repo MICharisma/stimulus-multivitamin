@@ -34,6 +34,8 @@
         }
       }
     </script>
+    <!-- region: application-handleerror -->
+    <!-- focus: application.handleError -->
     <script type="module">
       import { Application } from "@hotwired/stimulus"
       import ShoreBellController from "./shore_bell_controller.js"
@@ -66,6 +68,7 @@
       application.register("bad-fax", BadFaxController)
       application.register("after-bell", AfterBellController)
     </script>
+    <!-- endregion: application-handleerror -->
   </head>
   <body>
     <header class="masthead">
@@ -115,7 +118,10 @@
           </div>
         </article>
 
+        <!-- region: data-value -->
+        <!-- focus: chowder, pilot -->
         <article id="bad-fax" class="card" data-controller="bad-fax" data-bad-fax-menu-value="chowder, pilot bread">
+        <!-- endregion: data-value -->
           <h2>Hatchery fax</h2>
           <p id="fax-reading" class="reading" data-bad-fax-target="reading">Fax is waiting.</p>
           <div class="actions">

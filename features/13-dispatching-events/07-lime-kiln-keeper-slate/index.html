@@ -65,12 +65,15 @@
     </header>
 
     <main>
+      <!-- region: document -->
+      <!-- focus: signed@document -->
       <article
         class="board card"
         data-controller="watch-book"
         data-watch-book-station-param="Lime Kiln"
         data-action="keeper--slate:signed->watch-book#localSign keeper--slate:signed@document->watch-book#fromDocument keeper--slate:signed@window->watch-book#fromWindow keeper-slate:signed->watch-book#wrongHyphen lens-cabinet:rotated->watch-book#rotated keeper--slate:watch-relieved@window->watch-book#relieved"
       >
+      <!-- endregion: document -->
         <h2>Watch book</h2>
         <p id="book-reading" class="reading" data-watch-book-target="reading" aria-live="polite"></p>
 

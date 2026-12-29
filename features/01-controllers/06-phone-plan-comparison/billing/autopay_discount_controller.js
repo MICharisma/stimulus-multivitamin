@@ -15,12 +15,15 @@ export default class extends Controller {
   static targets = ["enrollment", "note"]
   static values = { perLine: Number }
 
+  // region: connect
+  // focus: applyEnrollment
   connect() {
     const comparisonElement = this.element.closest('[data-controller~="plans--comparison"]')
     this.comparison = comparisonElement
       ? this.application.getControllerForElementAndIdentifier(comparisonElement, "plans--comparison")
       : null
     this.applyEnrollment()
+  // endregion: connect
   }
 
   disconnect() {

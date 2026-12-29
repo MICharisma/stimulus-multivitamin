@@ -15,9 +15,12 @@ const ONLINE_HOLD_LIMIT = 4
 export default class extends Controller {
   static targets = ["tableName", "seat", "summary", "bookButton", "releaseButton"]
 
+  // region: initialize
+  // focus: new Set()
   initialize() {
     this.heldSeatLabels = new Set()
   }
+  // endregion: initialize
 
   connect() {
     this.render()
@@ -27,6 +30,8 @@ export default class extends Controller {
     const seat = event.currentTarget
     if (seat.disabled) return
 
+    // region: set-has
+    // focus: .has(seat.value)
     if (this.heldSeatLabels.has(seat.value)) {
       this.heldSeatLabels.delete(seat.value)
     } else if (this.heldSeatLabels.size < ONLINE_HOLD_LIMIT) {
@@ -35,12 +40,16 @@ export default class extends Controller {
       this.render(`Online holds stop at ${ONLINE_HOLD_LIMIT} seats per table. Call the host stand for larger parties.`)
       return
     }
+    // endregion: set-has
     this.render()
   }
 
+  // region: bookheldseats
+  // focus: bookHeldSeats
   bookHeldSeats() {
     if (this.heldSeatLabels.size === 0) return
 
+  // endregion: bookheldseats
     const bookedLabels = [...this.heldSeatLabels]
     for (const seat of this.heldSeats) {
       seat.disabled = true

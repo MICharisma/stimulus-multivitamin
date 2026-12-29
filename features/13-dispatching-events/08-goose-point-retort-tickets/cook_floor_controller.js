@@ -20,6 +20,9 @@ export default class extends Controller {
     const belt = event.params.belt
     const hold = event.params.hold
     const lot = event.params.lotCode
+    // region: customevent-detail
+    // focus: event.detail
     this.readingTarget.textContent = `Floor batch ${event.detail.batch} psi ${event.detail.psi}. belt ${belt} ${typeof belt}. hold ${String(hold)} ${typeof hold}. lot ${lot} ${typeof lot}.`
+    // endregion: customevent-detail
   }
 }

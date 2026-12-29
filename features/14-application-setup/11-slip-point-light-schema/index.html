@@ -34,37 +34,7 @@
         }
       }
     </script>
-    <script type="module">
-      import { Application, defaultSchema } from "@hotwired/stimulus"
-      import KeeperLampController from "./keeper_lamp_controller.js"
-      import BareLampController from "./bare_lamp_controller.js"
-
-      const lightSchema = {
-        ...defaultSchema,
-        controllerAttribute: "data-light-controller",
-        actionAttribute: "data-light-action",
-        targetAttribute: "data-light-target",
-        targetAttributeForScope: (identifier) => `data-light-${identifier}-target`,
-        outletAttributeForScope: (identifier, outlet) => `data-light-${identifier}-${outlet}-outlet`,
-        keyMappings: { ...defaultSchema.keyMappings, horn: "F8" }
-      }
-
-      const bareSchema = {
-        ...defaultSchema,
-        keyMappings: { horn: "F8" }
-      }
-
-      const light = Application.start(document.getElementById("slip-point"), lightSchema)
-      const bare = Application.start(document.getElementById("bare-board"), bareSchema)
-      light.register("keeper-lamp", KeeperLampController)
-      bare.register("bare-lamp", BareLampController)
-
-      window.addEventListener("error", (event) => {
-        if (String(event.message).includes("unknown key filter")) {
-          document.getElementById("bare-error").textContent = event.message
-        }
-      })
-    </script>
+    <script type="module" src="./application.js"></script>
   </head>
   <body>
     <header class="masthead">
@@ -117,7 +87,7 @@
         <ul>
           <li><a href="keeper_lamp_controller.js"><code>keeper_lamp_controller.js</code></a> — renamed attributes and the wick callback</li>
           <li><a href="bare_lamp_controller.js"><code>bare_lamp_controller.js</code></a> — a key map with only horn</li>
-          <li>This page's source — both schemas</li>
+          <li><a href="application.js"><code>application.js</code></a> — both schemas</li>
         </ul>
       </section>
     </main>

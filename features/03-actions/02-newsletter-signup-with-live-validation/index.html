@@ -76,12 +76,18 @@
     <main>
       <section class="scenario">
         <h2>The Saturday Larder · Newsletters</h2>
+        <!-- region: submit -->
+        <!-- focus: submit->newsletter-signup#validateSignup -->
         <form class="signup-form" novalidate data-controller="newsletter-signup"
               data-action="submit->newsletter-signup#validateSignup submit->newsletter-signup#subscribe">
+        <!-- endregion: submit -->
           <label for="signup-email">Email address</label>
+          <!-- region: data-action -->
+          <!-- focus: input->newsletter-signup#normalizeEmail -->
           <input id="signup-email" name="email" type="email" autocomplete="email" aria-describedby="signup-email-error"
                  data-newsletter-signup-target="email"
                  data-action="input->newsletter-signup#normalizeEmail input->newsletter-signup#validateEmail blur->newsletter-signup#revealEmailError">
+          <!-- endregion: data-action -->
           <p class="email-suggestion" data-newsletter-signup-target="suggestion" hidden>
             Did you mean <strong data-newsletter-signup-target="suggestedEmail"></strong>?
             <button type="button" class="quiet" data-action="newsletter-signup#acceptSuggestion">Use this address</button>

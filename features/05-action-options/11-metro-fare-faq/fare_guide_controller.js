@@ -17,21 +17,30 @@ export default class extends Controller {
     this.statusTarget.textContent = "Open a fare topic. The option callback logs name, value, event, element, and controller before the action runs."
   }
 
+  // region: event
+  // focus: payload.value
   recordPayload(payload) {
     const line = document.createElement("li")
     line.textContent = `option ${payload.name} value=${payload.value} event=${payload.eventType} element=${payload.elementId} controller=${payload.identifier} topic=${payload.paramTopic}`
     this.payloadLogTarget.append(line)
   }
+  // endregion: event
 
+  // region: open-4
+  // focus: announceOpen
   announceOpen({ currentTarget: topic }) {
     this.appendAction(`opened ${topic.id}`)
     this.statusTarget.textContent = `Opened ${topic.querySelector("summary").textContent}. :open returned true because the details is open.`
   }
+  // endregion: open-4
 
+  // region: open-5
+  // focus: announceClosed
   announceClosed({ currentTarget: topic }) {
     this.appendAction(`closed ${topic.id}`)
     this.statusTarget.textContent = `Closed ${topic.querySelector("summary").textContent}. :!open returned true because the details is shut.`
   }
+  // endregion: open-5
 
   appendAction(label) {
     const line = document.createElement("li")

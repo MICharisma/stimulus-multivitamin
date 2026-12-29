@@ -1,0 +1,72 @@
+{
+  "title": "Spreadsheet-style cell editing",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Start editing from the chosen harvest cell",
+      "api": "click",
+      "regions": [
+        {
+          "name": "click",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Work on the bound cell even if it contains other elements",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "harvest_board_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "click",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Listen above the grid for a click away",
+      "api": "click@document",
+      "regions": [
+        {
+          "name": "click-document",
+          "role": "primary"
+        },
+        {
+          "name": "harvest_board_controller.js#currenttarget",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Commit only when the click leaves the editor",
+      "api": "target",
+      "regions": [
+        {
+          "name": "harvest_board_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "click-document",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Offer a separate way to abandon the edit",
+      "api": "KeyboardEvent.key",
+      "regions": [
+        {
+          "name": "harvest_board_controller.js#keyboardevent-key",
+          "role": "primary"
+        },
+        {
+          "name": "harvest_board_controller.js#currenttarget",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -16,11 +16,14 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["result", "empty"]
 
+  // region: event-params
+  // focus: arrived === printed
   claim(event) {
     const printed = event.currentTarget.getAttribute("data-printed-tag")
     const arrived = event.params.ticketCode
     const matches = arrived === printed
     const matchText = matches ? "matches the printed tag" : "does not match the printed tag"
+  // endregion: event-params
     this.emptyTarget.hidden = true
     this.resultTarget.hidden = false
     this.resultTarget.textContent = `Tag ${printed} arrived as ${show(arrived)} (${kindOf(arrived)}) and ${matchText}.`

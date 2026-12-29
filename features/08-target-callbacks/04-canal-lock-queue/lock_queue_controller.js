@@ -30,34 +30,49 @@ export default class extends Controller {
     this.note(`disconnect boats=${this.boatTargets.length}`)
   }
 
+  // region: boattargetconnected
+  // focus: boatTargetConnected
   boatTargetConnected(boat) {
     const passages = Number(boat.dataset.passages || "0") + 1
     boat.dataset.passages = String(passages)
     boat.querySelector("[data-passage-count]").textContent = `Passages through a callback: ${passages}`
     this.note(`boat connected: ${boat.dataset.boatName}`)
   }
+  // endregion: boattargetconnected
 
+  // region: boattargetdisconnected
+  // focus: boatTargetDisconnected
   boatTargetDisconnected(boat) {
     const stillInLock = boat.closest("[data-controller~='lock-queue']") === this.element
     const place = stillInLock ? "still in this lock" : "left this lock"
     this.note(`boat disconnected: ${boat.dataset.boatName}, ${place}`)
   }
+  // endregion: boattargetdisconnected
 
+  // region: insertbefore
+  // focus: insertBefore
   moveEarlier(event) {
     const boat = event.currentTarget.closest("[data-boat-name]")
     const previous = boat.previousElementSibling
     if (!previous || !previous.hasAttribute("data-boat-name")) return
     boat.parentElement.insertBefore(boat, previous)
   }
+  // endregion: insertbefore
 
+  // region: element-append
+  // focus: append(grain)
   layByGrain() {
     const grain = this.boatTargets.find((boat) => boat.dataset.boatName === "Grain barge")
     if (!grain) return
     this.element.closest("[data-canal]").querySelector("[data-lay-by]").append(grain)
   }
+  // endregion: element-append
 
   shiftLock() {
+    // region: element-append-5
+    // focus: append(this.element)
     this.element.closest("[data-canal]").querySelector("[data-lower-pier]").append(this.element)
+    // endregion: element-append-5
   }
 
   note(line) {

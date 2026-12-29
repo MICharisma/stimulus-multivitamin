@@ -45,17 +45,23 @@ export default class extends Controller {
     delete this.dropzoneTarget.dataset.over
   }
 
+  // region: datatransfer-files
+  // focus: dataTransfer.files
   queueDroppedPhoto(event) {
     this.clearDropzone()
     const photo = event.dataTransfer.files[0]
     this.queuePhotoFile(photo, "drop")
   }
+  // endregion: datatransfer-files
 
+  // region: currenttarget
+  // focus: fileField.files
   queuePickedPhoto({ currentTarget: fileField }) {
     const photo = fileField.files[0]
     this.queuePhotoFile(photo, "file picker")
     fileField.value = ""
   }
+  // endregion: currenttarget
 
   queuePhotoFile(photo, source) {
     if (!photo) return

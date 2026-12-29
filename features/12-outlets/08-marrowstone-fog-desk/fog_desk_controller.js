@@ -22,18 +22,30 @@ export default class extends Controller {
     let returned = "not called"
     let dispatched = "no"
     try {
+      // region: foghornoutlet
+      // focus: foghornOutlet
       returned = this.foghornOutlet.blast()
+      // endregion: foghornoutlet
+      // region: dispatch
+      // focus: dispatch
       this.dispatch("sound", { detail: { from: "desk" } })
       dispatched = "yes"
+      // endregion: dispatch
+    // region: catch
+    // focus: catch (error)
     } catch (error) {
       this.faultTarget.textContent = `${error.name}: ${error.message}`
     }
+    // endregion: catch
     this.render(returned, dispatched, "called.")
   }
 
+  // region: removeattribute
+  // focus: removeAttribute
   dropOutlet() {
     this.element.removeAttribute("data-fog-desk-foghorn-outlet")
     this.faultTarget.textContent = "Outlet attribute removed."
+  // endregion: removeattribute
     this.render("not called", "no", "dropped.")
   }
 

@@ -20,19 +20,27 @@ export default class extends Controller {
     warningSeconds: { type: Number, default: 120 },
   }
 
+  // region: initialize
+  // focus: initialize
   initialize() {
     this.activityListeners = null
     this.warningTimer = null
     this.countdownTimer = null
   }
+  // endregion: initialize
 
+  // region: connect
+  // focus: listenForActivity()
   connect() {
     this.lastActivityAt = Date.now()
     this.warningTarget.hidden = true
     this.listenForActivity()
     this.scheduleCheck()
   }
+  // endregion: connect
 
+  // region: disconnect
+  // focus: stopListeningForActivity()
   disconnect() {
     this.stopListeningForActivity()
     clearTimeout(this.warningTimer)
@@ -40,10 +48,14 @@ export default class extends Controller {
     this.warningTimer = null
     this.countdownTimer = null
   }
+  // endregion: disconnect
 
+  // region: arrow-function
+  // focus: recordActivity
   recordActivity = () => {
     this.lastActivityAt = Date.now()
   }
+  // endregion: arrow-function
 
   staySignedIn() {
     clearInterval(this.countdownTimer)

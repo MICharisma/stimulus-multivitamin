@@ -1,0 +1,54 @@
+{
+  "title": "Orchard bin tickets",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Split the packing shed and printer settings",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check which keys reached the printer",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "bin_ticket_printer_controller.js#event-params",
+          "role": "primary"
+        },
+        {
+          "name": "data-param",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Encode variety and crew for a new bin ticket",
+      "api": "JSON.stringify",
+      "regions": [
+        {
+          "name": "bin_ticket_controller.js#json-stringify",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check the decoded lot against the raw stamp",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "bin_ticket_controller.js#event-params-4",
+          "role": "primary"
+        },
+        {
+          "name": "bin_ticket_controller.js#json-stringify",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

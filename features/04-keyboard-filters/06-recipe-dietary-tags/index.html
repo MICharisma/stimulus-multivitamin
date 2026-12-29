@@ -79,9 +79,12 @@
           <div class="tag-field">
             <label>
               Add a dietary tag
+              <!-- region: keydown-tab -->
+              <!-- focus: keydown.tab -->
               <input type="text" name="tag-draft" data-dietary-tags-target="draft" autocomplete="off"
                      data-action="keydown.enter->dietary-tags#commitTag keydown.tab->dietary-tags#commitTagAndAdvance keydown.esc->dietary-tags#clearDraft keydown->dietary-tags#commitIfCommaOrBackspace"
                      placeholder="nut-free, vegan, dairy-free">
+              <!-- endregion: keydown-tab -->
             </label>
           </div>
           <p class="tag-status" data-dietary-tags-target="status" aria-live="polite">Enter, Tab, or comma commits a tag.</p>

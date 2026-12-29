@@ -75,8 +75,11 @@
     </header>
 
     <main>
+      <!-- region: click-document -->
+      <!-- focus: click@document -->
       <section class="scenario" data-controller="harvest-board"
                data-action="click@document->harvest-board#commitIfOutside">
+      <!-- endregion: click-document -->
         <h2>Cedar Hollow CSA · Harvest board · Week of June 15</h2>
         <p class="muted">Crate counts for the packing shed. Click a cell to change it.</p>
 
@@ -95,7 +98,10 @@
           <tbody data-harvest-board-target="gridBody">
             <tr data-harvest-board-target="cropRow" data-crop="Red Russian kale">
               <th class="crop-name" data-crop-name>Red Russian kale</th>
+              <!-- region: click -->
+              <!-- focus: click->harvest-board#editCell -->
               <td class="harvest-cell" data-harvest-board-target="cell" data-action="click->harvest-board#editCell" data-day="monday" data-crates="8"><button type="button" data-display aria-label="Red Russian kale, Monday">8</button></td>
+              <!-- endregion: click -->
               <td class="harvest-cell" data-harvest-board-target="cell" data-action="click->harvest-board#editCell" data-day="wednesday" data-crates="8"><button type="button" data-display aria-label="Red Russian kale, Wednesday">8</button></td>
               <td class="harvest-cell" data-harvest-board-target="cell" data-action="click->harvest-board#editCell" data-day="friday" data-crates="6"><button type="button" data-display aria-label="Red Russian kale, Friday">6</button></td>
               <td class="harvest-cell" data-harvest-board-target="cell" data-action="click->harvest-board#editCell" data-day="saturday" data-crates="12"><button type="button" data-display aria-label="Red Russian kale, Saturday market">12</button></td>

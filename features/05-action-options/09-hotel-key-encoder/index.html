@@ -65,8 +65,11 @@
     </header>
 
     <main>
+      <!-- region: once-prevent -->
+      <!-- focus: :once:prevent -->
       <section class="scenario" data-controller="key-encoder"
                data-action="keydown@document->key-encoder#noteKey keydown.enter@document->key-encoder#encodeFromEnter:once:prevent">
+      <!-- endregion: once-prevent -->
         <h2>The Marlowe Inn · Front desk</h2>
         <div class="desk-form">
           <label>
@@ -78,7 +81,10 @@
             <input type="text" name="room" value="412" autocomplete="off" data-key-encoder-target="room">
           </label>
           <div class="desk-actions">
+            <!-- region: once -->
+            <!-- focus: :once -->
             <button type="button" data-action="click->key-encoder#encodeFromButton:once">Encode</button>
+            <!-- endregion: once -->
             <span class="muted">Stay 12–15 October 2026</span>
           </div>
         </div>

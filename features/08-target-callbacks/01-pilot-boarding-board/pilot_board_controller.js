@@ -34,25 +34,40 @@ export default class extends Controller {
     this.record("transcript disconnected")
   }
 
+  // region: shiptargetconnected
+  // focus: shipTargetConnected
   shipTargetConnected(ship) {
     this.record(`ship connected: ${ship.dataset.vesselName}`)
   }
+  // endregion: shiptargetconnected
 
+  // region: shiptargetdisconnected
+  // focus: shipTargetDisconnected
   shipTargetDisconnected(ship) {
     this.record(`ship disconnected: ${ship.dataset.vesselName}`)
   }
+  // endregion: shiptargetdisconnected
 
+  // region: connect
+  // focus: connect
   connect() {
     this.record("connect")
   }
+  // endregion: connect
 
+  // region: disconnect
+  // focus: disconnect
   disconnect() {
     this.record(`disconnect ships=${this.shipTargets.length}`)
   }
+  // endregion: disconnect
 
+  // region: removeattribute
+  // focus: removeAttribute
   takeDown() {
     this.element.removeAttribute("data-controller")
   }
+  // endregion: removeattribute
 
   record(line) {
     this.lines.push(line)

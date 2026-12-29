@@ -1,0 +1,72 @@
+{
+  "title": "Stock ticker over a WebSocket",
+  "source": "quote_row_controller.js",
+  "steps": [
+    {
+      "label": "Join the stream for this row’s symbol",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Share a single upstream subscription for each symbol",
+      "api": "Set",
+      "regions": [
+        {
+          "name": "quote_stream.js#set",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Return a function that releases just this row",
+      "api": "unsubscribe",
+      "regions": [
+        {
+          "name": "quote_stream.js#unsubscribe",
+          "role": "primary"
+        },
+        {
+          "name": "quote_stream.js#set",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Release the listener on removal",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "quote_stream.js#unsubscribe",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Close the stream after the last symbol leaves",
+      "api": "WebSocket.close",
+      "regions": [
+        {
+          "name": "quote_stream.js#websocket-close",
+          "role": "primary"
+        },
+        {
+          "name": "disconnect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

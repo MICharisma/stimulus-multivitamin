@@ -1,0 +1,44 @@
+{
+  "title": "Pub quiz buzzers",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give each buzzer its own letter",
+      "api": "keydown.a@window",
+      "regions": [
+        {
+          "name": "keydown-a-window",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Ignore editable fields and late answers",
+      "api": "KeyboardEvent.key",
+      "regions": [
+        {
+          "name": "quiz_board_controller.js#keyboardevent-key",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-a-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Lock the first choice on the quiz board",
+      "api": "preventDefault",
+      "regions": [
+        {
+          "name": "quiz_board_controller.js#preventdefault",
+          "role": "primary"
+        },
+        {
+          "name": "quiz_board_controller.js#keyboardevent-key",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

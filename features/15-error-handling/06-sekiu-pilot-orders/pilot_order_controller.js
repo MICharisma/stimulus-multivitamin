@@ -15,15 +15,24 @@ export default class extends Controller {
     this.deckTarget.textContent = "Deck is clear."
   }
 
+  // region: target
+  // focus: orderTarget
   fileOrder() {
     this.orderTarget.textContent = "Order filed for the Sekiu."
   }
+  // endregion: target
 
+  // region: throw
+  // focus: throw
   jamWinch() {
     throw new Error("winch jammed")
   }
+  // endregion: throw
 
+  // region: target-4
+  // focus: deckTarget
   stampDeck() {
     this.deckTarget.textContent = "Deck stamped."
   }
+  // endregion: target-4
 }

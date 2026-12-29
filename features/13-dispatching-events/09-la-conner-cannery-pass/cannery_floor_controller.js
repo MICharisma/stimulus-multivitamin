@@ -19,19 +19,28 @@ export default class extends Controller {
   }
 
   receive(event) {
+    // region: customevent-detail
+    // focus: event.detail.basket
     const heard = `Floor heard ${event.type}. ${event.detail.basket} ${event.detail.jars}.`
+    // endregion: customevent-detail
     let returned = "not asked"
     let fault = "No fault."
+    // region: batchinspectoroutlet
+    // focus: batchInspectorOutlet
     try {
       returned = this.batchInspectorOutlet.accept(event.detail)
     } catch (error) {
       fault = `${error.name}: ${error.message}`
     }
+    // endregion: batchinspectoroutlet
     this.readingTarget.textContent = `${heard} Inspector returned ${returned}. ${fault}`
   }
 
   dropOutlet() {
+    // region: removeattribute
+    // focus: removeAttribute
     this.element.removeAttribute("data-cannery-floor-batch-inspector-outlet")
+    // endregion: removeattribute
     this.readingTarget.textContent = "Outlet attribute removed."
   }
 }

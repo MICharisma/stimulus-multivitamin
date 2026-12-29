@@ -12,9 +12,12 @@ export default class extends Controller {
   static targets = ["radioLog"]
 
   announce(event) {
+    // region: event-params-3
+    // focus: channelName
     const keys = Object.keys(event.params).sort().join(", ")
     const route = event.params.routeCode === undefined ? "missing" : event.params.routeCode
     this.radioLogTarget.textContent = `Radio keys ${keys}. Channel ${event.params.channelName}, priority ${event.params.priority} (${kindOf(event.params.priority)}). Route is ${route}.`
+    // endregion: event-params-3
   }
 }
 

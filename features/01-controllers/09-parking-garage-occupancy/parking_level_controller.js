@@ -39,7 +39,10 @@ export default class extends Controller {
   }
 
   toggleClosed() {
+    // region: dataset
+    // focus: dataset.levelClosed
     this.element.dataset.levelClosed = String(!this.isClosed)
+    // endregion: dataset
     this.render()
   }
 

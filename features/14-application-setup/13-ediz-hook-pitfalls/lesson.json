@@ -1,0 +1,74 @@
+{
+  "title": "Ediz Hook pitfalls",
+  "source": "application.js",
+  "steps": [
+    {
+      "label": "Register the opening watch",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Try a second registration under the same name",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register-2",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give the dark watch a closed gate",
+      "api": "shouldLoad",
+      "regions": [
+        {
+          "name": "dark_watch_controller.js#shouldload",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check whether the day watch remained",
+      "api": "instanceof",
+      "regions": [
+        {
+          "name": "instanceof",
+          "role": "primary"
+        },
+        {
+          "name": "dark_watch_controller.js#shouldload",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Start a second application on one root",
+      "api": "Application.start",
+      "regions": [
+        {
+          "name": "application-start",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare restarting an existing application",
+      "api": "Application.start",
+      "regions": [
+        {
+          "name": "application-start-6",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

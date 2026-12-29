@@ -7,5 +7,8 @@
  */
 
 export function correctHeight(board, feet) {
+  // region: setattribute
+  // focus: setAttribute
   board.setAttribute("data-inlet-board-height-value", String(feet))
+  // endregion: setattribute
 }

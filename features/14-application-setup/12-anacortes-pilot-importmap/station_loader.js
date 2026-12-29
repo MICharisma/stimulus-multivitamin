@@ -14,11 +14,16 @@
  */
 const UNDER = "controllers"
 
+// region: importmap
+// focus: script[type=import
 export function readControllerSpecifiers() {
   const imports = JSON.parse(document.querySelector("script[type=importmap]").text).imports
   return Object.keys(imports).filter((key) => key.startsWith(`${UNDER}/`) && key.endsWith("_controller"))
 }
+// endregion: importmap
 
+// region: replace
+// focus: .replace
 export function identifierForSpecifier(specifier) {
   return specifier
     .slice(UNDER.length + 1)
@@ -26,6 +31,7 @@ export function identifierForSpecifier(specifier) {
     .replace(/\//g, "--")
     .replace(/_/g, "-")
 }
+// endregion: replace
 
 export function specifierForIdentifier(identifier) {
   return `${UNDER}/${identifier.replace(/--/g, "/").replace(/-/g, "_")}_controller`
@@ -34,17 +40,23 @@ export function specifierForIdentifier(identifier) {
 export async function lazyLoadControllers(application, root, onRegister) {
   const pending = new Set()
 
+  // region: set
+  // focus: pending.has
   const loadIdentifier = (identifier) => {
     if (!identifier || pending.has(identifier)) return Promise.resolve()
     if (application.router.modules.some((mod) => mod.identifier === identifier)) return Promise.resolve()
     const specifier = specifierForIdentifier(identifier)
     if (!readControllerSpecifiers().includes(specifier)) return Promise.resolve()
     pending.add(identifier)
+  // endregion: set
+    // region: import
+    // focus: import(specifier)
     return import(specifier).then((module) => {
       if (!application.router.modules.some((mod) => mod.identifier === identifier)) {
         application.register(identifier, module.default)
         onRegister(identifier)
       }
+    // endregion: import
       pending.delete(identifier)
     })
   }

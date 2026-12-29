@@ -1,0 +1,58 @@
+{
+  "title": "Infinite-scroll product feed",
+  "source": "product_feed_controller.js",
+  "steps": [
+    {
+      "label": "Watch near the bottom of the product viewport",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Start observing each page marker as it arrives",
+      "api": "sentinelTargetConnected",
+      "regions": [
+        {
+          "name": "sentineltargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Unobserve the old marker before the next page",
+      "api": "sentinelTargetDisconnected",
+      "regions": [
+        {
+          "name": "sentineltargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "sentineltargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Cancel a pending load when the feed leaves",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "sentineltargetdisconnected",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

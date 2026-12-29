@@ -11,6 +11,8 @@ import { describeVat } from "./vat_card_controller.js"
 
 export default class extends Controller {
   static targets = ["reading"]
+  // region: static-values-2
+  // focus: temperature: 86
   static values = {
     breed: "Jersey",
     temperature: 86,
@@ -18,6 +20,7 @@ export default class extends Controller {
     cultures: ["mesophilic"],
     flagged: false
   }
+  // endregion: static-values-2
 
   connect() {
     this.readingTarget.textContent = describeVat(this)

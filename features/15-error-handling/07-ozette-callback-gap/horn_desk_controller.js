@@ -14,10 +14,13 @@ export default class extends Controller {
     this.readingTarget.textContent = "Horn desk connected."
   }
 
+  // region: passbelloutletconnected
+  // focus: passBellOutletConnected
   passBellOutletConnected() {
     this.readingTarget.textContent = "Bell tied."
     throw new Error("bell cord parted")
   }
+  // endregion: passbelloutletconnected
 
   tie() {
     const bell = document.createElement("p")

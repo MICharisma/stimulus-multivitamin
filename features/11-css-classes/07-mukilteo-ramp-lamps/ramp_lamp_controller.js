@@ -15,17 +15,25 @@ export default class extends Controller {
   static targets = ["rampName", "lamp", "reading"]
   static values = { state: String }
 
+  // region: statevaluechanged
+  // focus: stateValueChanged
   stateValueChanged(state) {
     this.lampTarget.classList.remove(this.openClass, this.movingClass, this.closedClass)
     const token = this.tokenFor(state)
     if (token) this.lampTarget.classList.add(token)
     this.render(state)
   }
+  // endregion: statevaluechanged
 
+  // region: statevalue
+  // focus: stateValue
   chooseState({ currentTarget: { value } }) {
     this.stateValue = value
   }
+  // endregion: statevalue
 
+  // region: switch
+  // focus: hasMovingClass
   tokenFor(state) {
     switch (state) {
       case "open":
@@ -35,6 +43,7 @@ export default class extends Controller {
       case "closed":
         return this.hasClosedClass ? this.closedClass : ""
       default:
+  // endregion: switch
         return ""
     }
   }

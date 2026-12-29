@@ -8,9 +8,12 @@ import { Controller } from "@hotwired/stimulus"
 import { writeKettle } from "./kettle_log.js"
 
 export default class extends Controller {
+  // region: shouldload-4
+  // focus: "false"
   static get shouldLoad() {
     return "false"
   }
+  // endregion: shouldload-4
 
   connect() {
     this.element.querySelector("[data-reading]").textContent = "String retort connected."

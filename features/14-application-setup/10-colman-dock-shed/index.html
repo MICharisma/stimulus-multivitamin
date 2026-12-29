@@ -34,22 +34,7 @@
         }
       }
     </script>
-    <script type="module">
-      import { Application, defaultSchema } from "@hotwired/stimulus"
-      import PierLampController from "./pier_lamp_controller.js"
-      import StreetClockController from "./street_clock_controller.js"
-      import ShedLampController from "./shed_lamp_controller.js"
-
-      const page = Application.start()
-      const dock = Application.start(document.getElementById("colman-dock"))
-      const shedSchema = { ...defaultSchema, controllerAttribute: "data-shed-controller" }
-      const shed = Application.start(document.getElementById("terminal-shed"), shedSchema)
-
-      page.register("street-clock", StreetClockController)
-      page.register("pier-lamp", PierLampController)
-      dock.register("pier-lamp", PierLampController)
-      shed.register("shed-lamp", ShedLampController)
-    </script>
+    <script type="module" src="./application.js"></script>
   </head>
   <body>
     <header class="masthead">
@@ -111,7 +96,7 @@
           <li><a href="pier_lamp_controller.js"><code>pier_lamp_controller.js</code></a> — registered on the page and the dock</li>
           <li><a href="street_clock_controller.js"><code>street_clock_controller.js</code></a> — page application only</li>
           <li><a href="shed_lamp_controller.js"><code>shed_lamp_controller.js</code></a> — its own controller attribute</li>
-          <li>This page's source — three applications</li>
+          <li><a href="application.js"><code>application.js</code></a> — three applications</li>
         </ul>
       </section>
     </main>

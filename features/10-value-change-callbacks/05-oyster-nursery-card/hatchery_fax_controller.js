@@ -11,11 +11,14 @@ import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
   static targets = ["status"]
+  // region: menuvaluechanged
+  // focus: menuValueChanged
   static values = { menu: Array }
 
   menuValueChanged() {
     this.statusTarget.textContent = "The fax was read."
   }
+  // endregion: menuvaluechanged
 
   connect() {
     this.statusTarget.textContent = "The fax connected."

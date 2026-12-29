@@ -13,19 +13,28 @@ export default class extends Controller {
   static targets = ["reading", "log"]
   static values = { berthName: String, draftFeet: Number }
 
+  // region: berthnamevaluechanged
+  // focus: berthNameValueChanged
   berthNameValueChanged(berthName, previousName) {
     this.paint()
     this.record(`Berth ${shown(berthName)}, previous ${shown(previousName)}.`)
   }
+  // endregion: berthnamevaluechanged
 
+  // region: draftfeetvaluechanged
+  // focus: draftFeetValueChanged
   draftFeetValueChanged(draftFeet, previousDraft) {
     this.paint()
     this.record(`Draft ${shown(draftFeet)}, previous ${shown(previousDraft)}.`)
   }
+  // endregion: draftfeetvaluechanged
 
   chalkFromBoard() {
+    // region: berthnamevalue
+    // focus: berthNameValue
     this.berthNameValue = "Union"
     this.draftFeetValue = 16
+    // endregion: berthnamevalue
     this.record("The board chalked Union at 16 ft.")
   }
 

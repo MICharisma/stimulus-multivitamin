@@ -30,6 +30,8 @@ export default class extends Controller {
     this.recalculate()
   }
 
+  // region: dataset
+  // focus: cartLineQuantityValue
   recalculate() {
     const lines = this.lineTargets.map((line) => ({
       quantity: Number(line.dataset.cartLineQuantityValue),
@@ -37,6 +39,7 @@ export default class extends Controller {
     }))
     const itemCount = lines.reduce((count, line) => count + line.quantity, 0)
     const subtotalCents = lines.reduce((sum, line) => sum + line.quantity * line.unitPriceCents, 0)
+  // endregion: dataset
     const qualifiesForFreeShipping = subtotalCents >= this.freeShippingThresholdCentsValue
     const shippingCents = itemCount === 0 || qualifiesForFreeShipping ? 0 : this.shippingCentsValue
 

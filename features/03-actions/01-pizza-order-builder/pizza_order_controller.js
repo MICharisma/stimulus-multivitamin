@@ -42,11 +42,14 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: currenttarget
+  // focus: currentTarget: toppingBox
   toggleTopping({ currentTarget: toppingBox }) {
     const topping = toppingBox.closest("label").textContent.trim()
     this.statusTarget.textContent = toppingBox.checked ? `Added ${topping}.` : `Removed ${topping}.`
     this.render()
   }
+  // endregion: currenttarget
 
   clearToppings() {
     for (const toppingBox of this.toppingTargets) toppingBox.checked = false

@@ -14,8 +14,11 @@ export default class extends Controller {
   }
 
   hear(event) {
+    // region: customevent-detail
+    // focus: tape.push
     event.detail.tape.push("station")
     this.lineTarget.textContent = `Station heard ${event.detail.vessel}.`
+    // endregion: customevent-detail
   }
 
   clear() {

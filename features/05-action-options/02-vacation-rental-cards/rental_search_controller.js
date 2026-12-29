@@ -18,6 +18,8 @@ export default class extends Controller {
     this.renderSaved()
   }
 
+  // region: currenttarget-3
+  // focus: card.dataset.listingSlug
   openListing({ currentTarget: card }) {
     const listing = this.listingsValue[card.dataset.listingSlug]
     this.detailHeadingTarget.textContent = listing.name
@@ -25,13 +27,17 @@ export default class extends Controller {
     this.detailTarget.hidden = false
     this.statusTarget.textContent = `Opened ${listing.name}. The click reached the card because nothing called stopPropagation().`
   }
+  // endregion: currenttarget-3
 
+  // region: currenttarget
+  // focus: saveButton
   saveListing({ currentTarget: saveButton }) {
     const listing = this.listingsValue[saveButton.dataset.listingSlug]
     if (!this.savedSlugs.includes(listing.slug)) this.savedSlugs.push(listing.slug)
     this.renderSaved()
     this.statusTarget.textContent = `Saved ${listing.name} to your trip. :stop kept the card from opening.`
   }
+  // endregion: currenttarget
 
   copyListingLink({ currentTarget: shareButton }) {
     const listing = this.listingsValue[shareButton.dataset.listingSlug]

@@ -31,21 +31,30 @@ export default class extends Controller {
     this.renderMonth()
   }
 
+  // region: keydown-down
+  // focus: this.filterName(event)
   moveByDay(event) {
     event.preventDefault()
     const delta = { left: -1, right: 1, up: -7, down: 7 }[this.filterName(event)]
     this.shiftFocusedDay(delta)
   }
+  // endregion: keydown-down
 
+  // region: keydown-page-down
+  // focus: "PageDown"
   moveByMonth(event) {
     event.preventDefault()
     this.shiftMonth(event.key === "PageDown" ? 1 : -1)
   }
+  // endregion: keydown-page-down
 
+  // region: keydown-alt-page-down-4
+  // focus: 12
   moveByYear(event) {
     event.preventDefault()
     this.shiftMonth(event.key === "PageDown" ? 12 : -12)
   }
+  // endregion: keydown-alt-page-down-4
 
   moveToMonthStart(event) {
     event.preventDefault()

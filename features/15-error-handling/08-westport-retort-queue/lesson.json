@@ -1,0 +1,64 @@
+{
+  "title": "Westport retort queue",
+  "source": "retort_chart_controller.js",
+  "steps": [
+    {
+      "label": "Send the synchronous chart failure to the reporter",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "throw",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reject an async save even before an await",
+      "api": "async",
+      "regions": [
+        {
+          "name": "async",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reject another after yielding",
+      "api": "await",
+      "regions": [
+        {
+          "name": "await",
+          "role": "primary"
+        },
+        {
+          "name": "async",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Return a rejected promise from an ordinary method",
+      "api": "Promise.reject",
+      "regions": [
+        {
+          "name": "promise-reject",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare the rejected tasks with the normal error tape",
+      "api": "unhandledrejection",
+      "regions": [
+        {
+          "name": "index.html#unhandledrejection",
+          "role": "primary"
+        },
+        {
+          "name": "promise-reject",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

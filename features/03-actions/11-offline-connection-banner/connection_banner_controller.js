@@ -24,12 +24,15 @@ export default class extends Controller {
     clearTimeout(this.hideTimer)
   }
 
+  // region: showoffline
+  // focus: showOffline
   showOffline() {
     clearTimeout(this.hideTimer)
     this.element.dataset.connection = "offline"
     this.messageTarget.textContent = "You're offline. New notes stay on this tablet and go out when the connection comes back."
     this.element.hidden = false
   }
+  // endregion: showoffline
 
   showOnline() {
     this.element.dataset.connection = "online"

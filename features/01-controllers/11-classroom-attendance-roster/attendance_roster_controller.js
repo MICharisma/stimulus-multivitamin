@@ -14,7 +14,10 @@ export default class extends Controller {
   static targets = ["periodChoice", "rosterRows", "student", "tally", "loadStatus", "submitStatus"]
 
   initialize() {
+    // region: map
+    // focus: new Map()
     this.marksByPeriod = new Map()
+    // endregion: map
     this.submittedPeriods = new Set()
     this.displayedPeriod = null
   }
@@ -35,7 +38,10 @@ export default class extends Controller {
       // A teacher flipping quickly through periods can outrun the network.
       if (this.periodChoiceTarget.value !== requestedPeriod) return
       this.displayedPeriod = requestedPeriod
+      // region: innerhtml
+      // focus: innerHTML
       this.rosterRowsTarget.innerHTML = rosterRows
+      // endregion: innerhtml
       this.loadStatusTarget.textContent = ""
     } catch (error) {
       this.displayedPeriod = requestedPeriod

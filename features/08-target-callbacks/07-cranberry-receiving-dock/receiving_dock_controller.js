@@ -25,6 +25,8 @@ export default class extends Controller {
     this.note("dock open")
   }
 
+  // region: berrytargetconnected
+  // focus: berryTargetConnected
   berryTargetConnected(berry) {
     this.note(`connected ${berry.dataset.variety}`)
   }
@@ -32,6 +34,7 @@ export default class extends Controller {
   berryTargetDisconnected(berry) {
     const packedIn = berry.parentElement?.dataset?.toteName
     const where = berry.isConnected
+  // endregion: berrytargetconnected
       ? "still on the dock"
       : packedIn
         ? `left the dock, still packed in ${packedIn}`
@@ -45,29 +48,41 @@ export default class extends Controller {
     for (const variety of ["Early Black", "Howes"]) {
       tote.append(this.berryElement(variety, "tote"))
     }
+    // region: documentfragment
+    // focus: createDocumentFragment
     const fragment = document.createDocumentFragment()
     fragment.append(tote)
     this.slipTarget.append(fragment)
     this.noticeTarget.textContent = `Action line: getter already lists ${this.varietyNames()}. The ledger had not stamped Early Black or Howes yet.`
+    // endregion: documentfragment
   }
 
   reprintSlip() {
+    // region: innerhtml
+    // focus: innerHTML
     this.slipTarget.innerHTML = [
       this.berryMarkup("Stevens", "loose"),
       this.berryMarkup("Mullica Queen", "loose")
     ].join("")
     this.noticeTarget.textContent = `Action line: getter already lists ${this.varietyNames()}. The ledger had not stamped the reprint yet.`
+    // endregion: innerhtml
   }
 
+  // region: insertadjacenthtml
+  // focus: insertAdjacentHTML
   lateTruck() {
     this.slipTarget.insertAdjacentHTML("beforeend", this.berryMarkup("Ben Lear", "loose"))
     this.noticeTarget.textContent = `Action line: getter already lists ${this.varietyNames()}. The ledger had not stamped Ben Lear yet.`
   }
+  // endregion: insertadjacenthtml
 
+  // region: clonenode
+  // focus: cloneNode
   stampStandardBox() {
     this.slipTarget.append(this.boxBlueprintTarget.content.cloneNode(true))
     this.noticeTarget.textContent = `Action line: getter already lists ${this.varietyNames()}. The ledger had not stamped Crimson Queen yet.`
   }
+  // endregion: clonenode
 
   berryElement(variety, packed) {
     const berry = document.createElement("p")

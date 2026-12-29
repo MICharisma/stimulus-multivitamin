@@ -74,10 +74,13 @@
           <dt>Shade value</dt><dd>FALSE, stored as a boolean value</dd>
           <dt>Moisture</dt><dd>damp, a plain data attribute</dd>
         </dl>
+        <!-- region: data-param -->
+        <!-- focus: liters-param -->
         <button type="button" data-action="greenhouse-bed#pour"
                 data-greenhouse-bed-liters-param="1.5"
                 data-greenhouse-bed-shaded-param="FALSE"
                 data-greenhouse-bed-bed-code-param="08">
+        <!-- endregion: data-param -->
           Pour 1.5 liters
         </button>
         <p class="pour-report" data-greenhouse-bed-target="report" hidden aria-live="polite"></p>

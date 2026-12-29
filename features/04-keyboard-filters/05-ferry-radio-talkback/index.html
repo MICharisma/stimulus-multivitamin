@@ -63,8 +63,11 @@
     </header>
 
     <main>
+      <!-- region: keyup-space-window -->
+      <!-- focus: keyup.space@window -->
       <section class="scenario" data-controller="ferry-radio"
-               data-action="keydown.space@window->ferry-radio#startTalkback keyup.space@window->ferry-radio#endTalkback keypress.space@window->ferry-radio#recordSpaceKeypress keydown.esc@window->ferry-radio#cancelTalkback keypress.esc@window->ferry-radio#recordEscKeypress">
+               data-action="keydown.space@window->ferry-radio#startTalkback keyup.space@window->ferry-radio#endTalkback keypress.space@window->ferry-radio#recordSpaceKeypress keydown.esc@window->ferry-radio#cancelTalkback keypress.esc@window->ferry-radio#recordEscKeypress blur@window->ferry-radio#releaseChannel">
+      <!-- endregion: keyup-space-window -->
         <h2>Portage Bay Ferry · Operations desk</h2>
         <div class="radio-face">
           <div class="tx-lamp" data-ferry-radio-target="indicator" data-state="clear" aria-live="polite">RX</div>

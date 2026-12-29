@@ -24,7 +24,8 @@ connects.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | Three applications: document, body, and the board |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | Three applications: document, body, and the board |
 | [`office_clock_controller.js`](office_clock_controller.js) | Head watch, registered on the document and the body |
 | [`range_board_controller.js`](range_board_controller.js) | Controller on the board root |
 | [`range_lamp_controller.js`](range_lamp_controller.js) | Lamp inside the board |

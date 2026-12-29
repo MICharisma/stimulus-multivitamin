@@ -14,6 +14,8 @@ export default class extends Controller {
   static targets = ["summary", "log"]
   static values = { station: String, soundOn: Boolean, bearing: Number }
 
+  // region: initialize
+  // focus: initialize
   initialize() {
     this.persist = true
     const stored = readStore()
@@ -22,11 +24,15 @@ export default class extends Controller {
     if (typeof stored.soundOn === "boolean") this.soundOnValue = stored.soundOn
     if (typeof stored.bearing === "number") this.bearingValue = stored.bearing
   }
+  // endregion: initialize
 
+  // region: stationvaluechanged
+  // focus: stationValueChanged
   stationValueChanged() {
     this.paint()
     this.store()
   }
+  // endregion: stationvaluechanged
 
   soundOnValueChanged() {
     this.paint()

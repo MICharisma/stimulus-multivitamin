@@ -66,8 +66,11 @@
     </header>
 
     <main>
+      <!-- region: keydown-meta-k-window -->
+      <!-- focus: keydown.meta+k@window -->
       <section class="scenario" data-controller="command-palette"
                data-action="keydown.meta+k@window->command-palette#togglePalette keydown.ctrl+k@window->command-palette#togglePalette">
+      <!-- endregion: keydown-meta-k-window -->
         <h2>Mercy Harbor · Chart RFC-18402 · Marisol Keene</h2>
         <div class="chart-shell">
           <p class="muted">Office visit · 12 Oct 2026 · Dr. Anjali Rao. Press Ctrl+K (or ⌘K) from the notes.</p>
@@ -80,10 +83,13 @@
 
         <div class="palette-overlay" data-command-palette-target="dialog" hidden>
           <div class="palette" role="dialog" aria-modal="true" aria-label="Command palette">
+            <!-- region: keydown-esc -->
+            <!-- focus: keydown.esc -->
             <input type="text" data-command-palette-target="search" autocomplete="off" spellcheck="false" role="combobox"
                    aria-autocomplete="list" aria-expanded="true" aria-controls="palette-list"
                    placeholder="Jump to a command…"
                    data-action="input->command-palette#filterCommands keydown.down->command-palette#moveActive keydown.up->command-palette#moveActive keydown.home->command-palette#moveToEdge keydown.end->command-palette#moveToEdge keydown.enter->command-palette#runActive keydown.esc->command-palette#closeFromKey">
+            <!-- endregion: keydown-esc -->
             <ul class="palette-list" id="palette-list" role="listbox" data-command-palette-target="list"></ul>
             <p class="palette-empty" data-command-palette-target="empty" hidden>No commands match.</p>
           </div>

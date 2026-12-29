@@ -9,7 +9,10 @@ import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
   static targets = ["reading"]
+  // region: array
+  // focus: Array
   static values = { menu: Array }
+  // endregion: array
 
   takeOrder() {
     try {

@@ -1,0 +1,58 @@
+{
+  "title": "Maple sugar shack",
+  "source": "sugar_shack_controller.js",
+  "steps": [
+    {
+      "label": "Define the pan name as a string",
+      "api": "static values",
+      "regions": [
+        {
+          "name": "static-values",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Supply the North arch attribute in kebab case",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "index.html#data-value",
+          "role": "primary"
+        },
+        {
+          "name": "static-values",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish a missing name from an empty pan label",
+      "api": "hasEvaporatorNameValue",
+      "regions": [
+        {
+          "name": "hasevaporatornamevalue",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Write a new pan name through the setter",
+      "api": "evaporatorNameValue",
+      "regions": [
+        {
+          "name": "evaporatornamevalue",
+          "role": "primary"
+        },
+        {
+          "name": "hasevaporatornamevalue",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

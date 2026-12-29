@@ -1,0 +1,44 @@
+{
+  "title": "County bus route card",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give the last stop two names",
+      "api": "data-*-target",
+      "regions": [
+        {
+          "name": "data-target",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the route in order and its terminus separately",
+      "api": "stopTargets",
+      "regions": [
+        {
+          "name": "route_card_controller.js#stoptargets",
+          "role": "primary"
+        },
+        {
+          "name": "data-target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check that both getters return the same node",
+      "api": "terminusTarget",
+      "regions": [
+        {
+          "name": "route_card_controller.js#terminustarget",
+          "role": "primary"
+        },
+        {
+          "name": "route_card_controller.js#stoptargets",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

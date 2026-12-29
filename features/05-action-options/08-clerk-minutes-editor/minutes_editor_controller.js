@@ -18,12 +18,15 @@ export default class extends Controller {
     this.statusTarget.textContent = "Draft unsaved. Ctrl+S or ⌘S saves without the browser Save dialog."
   }
 
+  // region: defaultprevented
+  // focus: defaultPrevented
   saveDraft(event) {
     this.saveCount += 1
     const stamp = new Date().toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", second: "2-digit" })
     this.savedAtTarget.textContent = `Saved at ${stamp} (defaultPrevented=${event.defaultPrevented}). Saves this visit: ${this.saveCount}.`
     this.statusTarget.textContent = "Draft saved from the window listener. :prevent already cancelled the browser Save dialog."
   }
+  // endregion: defaultprevented
 
   openFind() {
     this.findPanelTarget.hidden = false
@@ -31,6 +34,8 @@ export default class extends Controller {
     this.statusTarget.textContent = "Find is open. Enter finds; Escape closes. Both use :prevent."
   }
 
+  // region: defaultprevented-4
+  // focus: defaultPrevented
   findPassage(event) {
     const needle = this.findFieldTarget.value.trim().toLowerCase()
     const haystack = this.bodyTarget.value.toLowerCase()
@@ -38,6 +43,7 @@ export default class extends Controller {
       this.matchCountTarget.textContent = "Type a word to find."
       this.statusTarget.textContent = `Find ran (defaultPrevented=${event.defaultPrevented}) with an empty query, so the wrapping form did not submit.`
       return
+  // endregion: defaultprevented-4
     }
     const matches = haystack.split(needle).length - 1
     this.matchCountTarget.textContent = matches === 1 ? "1 match in the minutes." : `${matches} matches in the minutes.`

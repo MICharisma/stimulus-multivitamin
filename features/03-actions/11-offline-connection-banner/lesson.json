@@ -1,0 +1,72 @@
+{
+  "title": "Offline connection banner",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give the connection banner the window events",
+      "api": "offline@window",
+      "regions": [
+        {
+          "name": "offline-window",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Mark the outage on the banner",
+      "api": "showOffline",
+      "regions": [
+        {
+          "name": "connection_banner_controller.js#showoffline",
+          "role": "primary"
+        },
+        {
+          "name": "offline-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Let the notes panel listen independently for reconnection",
+      "api": "online@window",
+      "regions": [
+        {
+          "name": "online-window",
+          "role": "primary"
+        },
+        {
+          "name": "connection_banner_controller.js#showoffline",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check visibility and connectivity before retrying",
+      "api": "visibilitychange@document",
+      "regions": [
+        {
+          "name": "job_notes_controller.js#visibilitychange-document",
+          "role": "primary"
+        },
+        {
+          "name": "online-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Deliver queued notes in order",
+      "api": "for...of",
+      "regions": [
+        {
+          "name": "job_notes_controller.js#for-of",
+          "role": "primary"
+        },
+        {
+          "name": "job_notes_controller.js#visibilitychange-document",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

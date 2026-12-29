@@ -78,8 +78,14 @@
           <p id="order-reading" class="reading" data-pilot-order-target="order">Order is waiting.</p>
           <p id="deck-reading" class="reading" data-pilot-order-target="deck">Deck is waiting.</p>
           <div class="actions">
+            <!-- region: data-action -->
+            <!-- focus: pilot-order#jamWinch -->
             <button type="button" id="file-order" data-action="pilot-order#fileOrder pilot-order#jamWinch pilot-order#stampDeck">File the Sekiu order</button>
+            <!-- endregion: data-action -->
+            <!-- region: data-action-5 -->
+            <!-- focus: pilot-order#soundMissing -->
             <button type="button" id="sound-missing" data-action="pilot-order#soundMissing">Sound the missing horn</button>
+            <!-- endregion: data-action-5 -->
           </div>
         </article>
 

@@ -102,7 +102,10 @@
             <h3>Your tickets</h3>
             <p class="ticket-total">Due <span data-box-office-target="total"></span></p>
             <p>
+              <!-- region: prevent-once -->
+              <!-- focus: :prevent:once -->
               <a class="charge-link" href="receipt/" data-action="click->box-office#charge:prevent:once">Charge card</a>
+              <!-- endregion: prevent-once -->
             </p>
             <p class="show-status" data-box-office-target="status">Pick a section and charge the card. Double-click the link: the second click never runs.</p>
             <p class="receipt-card" data-box-office-target="receipt" hidden></p>

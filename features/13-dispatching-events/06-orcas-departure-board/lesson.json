@@ -1,0 +1,58 @@
+{
+  "title": "Orcas departure board",
+  "source": "departure_board_controller.js",
+  "steps": [
+    {
+      "label": "Choose whether a departure may be vetoed",
+      "api": "cancelable",
+      "regions": [
+        {
+          "name": "cancelable",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Let the harbor master request a hold",
+      "api": "preventDefault",
+      "regions": [
+        {
+          "name": "harbor_master_controller.js#preventdefault",
+          "role": "primary"
+        },
+        {
+          "name": "cancelable",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Log the same departure at the wharf",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "wharf_hand_controller.js#defaultprevented",
+          "role": "primary"
+        },
+        {
+          "name": "harbor_master_controller.js#preventdefault",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Decide whether to release the vessel after dispatch",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "defaultprevented-4",
+          "role": "primary"
+        },
+        {
+          "name": "wharf_hand_controller.js#defaultprevented",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

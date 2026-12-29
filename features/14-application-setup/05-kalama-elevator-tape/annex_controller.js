@@ -14,6 +14,8 @@ export default class extends Controller {
   static binKind = "oats"
   static targets = ["reading"]
 
+  // region: connect
+  // focus: connect
   connect() {
     if (this.element.id === "seeded-bin") {
       writeTape("seeded connect.")
@@ -22,7 +24,10 @@ export default class extends Controller {
     writeTape("annex connect.")
     this.readingTarget.textContent = "Annex connected."
   }
+  // endregion: connect
 
+  // region: afterload-4
+  // focus: afterLoad
   static afterLoad(identifier, application) {
     writeTape(`${identifier} afterLoad start ${this.binKind}.`)
     const bin = document.createElement("p")
@@ -32,4 +37,5 @@ export default class extends Controller {
     application.element.querySelector("#annex-floor").append(bin)
     writeTape("annex afterLoad end.")
   }
+  // endregion: afterload-4
 }

@@ -25,6 +25,8 @@ export default class extends Controller {
       this.lastWarn = String(args[0])
       originalWarn.apply(console, args)
     }
+    // region: retortshelloutletelements
+    // focus: retortShellOutletElements
     const outlets = this.retortShellOutlets
     console.warn = originalWarn
     const elementIds = this.retortShellOutletElements.map((element) => element.id)
@@ -32,6 +34,7 @@ export default class extends Controller {
     const basketPlace = elementIds.includes(basketId) ? "included" : "excluded"
     this.readingTarget.textContent = [
       `hasRetortShellOutlet ${this.hasRetortShellOutlet}.`,
+    // endregion: retortshelloutletelements
       `Elements ${elementIds.join(" ")}.`,
       `Outlets ${outlets.length}.`,
       `Basket ${basketId} ${basketPlace}.`,
@@ -40,11 +43,16 @@ export default class extends Controller {
     ].join(" ")
   }
 
+  // region: retortshelloutletconnected
+  // focus: retortShellOutletConnected
   retortShellOutletConnected(_outlet, element) {
     const cook = element.dataset.cook || "missing"
     this.write(`Connected ${element.id}. Cook ${cook}.`)
   }
+  // endregion: retortshelloutletconnected
 
+  // region: retortshelloutlet
+  // focus: retortShellOutlet
   readShell() {
     try {
       const shell = this.retortShellOutlet
@@ -53,10 +61,14 @@ export default class extends Controller {
       this.faultTarget.textContent = `${error.name}: ${error.message}`
     }
   }
+  // endregion: retortshelloutlet
 
+  // region: registershell
+  // focus: registerShell
   registerShell() {
     this.application.register("retort-shell", RetortShellController)
     this.write("Registered retort-shell.")
+  // endregion: registershell
   }
 
   write(line) {

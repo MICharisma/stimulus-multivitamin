@@ -90,9 +90,12 @@
         <a href="#departments">Browse departments</a>
       </aside>
 
+      <!-- region: resize-window -->
+      <!-- focus: resize@window -->
       <div class="scenario" data-controller="navigation-drawer"
            data-navigation-drawer-wide-layout-query-value="(min-width: 60rem)"
            data-action="keydown@document->navigation-drawer#closeOnEscape hashchange@window->navigation-drawer#openForHash resize@window->navigation-drawer#adaptToWidth">
+      <!-- endregion: resize-window -->
         <header class="store-header">
           <button type="button" class="menu-button" aria-controls="departments" aria-expanded="false"
                   data-navigation-drawer-target="menuButton" data-action="navigation-drawer#toggle">

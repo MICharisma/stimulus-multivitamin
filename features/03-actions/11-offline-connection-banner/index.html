@@ -77,15 +77,21 @@
     </header>
 
     <main>
+      <!-- region: offline-window -->
+      <!-- focus: offline@window -->
       <div class="connection-banner" role="status" data-controller="connection-banner"
            data-connection-banner-reconnected-notice-seconds-value="4"
            data-action="offline@window->connection-banner#showOffline online@window->connection-banner#showOnline" hidden>
+      <!-- endregion: offline-window -->
         <span aria-hidden="true">●</span>
         <span data-connection-banner-target="message"></span>
       </div>
 
+      <!-- region: online-window -->
+      <!-- focus: online@window -->
       <section class="scenario" data-controller="job-notes" data-job-notes-delivery-url-value="dispatch/note-received.json"
                data-action="online@window->job-notes#sendQueuedNotes visibilitychange@document->job-notes#sendQueuedNotesIfVisible">
+      <!-- endregion: online-window -->
         <h2>Northgate Heating &amp; Air · Work order 4471</h2>
         <dl class="work-order">
           <div><dt>Customer</dt><dd>Ruth Okonkwo · 18 Larch Court</dd></div>

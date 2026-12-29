@@ -13,17 +13,26 @@ export default class extends Controller {
   static targets = ["figure", "column", "record", "status"]
   static values = { retortName: String, temperature: Number }
 
+  // region: temperaturevaluechanged
+  // focus: temperatureValueChanged
   temperatureValueChanged(temperature) {
     this.figureTarget.textContent = `${temperature}°F`
     this.columnTarget.style.width = `${Math.min(100, Math.round(temperature / 3))}%`
     this.columnTarget.setAttribute("aria-valuenow", String(temperature))
     this.columnTarget.setAttribute("aria-valuemin", "0")
     this.columnTarget.setAttribute("aria-valuemax", "300")
+  // endregion: temperaturevaluechanged
+    // region: recordtarget
+    // focus: recordTarget
     this.recordTarget.value = String(temperature)
     this.statusTarget.textContent = `Retort ${this.retortNameValue} is at ${temperature}°F.`
   }
+    // endregion: recordtarget
 
+  // region: setretorttemperature
+  // focus: setRetortTemperature
   officeSets255() {
     setRetortTemperature(this.element, 255)
   }
+  // endregion: setretorttemperature
 }

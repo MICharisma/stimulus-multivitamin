@@ -13,16 +13,22 @@ export default class extends Controller {
   static targets = ["reading", "log"]
   static values = { place: String, sounding: Boolean, guard: Boolean }
 
+  // region: soundingvaluechanged
+  // focus: soundingValueChanged
   soundingValueChanged(sounding, previous) {
     if (this.guardValue && sounding === previous) {
       this.record(`Guard held ${shown(sounding)} against ${shown(previous)}.`)
       return
     }
+  // endregion: soundingvaluechanged
+    // region: target
+    // focus: this.readingTarget
     const place = this.placeValue
     const voice = sounding ? "ringing" : "silent"
     this.readingTarget.textContent = `${place} is ${voice}.`
     this.record(`${place} ${shown(sounding)}, previous ${shown(previous)}.`)
   }
+    // endregion: target
 
   record(line) {
     const item = document.createElement("li")

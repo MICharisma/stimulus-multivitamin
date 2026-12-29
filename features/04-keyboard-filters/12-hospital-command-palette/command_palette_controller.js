@@ -33,12 +33,17 @@ export default class extends Controller {
     if (this.isOpen) this.close()
   }
 
+  // region: preventdefault
+  // focus: preventDefault
   togglePalette(event) {
     event.preventDefault()
     if (this.isOpen) this.close()
     else this.open(event)
   }
+  // endregion: preventdefault
 
+  // region: event-target
+  // focus: event.target
   open(event) {
     this.returnFocusTo = event.target instanceof HTMLElement ? event.target : document.activeElement
     this.isOpen = true
@@ -46,9 +51,12 @@ export default class extends Controller {
     this.dialogTarget.hidden = false
     this.filterCommands()
     this.searchTarget.focus()
+  // endregion: event-target
     this.statusTarget.textContent = "Command palette open. Type to filter, arrows to move, Enter to run."
   }
 
+  // region: focus
+  // focus: returnFocusTo?.focus
   close() {
     if (!this.isOpen) return
     this.isOpen = false
@@ -56,6 +64,7 @@ export default class extends Controller {
     this.returnFocusTo?.focus?.()
     this.statusTarget.textContent = "Palette closed."
   }
+  // endregion: focus
 
   closeFromKey(event) {
     event.preventDefault()

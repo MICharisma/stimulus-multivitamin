@@ -1,0 +1,156 @@
+[
+  {
+    "id": "middle-watch",
+    "title": "Four aboard the Mary Jane",
+    "intro": "The relief crew sees four people on the board. Before handing over, check what changed on the water and who is still owed supper.",
+    "stops": [
+      {
+        "slot": "F07E01",
+        "task": "Read the tide at the terminal. Compare an advisory with a slip that was never posted."
+      },
+      {
+        "slot": "F08E13",
+        "task": "Find Mary Jane on the fairway and watch the count as the next sheet comes in."
+      },
+      {
+        "slot": "F09E13",
+        "task": "Set out the bowls in Mary Jane’s galley. Keep the printed lot code intact."
+      },
+      {
+        "slot": "F10E13",
+        "task": "Take the corrected height from Bush Point. See why the pilot gets only the last call."
+      },
+      {
+        "slot": "F13E07",
+        "task": "Have the keeper sign the slate. Which listeners heard the relief?"
+      }
+    ]
+  },
+  {
+    "id": "last-crossing",
+    "title": "The last crossing",
+    "intro": "A traveler planning a night sailing has a card declined at Mukilteo. Get the trip back on track and follow the signals that let a ferry leave.",
+    "stops": [
+      {
+        "slot": "F10E11",
+        "task": "Select the route and a night crossing. Reload and check which settings survived."
+      },
+      {
+        "slot": "F15E02",
+        "task": "Trigger the void fare. Compare the traveler’s message with the clerk’s log."
+      },
+      {
+        "slot": "F11E07",
+        "task": "Move the ramp at Mukilteo and check which light Clinton shows."
+      },
+      {
+        "slot": "F04E05",
+        "task": "Hold Space to speak to the wheelhouse, then release the channel."
+      },
+      {
+        "slot": "F13E06",
+        "task": "At Orcas, compare a departure the harbor master can hold with one the crew cannot cancel."
+      }
+    ]
+  },
+  {
+    "id": "cedar-loop",
+    "title": "Supper at Cedar Loop",
+    "intro": "A crew is packing for a night on the trail. A good order gets the shelter, the food and the count right.",
+    "stops": [
+      {
+        "slot": "F02E05",
+        "task": "Scroll through the outfitter’s stock and see when the next page arrives."
+      },
+      {
+        "slot": "F01E12",
+        "task": "Help Luis pick the correct bin. Count what reaches the tote."
+      },
+      {
+        "slot": "F05E05",
+        "task": "Visit a market stall and contact the grower. Check which visit log counted the click."
+      },
+      {
+        "slot": "F06E02",
+        "task": "Order bread by quantity. Compare a blank gift note with one the customer left out."
+      },
+      {
+        "slot": "F06E03",
+        "task": "Read the camp kitchen’s dinner card. Decide which ingredients can go on the shopping list."
+      }
+    ]
+  },
+  {
+    "id": "oyster-barge",
+    "title": "From nursery to retort",
+    "intro": "Follow the records a shellfish buyer needs from the nursery, the barge and the cook floor. Each station keeps its own ledger.",
+    "stops": [
+      {
+        "slot": "F10E05",
+        "task": "Read the seed tally and find the malformed line that keeps the hatchery fax from opening."
+      },
+      {
+        "slot": "F13E03",
+        "task": "Send the weight and grade of a Samish sack to the buyer."
+      },
+      {
+        "slot": "F14E07",
+        "task": "Take a hold out of service on the Nahcotta barge. Check what happens when the crew cuts it loose."
+      },
+      {
+        "slot": "F13E08",
+        "task": "Follow batch 14 to the belt and identify the pressure reading the two listeners share."
+      },
+      {
+        "slot": "F15E08",
+        "task": "Compare a jammed chart pencil with a rejected cook request."
+      }
+    ]
+  },
+  {
+    "id": "fog-desk",
+    "title": "A fog signal goes quiet",
+    "intro": "Track a silent horn from its dashboard to the shore desk. A logged call can be missing even when the operator pressed the button.",
+    "stops": [
+      {
+        "slot": "F14E01",
+        "task": "Check which application can see the office clock before comparing the lights."
+      },
+      {
+        "slot": "F09E03",
+        "task": "Read the silent and staffed indicators. A label that says no can still turn one on."
+      },
+      {
+        "slot": "F12E08",
+        "task": "Call the horn directly and compare the result with a broadcast from the same desk."
+      },
+      {
+        "slot": "F15E12",
+        "task": "Ring the stuck horn twice and check why only one report was filed."
+      }
+    ]
+  },
+  {
+    "id": "house-call",
+    "title": "A leak at the new house",
+    "intro": "Follow an inspection from the listing photos to the technician’s last note. Watch what survives when a view disappears or the network drops.",
+    "stops": [
+      {
+        "slot": "F02E09",
+        "task": "Browse the house photos. Move the carousel out of view and bring it back."
+      },
+      {
+        "slot": "F02E12",
+        "task": "Attach a local sample image to the inspection and watch what a replacement thumbnail owns."
+      },
+      {
+        "slot": "F03E05",
+        "task": "Find the repair supplies on the hardware site. Check what happens to the open menu when the screen widens."
+      },
+      {
+        "slot": "F03E11",
+        "task": "Take the service notes offline. Try a retry after the tablet reconnects."
+      }
+    ]
+  }
+]

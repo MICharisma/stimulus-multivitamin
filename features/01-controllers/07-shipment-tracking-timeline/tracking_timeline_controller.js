@@ -17,9 +17,12 @@ const scanTimeFormatter = new Intl.DateTimeFormat("en-US", {
   minute: "2-digit",
 })
 
+// region: controller
+// focus: static values
 export default class TrackingTimelineController extends Controller {
   static targets = ["timeline", "status", "nextScanButton"]
   static values = { scans: Array, upcomingScans: Array }
+// endregion: controller
 
   connect() {
     this.render()

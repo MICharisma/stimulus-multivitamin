@@ -70,7 +70,10 @@
       <section class="scenario" data-controller="csa-signup">
         <h2>Thornfield Organics · 2026 shares</h2>
         <div class="csa-grid">
+          <!-- region: prevent-once -->
+          <!-- focus: :prevent:once -->
           <form data-action="submit->csa-signup#joinShare:prevent:once" action="joined/">
+          <!-- endregion: prevent-once -->
             <fieldset>
               <legend>Share size</legend>
               <div class="share-choices">
@@ -94,14 +97,20 @@
           </form>
 
           <div>
+            <!-- region: prevent-self -->
+            <!-- focus: :prevent:self -->
             <div class="hold-card" data-action="click->csa-signup#holdShare:prevent:self">
+            <!-- endregion: prevent-self -->
               <strong>Hold this share</strong>
               <p class="muted">Click the card to hold. The nested link uses the same click.</p>
               <a id="hold-info" href="#hold-info">What's a hold?</a>
               <p class="hold-status" data-csa-signup-target="holdStatus">No hold yet.</p>
             </div>
 
+            <!-- region: self-prevent -->
+            <!-- focus: :self:prevent -->
             <div class="waitlist-card" data-action="click->csa-signup#joinWaitlist:self:prevent">
+            <!-- endregion: self-prevent -->
               <strong>Winter waitlist</strong>
               <p class="muted">Click the card to join. The nested link is a child.</p>
               <a id="waitlist-info" href="#waitlist-info">What's a waitlist?</a>

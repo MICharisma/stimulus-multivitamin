@@ -35,6 +35,8 @@
         }
       }
     </script>
+    <!-- region: application-handleerror -->
+    <!-- focus: detail.identifier -->
     <script type="module">
       import { Application } from "@hotwired/stimulus"
       import FareWindowController from "./fare_window_controller.js"
@@ -61,6 +63,7 @@
       application.register("fare-window", FareWindowController)
       application.register("departure-clock", DepartureClockController)
     </script>
+    <!-- endregion: application-handleerror -->
   </head>
   <body>
     <header class="masthead">

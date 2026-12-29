@@ -67,11 +67,17 @@
     <main class="bench">
       <section class="group" aria-labelledby="weights-heading">
         <h2 id="weights-heading">Weights</h2>
+        <!-- region: number -->
+        <!-- focus: 1_000 -->
         <section class="scenario slip" data-controller="weight-slip" data-weight-slip-pennyweights-value="1_000">
+        <!-- endregion: number -->
           <h3 data-weight-slip-target="slipName">Underscore slip</h3>
           <p class="reading" data-weight-slip-target="reading" aria-live="polite"></p>
         </section>
+        <!-- region: number-2 -->
+        <!-- focus: 1,200 -->
         <section class="scenario slip" data-controller="weight-slip" data-weight-slip-pennyweights-value="1,200">
+        <!-- endregion: number-2 -->
           <h3 data-weight-slip-target="slipName">Comma slip</h3>
           <p class="reading" data-weight-slip-target="reading" aria-live="polite"></p>
         </section>

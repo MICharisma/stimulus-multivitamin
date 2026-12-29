@@ -1,0 +1,72 @@
+{
+  "title": "Goose Point retort tickets",
+  "source": "retort_controller.js",
+  "steps": [
+    {
+      "label": "Include the batch and pressure in the cook event",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the batch at the cook floor",
+      "api": "CustomEvent.detail",
+      "regions": [
+        {
+          "name": "cook_floor_controller.js#customevent-detail",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Bind a second action at the belt",
+      "api": "@window",
+      "regions": [
+        {
+          "name": "index.html#window",
+          "role": "primary"
+        },
+        {
+          "name": "cook_floor_controller.js#customevent-detail",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the same pressure after bubbling",
+      "api": "CustomEvent.detail",
+      "regions": [
+        {
+          "name": "belt_clerk_controller.js#customevent-detail-4",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the last binding’s lot information on return",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "event-params",
+          "role": "primary"
+        },
+        {
+          "name": "belt_clerk_controller.js#customevent-detail-4",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

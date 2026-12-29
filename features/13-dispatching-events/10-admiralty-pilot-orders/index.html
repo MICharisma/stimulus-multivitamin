@@ -91,7 +91,10 @@
             <p id="tape" class="reading" data-pilot-boat-target="tape" aria-live="polite"></p>
           </article>
 
+          <!-- region: window -->
+          <!-- focus: hailed@window -->
           <p class="card" data-controller="early-watch" data-action="pilot-boat:cleared@window->early-watch#clear pilot-boat:hailed@window->early-watch#hear">
+          <!-- endregion: window -->
             <span id="early-line" data-early-watch-target="line"></span>
           </p>
           <p class="card" data-controller="late-watch" data-action="pilot-boat:hailed@window->late-watch#hear pilot-boat:cleared@window->late-watch#clear">

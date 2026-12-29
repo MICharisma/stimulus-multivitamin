@@ -1,0 +1,58 @@
+{
+  "title": "Autosaving draft editor",
+  "source": "draft_autosave_controller.js",
+  "steps": [
+    {
+      "label": "Capture the starting word count after restoring the draft",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Repaint progress when the editor returns",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Delay writing while the author is typing",
+      "api": "setTimeout",
+      "regions": [
+        {
+          "name": "settimeout",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Save a final pending edit before leaving",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "settimeout",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

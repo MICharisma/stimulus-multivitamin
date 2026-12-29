@@ -44,7 +44,8 @@ methods that are `async`.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | Reporter, logger, wires, and the late host |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | Reporter, logger, wires, and the late host |
 | [`pass_gate_controller.js`](pass_gate_controller.js) | Pass, slate, and rope |
 | [`pass_bell_controller.js`](pass_bell_controller.js) | The two option strings |
 | [`async_init_controller.js`](async_init_controller.js) | Async initialize and disconnect |

@@ -13,15 +13,21 @@ export default class extends Controller {
   static targets = ["reading", "log"]
   static values = { height: Number, place: String }
 
+  // region: heightvaluechanged
+  // focus: heightValueChanged
   heightValueChanged(height, previousHeight) {
     const place = this.placeValue
     this.readingTarget.textContent = `${place} reads ${height} ft.`
     this.record(`${place} ${height}, previous ${shown(previousHeight)}.`)
   }
+  // endregion: heightvaluechanged
 
+  // region: connect
+  // focus: connect
   connect() {
     this.record(`connect saw ${this.placeValue} at ${this.heightValue} ft.`)
   }
+  // endregion: connect
 
   raiseStaff() {
     this.heightValue = this.heightValue + 1

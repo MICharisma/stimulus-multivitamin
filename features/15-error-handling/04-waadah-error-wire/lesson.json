@@ -1,0 +1,78 @@
+{
+  "title": "Waadah error wire",
+  "source": "horn_wire_controller.js",
+  "steps": [
+    {
+      "label": "Start with a synchronous horn failure",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "throw",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Delegate the report to the default handler",
+      "api": "Application.handleError",
+      "regions": [
+        {
+          "name": "application.js#application-handleerror",
+          "role": "primary"
+        },
+        {
+          "name": "throw",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Record the property callback",
+      "api": "window.onerror",
+      "regions": [
+        {
+          "name": "application.js#window-onerror",
+          "role": "primary"
+        },
+        {
+          "name": "application.js#application-handleerror",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Lose the range after an await",
+      "api": "async",
+      "regions": [
+        {
+          "name": "async",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Listen for the rejected promise separately",
+      "api": "unhandledrejection",
+      "regions": [
+        {
+          "name": "application.js#unhandledrejection",
+          "role": "primary"
+        },
+        {
+          "name": "async",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Trigger a raw bell error outside Stimulus",
+      "api": "addEventListener",
+      "regions": [
+        {
+          "name": "application.js#addeventlistener",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

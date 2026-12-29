@@ -40,11 +40,14 @@ export default class extends Controller {
     return cheapestFit ?? null
   }
 
+  // region: target
+  // focus: monthlyTotalTargets
   recalculate() {
     for (const plan of this.plans) {
       const totalCell = this.monthlyTotalTargets.find((cell) => cell.dataset.planKey === plan.key)
       totalCell.textContent = `${priceFormatter.format(this.monthlyTotalFor(plan))}/mo`
     }
+  // endregion: target
 
     for (const planColumn of this.planTargets) {
       planColumn.classList.toggle("recommended", planColumn.dataset.planKey === this.recommendedPlanKey)

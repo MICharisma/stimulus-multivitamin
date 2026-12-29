@@ -24,7 +24,8 @@ actually gets a module.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | The loads, the unload, and the nested list |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | The loads, the unload, and the nested list |
 | [`buyer_board_controller.js`](buyer_board_controller.js) | Loaded from the array |
 | [`scale_house_controller.js`](scale_house_controller.js) | Loaded as a bare argument |
 | [`ice_hold_controller.js`](ice_hold_controller.js) | Skipped by `shouldLoad` |

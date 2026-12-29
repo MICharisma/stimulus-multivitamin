@@ -23,27 +23,42 @@ export default class extends Controller {
   }
 
   setHoopsToZero() {
+    // region: hoopcountvalue
+    // focus: = 0
     this.hoopCountValue = 0
+    // endregion: hoopcountvalue
     this.render()
   }
 
   clearHoopCount() {
+    // region: undefined
+    // focus: undefined
     this.hoopCountValue = undefined
+    // endregion: undefined
     this.render()
   }
 
   clearWoodName() {
+    // region: woodnamevalue
+    // focus: undefined
     this.woodNameValue = undefined
+    // endregion: woodnamevalue
     this.render()
   }
 
   writeNullWood() {
+    // region: null
+    // focus: null
     this.woodNameValue = null
+    // endregion: null
     this.render()
   }
 
   lowerFlag() {
+    // region: flaggedvalue
+    // focus: false
     this.flaggedValue = false
+    // endregion: flaggedvalue
     this.render()
   }
 

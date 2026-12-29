@@ -13,9 +13,12 @@ export default class extends Controller {
   static targets = ["summary", "log"]
   static values = { station: String, soundOn: Boolean, bearing: Number }
 
+  // region: stationvaluechanged-3
+  // focus: stationValueChanged
   stationValueChanged() {
     this.storeMarkup()
   }
+  // endregion: stationvaluechanged-3
 
   soundOnValueChanged() {
     this.storeMarkup()
@@ -25,6 +28,8 @@ export default class extends Controller {
     this.storeMarkup()
   }
 
+  // region: connect
+  // focus: connect
   connect() {
     const stored = readStore()
     if (!stored) {
@@ -34,6 +39,7 @@ export default class extends Controller {
     const sound = stored.soundOn ? "on" : "off"
     this.summaryTarget.textContent = `Restored in connect: ${stored.station}, sound ${sound}, bearing ${stored.bearing}.`
   }
+  // endregion: connect
 
   storeMarkup() {
     const payload = {

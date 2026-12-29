@@ -13,7 +13,10 @@ import { Controller } from "@hotwired/stimulus"
 import { textOf } from "../../../assets/readout.js"
 
 export default class extends Controller {
+  // region: static-targets
+  // focus: static targets
   static targets = ["stationName", "reading", "advisory", "slip", "report"]
+  // endregion: static-targets
 
   connect() {
     this.render()
@@ -24,11 +27,16 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: sliptargets
+  // focus: slipTargets
   readMissingSlip() {
     const count = this.slipTargets.length
     this.reportTarget.textContent = `hasSlipTarget ${this.hasSlipTarget}. slipTargets ${count}. ${this.slipLine}`
   }
+  // endregion: sliptargets
 
+  // region: sliptarget
+  // focus: this.slipTarget
   get slipLine() {
     try {
       return textOf(this.slipTarget)
@@ -36,10 +44,14 @@ export default class extends Controller {
       return message
     }
   }
+  // endregion: sliptarget
 
   render() {
+    // region: readingtargets
+    // focus: readingTargets
     const readings = Array.from(this.readingTargets, textOf).join(", ")
     const advisory = this.hasAdvisoryTarget ? textOf(this.advisoryTarget) : "No advisory posted"
     this.reportTarget.textContent = `${textOf(this.stationNameTarget)}: ${readings}. Advisory: ${advisory}.`
+    // endregion: readingtargets
   }
 }

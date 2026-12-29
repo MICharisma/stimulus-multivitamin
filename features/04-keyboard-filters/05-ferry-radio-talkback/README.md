@@ -28,4 +28,5 @@ Hold Space: the lamp goes TX and the log shows `keydown.space`, then
 usually `keypress.space`. Release: `keyup.space` and the lamp goes RX.
 Hold Space and press Escape: talkback cancels, and `keypress.esc` never
 appears in the log. Type in the incident log: Space inserts a space
-instead of opening the transmitter.
+instead of opening the transmitter. Hold Space and switch windows. The
+window’s blur action releases the channel even if the keyup goes elsewhere.

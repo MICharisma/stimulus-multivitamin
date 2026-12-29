@@ -1,0 +1,24 @@
+{
+  "name": "stimulus",
+  "title": "Stimulus Multivitamin",
+  "language": "javascript",
+  "grammar": "javascript",
+  "repo": "MICharisma/stimulus-multivitamin",
+  "features": [
+    "01-controllers",
+    "02-lifecycle-callbacks",
+    "03-actions",
+    "04-keyboard-filters",
+    "05-action-options",
+    "06-action-parameters",
+    "07-targets",
+    "08-target-callbacks",
+    "09-values",
+    "10-value-change-callbacks",
+    "11-css-classes",
+    "12-outlets",
+    "13-dispatching-events",
+    "14-application-setup",
+    "15-error-handling"
+  ]
+}

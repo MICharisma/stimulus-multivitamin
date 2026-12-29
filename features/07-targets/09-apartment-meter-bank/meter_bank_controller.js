@@ -18,8 +18,11 @@ export default class extends Controller {
   }
 
   readMeters() {
+    // region: metertargets
+    // focus: meterTargets
     const names = this.meterTargets.map((meter) => meter.dataset.meterName)
     const kilowattHours = this.meterTargets.reduce((total, meter) => total + Number(meter.dataset.kilowattHours), 0)
     this.totalTarget.textContent = `${this.element.dataset.bankName}: ${names.join(", ")} = ${kilowattHours} kWh.`
+    // endregion: metertargets
   }
 }

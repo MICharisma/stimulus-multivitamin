@@ -1,0 +1,72 @@
+{
+  "title": "Live scoreboard poller",
+  "source": "score_poller_controller.js",
+  "steps": [
+    {
+      "label": "Check that a live score is visible before polling",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give the new request its own cancellation signal",
+      "api": "AbortController",
+      "regions": [
+        {
+          "name": "abortcontroller",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Follow the next link until the match is final",
+      "api": "fetch",
+      "regions": [
+        {
+          "name": "fetch",
+          "role": "primary"
+        },
+        {
+          "name": "abortcontroller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Stop when the score card leaves",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "fetch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Cancel both a scheduled poll and an active request",
+      "api": "AbortController.abort",
+      "regions": [
+        {
+          "name": "abortcontroller-abort",
+          "role": "primary"
+        },
+        {
+          "name": "disconnect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

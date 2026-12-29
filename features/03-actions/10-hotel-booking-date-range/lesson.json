@@ -1,0 +1,58 @@
+{
+  "title": "Hotel booking date range",
+  "source": "stay_dates_controller.js",
+  "steps": [
+    {
+      "label": "Wire each generated calendar button",
+      "api": "dataset.action",
+      "regions": [
+        {
+          "name": "dataset-action",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the date from the bound button",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "dataset-action",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Preview only a later departure",
+      "api": "pointerenter",
+      "regions": [
+        {
+          "name": "pointerenter",
+          "role": "primary"
+        },
+        {
+          "name": "dataset-action",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "End the preview on leaving the whole calendar",
+      "api": "pointerleave",
+      "regions": [
+        {
+          "name": "index.html#pointerleave",
+          "role": "primary"
+        },
+        {
+          "name": "pointerenter",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -12,7 +12,6 @@
 import { Controller } from "@hotwired/stimulus"
 import flatpickr from "flatpickr"
 
-const dayInMilliseconds = 24 * 60 * 60 * 1000
 const visitDateFormatter = new Intl.DateTimeFormat("en-US", { weekday: "long", month: "long", day: "numeric" })
 
 export default class extends Controller {
@@ -23,26 +22,39 @@ export default class extends Controller {
     bookingWindowDays: { type: Number, default: 30 },
   }
 
+  // region: connect
+  // focus: today.getDate()
   connect() {
     const today = new Date()
-    today.setHours(0, 0, 0, 0)
+    // The clinic books by calendar day, including the 23- and 25-hour days.
+    const visitDay = days => new Date(today.getFullYear(), today.getMonth(), today.getDate() + days)
+  // endregion: connect
+    // region: flatpickr
+    // focus: flatpickr
     this.picker = flatpickr(this.dateInputTarget, {
       dateFormat: "Y-m-d",
       altInput: true,
       altFormat: "D, M j",
       altInputClass: "visit-date-display",
-      minDate: new Date(today.getTime() + this.firstBookableInDaysValue * dayInMilliseconds),
-      maxDate: new Date(today.getTime() + this.bookingWindowDaysValue * dayInMilliseconds),
+    // endregion: flatpickr
+      // region: value
+      // focus: closedWeekdaysValue
+      minDate: visitDay(this.firstBookableInDaysValue),
+      maxDate: visitDay(this.bookingWindowDaysValue),
       disable: [(date) => this.closedWeekdaysValue.includes(date.getDay())],
       onChange: (selectedDates) => this.renderSummary(selectedDates[0]),
     })
+      // endregion: value
     this.renderSummary(this.picker.selectedDates[0])
   }
 
+  // region: disconnect
+  // focus: picker.destroy()
   disconnect() {
     this.picker.destroy()
     this.picker = null
   }
+  // endregion: disconnect
 
   renderSummary(visitDate) {
     this.summaryTarget.textContent = visitDate

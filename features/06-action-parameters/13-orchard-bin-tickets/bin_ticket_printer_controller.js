@@ -14,10 +14,13 @@ export default class extends Controller {
   static targets = ["batch"]
 
   printBatch(event) {
+    // region: event-params
+    // focus: event.params.copies
     const keys = Object.keys(event.params).sort().join(", ")
     const shedName = event.params.shedName === undefined ? "missing" : event.params.shedName
     this.batchTarget.hidden = false
     this.batchTarget.textContent = `Print batch keys ${keys}. copies ${show(event.params.copies)} (${kindOf(event.params.copies)}). trayName ${event.params.trayName}. shedName is ${shedName} on bin-ticket-printer.`
+    // endregion: event-params
   }
 }
 

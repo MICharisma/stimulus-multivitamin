@@ -1,0 +1,82 @@
+{
+  "title": "Admiralty Inlet board",
+  "source": "inlet_board_controller.js",
+  "steps": [
+    {
+      "label": "Bring back the inlet station and mute switch",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Apply the office correction to the tide height",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "noaa_correction.js#setattribute",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Update the staff and avoid rewriting an unchanged stream",
+      "api": "heightValueChanged",
+      "regions": [
+        {
+          "name": "heightvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "noaa_correction.js#setattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Announce a change from ebb to flood",
+      "api": "streamValueChanged",
+      "regions": [
+        {
+          "name": "streamvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "heightvaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Coalesce the pilot calls",
+      "api": "setTimeout",
+      "regions": [
+        {
+          "name": "settimeout",
+          "role": "primary"
+        },
+        {
+          "name": "heightvaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "File another watch through the setter",
+      "api": "watchesValue",
+      "regions": [
+        {
+          "name": "watchesvalue",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

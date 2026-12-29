@@ -13,17 +13,23 @@ import { report } from "../../../assets/readout.js"
 
 export default class extends Controller {
   static targets = ["reading"]
+  // region: static-values
+  // focus: houseZeroFeet
   static values = {
     houseZeroFeet: Number,
     poolFeet: Number
   }
+  // endregion: static-values
 
   connect() {
     this.render()
   }
 
   raiseZero() {
+    // region: housezerofeetvalue
+    // focus: houseZeroFeetValue
     this.houseZeroFeetValue = 5
+    // endregion: housezerofeetvalue
     this.render()
     this.house?.render()
   }

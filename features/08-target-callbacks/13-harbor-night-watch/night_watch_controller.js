@@ -42,13 +42,18 @@ export default class extends Controller {
     this.renderTally()
   }
 
+  // region: vesseltargetconnected
+  // focus: vesselTargetConnected
   vesselTargetConnected(vessel) {
     this.souls += Number(vessel.dataset.souls)
     this.addTick()
     this.renderTally()
     if (!this.opened) this.recordOpen(`vessel connected: ${vessel.dataset.vesselName}`)
   }
+  // endregion: vesseltargetconnected
 
+  // region: vesseltargetdisconnected
+  // focus: vesselTargetDisconnected
   vesselTargetDisconnected(vessel) {
     this.souls -= Number(vessel.dataset.souls)
     this.renderTally()
@@ -56,13 +61,19 @@ export default class extends Controller {
       this.recordOpen(`vessel disconnected: ${vessel.dataset.vesselName}`)
     }
   }
+  // endregion: vesseltargetdisconnected
 
+  // region: overduetargetconnected
+  // focus: overdueTargetConnected
   overdueTargetConnected(vessel) {
     this.blinkers.set(vessel, new Blinker(vessel))
     this.blinkerCount += 1
     this.renderTally()
   }
+  // endregion: overduetargetconnected
 
+  // region: overduetargetdisconnected
+  // focus: overdueTargetDisconnected
   overdueTargetDisconnected(vessel) {
     const blinker = this.blinkers.get(vessel)
     if (!blinker) return
@@ -71,6 +82,7 @@ export default class extends Controller {
     this.blinkerCount -= 1
     this.renderTally()
   }
+  // endregion: overduetargetdisconnected
 
   connect() {
     this.recordOpen("connect")
@@ -78,15 +90,21 @@ export default class extends Controller {
     this.renderTally()
   }
 
+  // region: disconnect
+  // focus: disconnect
   disconnect() {
     this.recordOpen(`disconnect vessels=${this.vesselTargets.length} soulsStill=${this.souls}`)
   }
+  // endregion: disconnect
 
+  // region: element-append
+  // focus: append(sheet.content
   logTraffic() {
     const sheet = this.element.querySelector("[data-traffic-sheet]")
     this.element.querySelector("[data-fairway-list]").append(sheet.content.cloneNode(true))
     this.noticeTarget.textContent = `Action line: getter already lists ${this.vesselNames()}. Callback stamps had not run yet for the traffic.`
   }
+  // endregion: element-append
 
   markMaryJane() {
     const mary = this.vesselTargets.find((vessel) => vessel.dataset.vesselName === "Mary Jane")

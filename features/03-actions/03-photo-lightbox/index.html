@@ -74,14 +74,20 @@
     </header>
 
     <main>
+      <!-- region: keydown-document -->
+      <!-- focus: keydown@document -->
       <section class="scenario" data-controller="photo-lightbox"
                data-action="keydown@document->photo-lightbox#navigateWithKeys resize@window->photo-lightbox#fitPhoto">
+      <!-- endregion: keydown-document -->
         <h2>Tidewater Camera Club · Spring exhibition, “Edges of the Bay”</h2>
         <ul class="contact-sheet">
           <li>
+            <!-- region: data-action -->
+            <!-- focus: photo-lightbox#open -->
             <button type="button" class="thumbnail-button" data-photo-lightbox-target="thumbnail" data-action="photo-lightbox#open"
                     data-photo-title="Heron at First Light" data-photo-credit="Marguerite Osei · Blackwater Refuge" data-photo-alt="A great blue heron standing in shallow water against an orange sunrise"
                     data-full-width="6000" data-full-height="4000">
+            <!-- endregion: data-action -->
               <img src="photos/heron-at-first-light.svg" alt="">
               <span class="thumbnail-caption">Heron at First Light <small>Marguerite Osei</small></span>
             </button>

@@ -1,0 +1,72 @@
+{
+  "title": "Newsletter signup with live validation",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Clean the address before checking it",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep a second at sign visible to validation",
+      "api": "Array destructuring",
+      "regions": [
+        {
+          "name": "newsletter_signup_controller.js#array-destructuring",
+          "role": "primary"
+        },
+        {
+          "name": "data-action",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Run the signup checks before subscribing",
+      "api": "submit",
+      "regions": [
+        {
+          "name": "submit",
+          "role": "primary"
+        },
+        {
+          "name": "newsletter_signup_controller.js#array-destructuring",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Stop the second action on invalid input",
+      "api": "stopImmediatePropagation",
+      "regions": [
+        {
+          "name": "newsletter_signup_controller.js#stopimmediatepropagation",
+          "role": "primary"
+        },
+        {
+          "name": "submit",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Replace normal submission with a confirmation",
+      "api": "preventDefault",
+      "regions": [
+        {
+          "name": "newsletter_signup_controller.js#preventdefault",
+          "role": "primary"
+        },
+        {
+          "name": "submit",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -18,7 +18,10 @@ export default class extends Controller {
 
   chargeVoid() {
     this.readingTarget.textContent = "Void card was not charged."
+    // region: throw
+    // focus: throw
     throw new Error("Card reader returned void.")
+    // endregion: throw
   }
 
   paint() {

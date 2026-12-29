@@ -22,15 +22,24 @@ export default class extends Controller {
   pour(event) {
     const button = event.currentTarget
     const lines = [
+      // region: value
+      // focus: this.flowLitersValue
       `bedName value ${show(this.bedNameValue)} (${kindOf(this.bedNameValue)})`,
       `bedCode value ${show(this.bedCodeValue)} (${kindOf(this.bedCodeValue)})`,
       `flowLiters value ${show(this.flowLitersValue)} (${kindOf(this.flowLitersValue)})`,
       `shaded value ${show(this.shadedValue)} (${kindOf(this.shadedValue)})`,
+      // endregion: value
+      // region: event-params
+      // focus: event.params.liters
       `liters param ${show(event.params.liters)} (${kindOf(event.params.liters)})`,
       `shaded param ${show(event.params.shaded)} (${kindOf(event.params.shaded)})`,
       `bedCode param ${show(event.params.bedCode)} (${kindOf(event.params.bedCode)})`,
+      // endregion: event-params
+      // region: domstringmap
+      // focus: button.dataset
       `dataset moisture ${this.element.dataset.moisture} (string)`,
       `dataset greenhouseBedLitersParam ${button.dataset.greenhouseBedLitersParam} (string)`,
+      // endregion: domstringmap
     ]
     this.reportTarget.hidden = false
     this.reportTarget.textContent = lines.join(". ") + "."

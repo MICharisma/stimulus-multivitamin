@@ -24,9 +24,14 @@ export default class extends Controller {
     this.write(`Bank outlets ${ids}.`)
   }
 
+  // region: locklampoutletconnected
+  // focus: lockLampOutletConnected
   lockLampOutletConnected(_outlet, element) {
     const life = element.dataset.life || "none"
     this.write(`Connected ${element.id}. Life ${life}.`)
+  // endregion: locklampoutletconnected
+    // region: element-remove
+    // focus: small.remove()
     if (element.id === "lamp-spare") {
       const small = document.getElementById("lamp-small")
       if (small) {
@@ -34,24 +39,34 @@ export default class extends Controller {
         small.remove()
       }
     }
+    // endregion: element-remove
   }
 
+  // region: locklampoutletdisconnected
+  // focus: lockLampOutletDisconnected
   lockLampOutletDisconnected(_outlet, element) {
     this.disconnectedNames.push(element.id)
     this.write(`Disconnected ${element.id}. Life ${element.dataset.life || "none"}. In document ${element.isConnected}.`)
   }
+  // endregion: locklampoutletdisconnected
 
   hangSpare() {
     const spare = document.createElement("article")
     spare.id = "lamp-spare"
     spare.className = "lock-lamp lamp"
+    // region: setattribute
+    // focus: setAttribute
     spare.setAttribute("data-controller", "lock-lamp")
+    // endregion: setattribute
     spare.innerHTML = `<h2>Spare</h2><p class="status" data-lock-lamp-target="status"></p>`
     this.rackTarget.append(spare)
     setTimeout(() => {
       const life = this.pulledLamp ? this.pulledLamp.dataset.life : "none"
       const present = this.pulledLamp ? this.pulledLamp.isConnected : false
+      // region: locklampoutlets
+      // focus: lockLampOutlets
       const outlets = this.lockLampOutlets.map((lamp) => lamp.element.id).join(" ")
+      // endregion: locklampoutlets
       this.write(`After the hang, small life ${life}. In document ${present}. Disconnected callbacks ${this.disconnectedNames.length}. Outlets ${outlets}.`)
     }, 0)
   }

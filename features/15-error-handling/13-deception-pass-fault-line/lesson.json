@@ -1,0 +1,66 @@
+{
+  "title": "Deception Pass fault line",
+  "source": "application.js",
+  "steps": [
+    {
+      "label": "Fail inside the reporter itself",
+      "api": "Application.handleError",
+      "regions": [
+        {
+          "name": "application-handleerror",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare a broken logger",
+      "api": "Logger.error",
+      "regions": [
+        {
+          "name": "logger-error",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Interrupt an initialization report",
+      "api": "Application.handleError",
+      "regions": [
+        {
+          "name": "application-handleerror-3",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Watch the rejected initializer",
+      "api": "async",
+      "regions": [
+        {
+          "name": "async_init_controller.js#async",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Repeat during disconnection",
+      "api": "async",
+      "regions": [
+        {
+          "name": "async_init_controller.js#async-5",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Handle an action that threw a string",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "pass_gate_controller.js#throw",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

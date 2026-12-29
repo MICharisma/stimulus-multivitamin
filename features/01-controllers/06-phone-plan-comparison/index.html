@@ -47,6 +47,8 @@
         }
       }
     </script>
+    <!-- region: application-register -->
+    <!-- focus: plans--usage-estimator -->
     <script type="module">
       import { Application } from "@hotwired/stimulus"
       import PlansComparisonController from "./plans/comparison_controller.js"
@@ -58,6 +60,7 @@
       application.register("plans--usage-estimator", PlansUsageEstimatorController)
       application.register("billing--autopay-discount", BillingAutopayDiscountController)
     </script>
+    <!-- endregion: application-register -->
   </head>
   <body>
     <header class="masthead">
@@ -119,7 +122,10 @@
         <p data-plans--comparison-target="recommendation" aria-live="polite"></p>
 
         <div class="plan-tools">
+          <!-- region: data-controller -->
+          <!-- focus: plans--usage-estimator -->
           <fieldset data-controller="plans--usage-estimator">
+          <!-- endregion: data-controller -->
             <legend>What do you use in a month?</legend>
             <label>
               Data (GB)

@@ -19,26 +19,40 @@ export default class extends Controller {
   }
 
   paintGuards() {
+    // region: hasadvisorytarget
+    // focus: hasAdvisoryTarget
     const advisory = this.hasAdvisoryTarget ? this.advisoryTarget.textContent : "No advisory posted."
     const tide = this.hasTideFeetValue ? `${this.tideFeetValue} ft` : "Tide not posted."
     const alarm = this.hasAlarmClass ? this.alarmClass : "No alarm class."
     const outlet = this.hasBellOutlet ? this.bellOutlet.element.id : "No bell outlet."
+    // endregion: hasadvisorytarget
     this.statusTarget.textContent = `${advisory} ${tide} ${alarm} ${outlet}`
   }
 
+  // region: advisorytarget
+  // focus: advisoryTarget
   readAdvisory() {
     const text = this.advisoryTarget.textContent
     this.afterTarget.textContent = `After the read: ${text}`
   }
+  // endregion: advisorytarget
 
+  // region: alarmclass
+  // focus: alarmClass
   readAlarm() {
     this.statusTarget.textContent = this.alarmClass
   }
+  // endregion: alarmclass
 
+  // region: belloutlet
+  // focus: bellOutlet
   readOutlet() {
     this.statusTarget.textContent = this.bellOutlet.element.id
   }
+  // endregion: belloutlet
 
+  // region: catch
+  // focus: catch
   postDrift() {
     try {
       throw new Error("drift past the piles")
@@ -47,6 +61,7 @@ export default class extends Controller {
       this.statusTarget.textContent = "Drift held. Board still open."
     }
   }
+  // endregion: catch
 
   faultValueChanged(fault) {
     if (!fault || !this.hasFaultClass) return

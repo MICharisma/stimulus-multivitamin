@@ -12,16 +12,22 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["log"]
 
+  // region: event-params
+  // focus: taggedByRoute
   route(event) {
     event.params.taggedByRoute = true
     const { routeCode, postageCents, fragile } = event.params
     this.append(`Routed ${routeCode} with postage ${postageCents} (${kindOf(postageCents)}), fragile ${show(fragile)} (${kindOf(fragile)}).`)
   }
+  // endregion: event-params
 
+  // region: event-params-3
+  // focus: taggedByRoute
   weigh(event) {
     const tagged = event.params.taggedByRoute === true ? "saw the route tag" : "got a fresh params object"
     this.append(`Weighed ${event.params.postageCents} cents on ${event.params.routeCode}. Weigh ${tagged}.`)
   }
+  // endregion: event-params-3
 
   append(line) {
     const item = document.createElement("li")

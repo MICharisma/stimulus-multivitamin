@@ -22,14 +22,20 @@ export default class extends Controller {
     this.lastPrice = null
   }
 
+  // region: connect
+  // focus: subscribe
   connect() {
     this.unsubscribe = subscribe(this.symbolValue, (quote) => this.render(quote))
   }
+  // endregion: connect
 
+  // region: disconnect
+  // focus: this.unsubscribe()
   disconnect() {
     this.unsubscribe()
     this.unsubscribe = null
   }
+  // endregion: disconnect
 
   render({ price, changePercent }) {
     if (this.lastPrice !== null && price !== this.lastPrice) {

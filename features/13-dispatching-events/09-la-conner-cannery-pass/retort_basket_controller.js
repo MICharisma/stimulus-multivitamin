@@ -15,9 +15,12 @@ export default class extends Controller {
   }
 
   cook() {
+    // region: dispatch
+    // focus: dispatch
     const event = this.dispatch("cooked", {
       detail: { basket: "LC-14", jars: 240 }
     })
     this.readingTarget.textContent = `Dispatched ${event.type}. jars ${event.detail.jars}.`
+    // endregion: dispatch
   }
 }

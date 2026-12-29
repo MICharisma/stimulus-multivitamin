@@ -8,22 +8,17 @@
  * carries only the ledger attribute and is not a slipFee target.
  */
 import { Controller } from "@hotwired/stimulus"
+import { amount, money } from "./usd.js"
 
 export default class extends Controller {
   static targets = ["slipFee", "powerFee", "total", "note"]
 
+  // region: slipfeetarget
+  // focus: slipFeeTarget
   postMonth() {
     const due = amount(this.slipFeeTarget.value) + amount(this.powerFeeTarget.value)
     this.totalTarget.textContent = money(due)
     this.noteTarget.textContent = `Slip fee fields on this bill: ${this.slipFeeTargets.length}. Due ${money(due)}.`
   }
-}
-
-function amount(value) {
-  const parsed = Number(value)
-  return Number.isFinite(parsed) ? parsed : 0
-}
-
-function money(value) {
-  return `$${value.toFixed(2)}`
+  // endregion: slipfeetarget
 }

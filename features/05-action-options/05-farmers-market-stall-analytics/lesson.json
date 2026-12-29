@@ -1,0 +1,58 @@
+{
+  "title": "Farmers market stall analytics",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Observe the market directory before individual stalls",
+      "api": ":capture",
+      "regions": [
+        {
+          "name": "capture",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Record the visit from the original target",
+      "api": "target",
+      "regions": [
+        {
+          "name": "market_directory_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "capture",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Let a stall’s text button interrupt bubbling",
+      "api": ":stop",
+      "regions": [
+        {
+          "name": "stop",
+          "role": "primary"
+        },
+        {
+          "name": "market_directory_controller.js#target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the visits that made it back up",
+      "api": "target",
+      "regions": [
+        {
+          "name": "market_directory_controller.js#target-4",
+          "role": "primary"
+        },
+        {
+          "name": "capture",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

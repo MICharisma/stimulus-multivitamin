@@ -16,7 +16,10 @@ export default class extends Controller {
   }
 
   filePosted(event) {
+    // region: customevent-detail
+    // focus: event.detail.station
     this.entries.push(`${event.type} ${event.detail.station} ${event.detail.feet} ft`)
+    // endregion: customevent-detail
     this.render("filed")
   }
 

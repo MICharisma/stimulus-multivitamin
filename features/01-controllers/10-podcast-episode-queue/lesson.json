@@ -1,0 +1,58 @@
+{
+  "title": "Podcast episode queue",
+  "source": "episode_controller.js",
+  "steps": [
+    {
+      "label": "Send the episode instance to its queue",
+      "api": "Controller",
+      "regions": [
+        {
+          "name": "controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give the queue private storage",
+      "api": "private field",
+      "regions": [
+        {
+          "name": "episode_queue_controller.js#private-field",
+          "role": "primary"
+        },
+        {
+          "name": "controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Reject an episode already waiting to play",
+      "api": "Array.includes",
+      "regions": [
+        {
+          "name": "episode_queue_controller.js#array-includes",
+          "role": "primary"
+        },
+        {
+          "name": "episode_queue_controller.js#private-field",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Play a selected episode immediately",
+      "api": "private accessor",
+      "regions": [
+        {
+          "name": "private-accessor",
+          "role": "primary"
+        },
+        {
+          "name": "controller",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

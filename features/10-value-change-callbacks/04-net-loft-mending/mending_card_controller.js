@@ -17,11 +17,16 @@ export default class extends Controller {
     this.record("initialize.")
   }
 
+  // region: needlecountvaluechanged
+  // focus: needleCountValueChanged
   needleCountValueChanged(needleCount, previousCount) {
     const meshText = this.hasMeshTarget ? this.meshTarget.textContent.trim() : "no mesh target"
     this.record(`Needles ${needleCount}, previous ${shown(previousCount)}. Mesh target says "${meshText}".`)
   }
+  // endregion: needlecountvaluechanged
 
+  // region: meshsizevaluechanged
+  // focus: meshSizeValueChanged
   meshSizeValueChanged(meshSize, previousSize) {
     this.record(`Mesh ${meshSize}, previous ${shown(previousSize)}.`)
   }
@@ -29,16 +34,23 @@ export default class extends Controller {
   twineValueChanged(twine, previousTwine) {
     this.record(`Twine ${shown(twine)}, previous ${shown(previousTwine)}.`)
   }
+  // endregion: meshsizevaluechanged
 
+  // region: meshtargetconnected
+  // focus: meshTargetConnected
   meshTargetConnected(mesh) {
     this.record(`meshTargetConnected, text "${mesh.textContent.trim()}".`)
   }
+  // endregion: meshtargetconnected
 
+  // region: connect
+  // focus: connect
   connect() {
     this.record("connect assigned the next needle.")
     this.needleCountValue = this.needleCountValue + 1
     this.record("connect returned.")
   }
+  // endregion: connect
 
   record(line) {
     const item = document.createElement("li")

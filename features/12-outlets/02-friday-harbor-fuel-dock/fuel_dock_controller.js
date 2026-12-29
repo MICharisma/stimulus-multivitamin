@@ -23,13 +23,22 @@ export default class extends Controller {
   }
 
   render(reason) {
+    // region: fuelpumpoutletelements
+    // focus: fuelPumpOutletElements
     const elementIds = this.fuelPumpOutletElements.map((element) => element.id)
     const outletIds = this.fuelPumpOutlets.map((pump) => pump.element.id)
+    // endregion: fuelpumpoutletelements
     const housingId = this.housingTarget.id
     const housingPlace = elementIds.includes(housingId) ? "included" : "excluded"
+    // region: fuelpumpoutlets
+    // focus: fuelPumpOutlets
     const openGrades = this.fuelPumpOutlets.map((pump) => `${pump.gradeValue} open ${pump.openValue}`)
+    // endregion: fuelpumpoutlets
     this.readingTarget.textContent = [
+      // region: fuelpumpoutletelement
+      // focus: fuelPumpOutletElement
       `Singular ${this.fuelPumpOutletElement.id}.`,
+      // endregion: fuelpumpoutletelement
       `Outlets ${outletIds.join(" ")}.`,
       `Elements ${elementIds.join(" ")}.`,
       `hasFuelPumpOutlet ${this.hasFuelPumpOutlet}.`,

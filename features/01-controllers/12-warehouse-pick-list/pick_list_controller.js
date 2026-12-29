@@ -28,16 +28,22 @@ export default class extends Controller {
       return { outcome: "rejected", message: `not on order ${this.orderNumberValue}. Return it to the shelf.` }
     }
 
+    // region: array-includes
+    // focus: linesForItem.includes
     const activeLine = this.activeLine
     if (!activeLine || !linesForItem.includes(activeLine)) {
       const binToScan = linesForItem.find((line) => !line.isResolved)?.binCode
       return binToScan
         ? { outcome: "rejected", message: `scan bin ${binToScan} first to confirm the location.` }
         : { outcome: "rejected", message: "every unit on this line is already picked." }
+    // endregion: array-includes
     }
 
+    // region: optional-chaining
+    // focus: tote?.addItem
     activeLine.recordPick()
     this.tote?.addItem(activeLine.unitWeightGrams)
+    // endregion: optional-chaining
     const message = activeLine.isComplete
       ? `line complete (${activeLine.quantityValue} of ${activeLine.quantityValue}).`
       : `picked ${activeLine.pickedQuantity} of ${activeLine.quantityValue}.`
@@ -81,11 +87,14 @@ export default class extends Controller {
 
   // Lines connect after this controller, so the first render sees none of
   // them; each line calls lineChanged() when it connects.
+  // region: target
+  // focus: this.lineTargets
   get lineControllers() {
     return this.lineTargets
       .map((lineElement) => this.application.getControllerForElementAndIdentifier(lineElement, "pick-line"))
       .filter((line) => line !== null)
   }
+  // endregion: target
 
   get tote() {
     return this.hasToteTarget ? this.application.getControllerForElementAndIdentifier(this.toteTarget, "tote") : null

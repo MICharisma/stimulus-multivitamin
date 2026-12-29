@@ -15,7 +15,10 @@ export default class extends Controller {
   }
 
   fileSack(event) {
+    // region: customevent-detail
+    // focus: event.detail
     const detail = event.detail
+    // endregion: customevent-detail
     if (detail === null) {
       this.readingTarget.textContent = "Board saw null detail."
       return

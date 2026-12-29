@@ -26,6 +26,7 @@ on the ledger. A $999 field is stamped for the ledger identifier alone.
 | [`index.html`](index.html) | Shared slip form, importmap, and registration |
 | [`moorage_bill_controller.js`](moorage_bill_controller.js) | Adds slip fee and power, and counts slip-fee targets |
 | [`moorage_bill_ledger_controller.js`](moorage_bill_ledger_controller.js) | Reads the same slip fee as a ledger charge |
+| [`usd.js`](usd.js) | Parses a fee and formats both dollar amounts |
 
 **Try it**
 

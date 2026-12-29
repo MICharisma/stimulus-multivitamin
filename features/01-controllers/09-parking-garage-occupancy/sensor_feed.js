@@ -16,14 +16,20 @@ export function startSensorFeed(application, feedToggleButton) {
   let feedTimer = null
 
   function deliverReading() {
+    // region: getcontrollerforelementandidentifier
+    // focus: getControllerForElementAndIdentifier
     const levelElement = document.getElementById(pickAtRandom(LEVEL_ELEMENT_IDS))
     const parkingLevel = levelElement
       ? application.getControllerForElementAndIdentifier(levelElement, "parking-level")
       : null
     if (!parkingLevel || parkingLevel.isClosed) return
+    // endregion: getcontrollerforelementandidentifier
 
+    // region: recordsensorreading
+    // focus: recordSensorReading
     const spaceNumber = pickAtRandom(parkingLevel.sensorSpaceNumbers)
     parkingLevel.recordSensorReading(spaceNumber, Math.random() < 0.6)
+    // endregion: recordsensorreading
   }
 
   function startFeed() {

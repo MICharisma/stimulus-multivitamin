@@ -1,0 +1,68 @@
+{
+  "title": "Samish shellfish ticket",
+  "source": "bed_ticket_controller.js",
+  "steps": [
+    {
+      "label": "Assemble the shellfish ticket and its tags",
+      "api": "detail",
+      "regions": [
+        {
+          "name": "detail",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Send that same object to listeners",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        },
+        {
+          "name": "detail",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the buyer’s copy",
+      "api": "CustomEvent.detail",
+      "regions": [
+        {
+          "name": "buyer_board_controller.js#customevent-detail",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the fresh defaults on two events",
+      "api": "detail",
+      "regions": [
+        {
+          "name": "detail-4",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Send an explicit null instead",
+      "api": "detail",
+      "regions": [
+        {
+          "name": "detail-5",
+          "role": "primary"
+        },
+        {
+          "name": "detail-4",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

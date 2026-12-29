@@ -21,23 +21,35 @@ export default class extends Controller {
     daysByLayout: { type: Object, default: { compact: 0, standard: 7, wide: 30 } },
   }
 
+  // region: initialize
+  // focus: ResizeObserver
   initialize() {
     this.tileObserver = new ResizeObserver(([entry]) => this.tileResized(entry.contentBoxSize[0].inlineSize))
     this.selectedSeriesName = Object.keys(this.seriesValue)[0]
     this.layout = null
     this.buildSeriesPicker()
   }
+  // endregion: initialize
 
+  // region: connect
+  // focus: observe(this.element)
   connect() {
     this.tileObserver.observe(this.element)
   }
+  // endregion: connect
 
+  // region: disconnect
+  // focus: tileObserver.disconnect()
   disconnect() {
     this.tileObserver.disconnect()
   }
+  // endregion: disconnect
 
+  // region: value
+  // focus: compactBelowValue
   tileResized(tileWidth) {
     const layout = tileWidth < this.compactBelowValue ? "compact" : tileWidth < this.wideFromValue ? "standard" : "wide"
+  // endregion: value
     this.layoutNoteTarget.textContent = `${layout[0].toUpperCase()}${layout.slice(1)} layout · ${Math.round(tileWidth)} px`
     if (layout === this.layout) return
     this.layout = layout

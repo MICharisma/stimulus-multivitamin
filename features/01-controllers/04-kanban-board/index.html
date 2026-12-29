@@ -79,7 +79,10 @@
         <p class="muted" data-kanban-board-target="summary" aria-live="polite"></p>
 
         <div class="kanban-columns">
+          <!-- region: data-controller -->
+          <!-- focus: data-controller="kanban-column" -->
           <section class="kanban-column" data-controller="kanban-column" data-kanban-board-target="column">
+          <!-- endregion: data-controller -->
             <header class="column-heading"><h3>Backlog</h3><span data-kanban-column-target="count"></span></header>
             <ol class="card-list" data-kanban-column-target="list">
               <li class="kanban-card" data-kanban-board-target="card" data-kanban-column-target="card">

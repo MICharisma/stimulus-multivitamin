@@ -24,6 +24,8 @@ export default class extends Controller {
     this.inFlightRequest = null
   }
 
+  // region: connect
+  // focus: document.hidden
   connect() {
     if (this.isFinal) return
     if (document.hidden) {
@@ -32,10 +34,14 @@ export default class extends Controller {
       this.poll()
     }
   }
+  // endregion: connect
 
+  // region: disconnect
+  // focus: stopPolling()
   disconnect() {
     this.stopPolling()
   }
+  // endregion: disconnect
 
   visibilityChanged() {
     if (this.isFinal) return
@@ -48,17 +54,23 @@ export default class extends Controller {
   }
 
   async poll() {
+    // region: abortcontroller
+    // focus: AbortController
     this.stopPolling()
     const request = new AbortController()
     this.inFlightRequest = request
+    // endregion: abortcontroller
 
     try {
+      // region: fetch
+      // focus: signal: request.signal
       const response = await fetch(this.nextFeedUrl, { signal: request.signal, cache: "no-store" })
       if (!response.ok) throw new Error(`The league feed answered ${response.status}`)
       const gameUpdate = await response.json()
       this.render(gameUpdate)
       if (gameUpdate.next) this.nextFeedUrl = new URL(gameUpdate.next, response.url).href
       this.isFinal = gameUpdate.final
+      // endregion: fetch
     } catch (error) {
       if (error.name === "AbortError") return
       this.freshnessTarget.textContent = `${error.message}. Trying again shortly.`
@@ -69,12 +81,15 @@ export default class extends Controller {
     if (!this.isFinal) this.pollTimer = setTimeout(() => this.poll(), this.pollSecondsValue * 1000)
   }
 
+  // region: abortcontroller-abort
+  // focus: inFlightRequest?.abort()
   stopPolling() {
     clearTimeout(this.pollTimer)
     this.pollTimer = null
     this.inFlightRequest?.abort()
     this.inFlightRequest = null
   }
+  // endregion: abortcontroller-abort
 
   render({ period, awayScore, homeScore, lastPlay, final }) {
     this.periodTarget.textContent = period

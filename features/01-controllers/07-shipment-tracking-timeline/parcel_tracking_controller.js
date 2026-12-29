@@ -10,9 +10,12 @@
  */
 import TrackingTimelineController from "./tracking_timeline_controller.js"
 
+// region: extends
+// focus: extends TrackingTimelineController
 export default class ParcelTrackingController extends TrackingTimelineController {
   static targets = ["deliveryWindow"]
   static values = { deliveryWindow: String }
+// endregion: extends
 
   renderDetails(latestScan) {
     super.renderDetails(latestScan)

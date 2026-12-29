@@ -26,12 +26,15 @@ export default class extends Controller {
   }
 
   select(event) {
+    // region: event-params-4
+    // focus: lotCode === stamped
     const { variety, bushels, organic, lotCode, crew } = event.params
     const stamped = event.currentTarget.getAttribute("data-stamped-lot")
     const matches = lotCode === stamped
     const matchText = matches ? "matches" : "does not match"
     const crewText = Array.isArray(crew) ? crew.join(", ") : `not a list`
     this.statusTarget.textContent = `Selected ${variety} (${kindOf(variety)}), ${show(bushels)} bushels (${kindOf(bushels)}), organic ${show(organic)} (${kindOf(organic)}). Lot ${stamped} arrived as ${show(lotCode)} (${kindOf(lotCode)}) and ${matchText} the stamped label. Crew ${crewText} (${kindOf(crew)}). The target was ${event.target.tagName}.`
+    // endregion: event-params-4
   }
 
   receive(event) {
@@ -46,6 +49,8 @@ export default class extends Controller {
     }
     const button = document.createElement("button")
     button.type = "button"
+    // region: json-stringify
+    // focus: JSON.stringify
     button.setAttribute("data-action", "click->bin-ticket#select:stop")
     button.setAttribute("data-bin-ticket-variety-param", JSON.stringify(variety))
     button.setAttribute("data-bin-ticket-bushels-param", bushels)
@@ -53,6 +58,7 @@ export default class extends Controller {
     button.setAttribute("data-bin-ticket-lot-code-param", lotCode)
     button.setAttribute("data-bin-ticket-crew-param", JSON.stringify(crew))
     button.setAttribute("data-stamped-lot", lotCode)
+    // endregion: json-stringify
     const varietySpan = document.createElement("span")
     varietySpan.className = "variety"
     varietySpan.textContent = variety

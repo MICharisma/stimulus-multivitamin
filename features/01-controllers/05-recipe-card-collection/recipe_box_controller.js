@@ -13,6 +13,8 @@ export default class extends Controller {
   static targets = ["cardList", "card", "count", "loadButton", "loadStatus"]
   static values = { communityRecipesUrl: String }
 
+  // region: cardtargetconnected
+  // focus: cardTargetConnected
   cardTargetConnected() {
     this.renderCount()
   }
@@ -20,16 +22,20 @@ export default class extends Controller {
   cardTargetDisconnected() {
     this.renderCount()
   }
+  // endregion: cardtargetconnected
 
   async loadCommunityRecipes() {
     this.loadButtonTarget.disabled = true
     this.loadStatusTarget.textContent = "Fetching recipes from the community box…"
 
     try {
+      // region: insertadjacenthtml
+      // focus: insertAdjacentHTML
       const response = await fetch(this.communityRecipesUrlValue)
       if (!response.ok) throw new Error(`The community box answered ${response.status}`)
       this.cardListTarget.insertAdjacentHTML("beforeend", await response.text())
       this.loadStatusTarget.textContent = "Community recipes added to your box."
+      // endregion: insertadjacenthtml
       this.loadButtonTarget.hidden = true
     } catch (error) {
       this.loadStatusTarget.textContent = `Could not load community recipes. ${error.message}`

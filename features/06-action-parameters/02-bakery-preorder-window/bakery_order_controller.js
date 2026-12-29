@@ -22,13 +22,19 @@ export default class extends Controller {
   }
 
   loafLine(params) {
-    const note = Object.prototype.hasOwnProperty.call(params, "giftNote")
+    // region: object-hasown
+    // focus: Object.hasOwn
+    const note = Object.hasOwn(params, "giftNote")
       ? `Gift note is ${params.giftNote === null ? "null" : params.giftNote} (${kindOf(params.giftNote)}).`
       : "Gift note is missing."
-    const flag = Object.prototype.hasOwnProperty.call(params, "nutFree")
+    // endregion: object-hasown
+    // region: object-hasown-4
+    // focus: "nutFree"
+    const flag = Object.hasOwn(params, "nutFree")
       ? `nut-free ${show(params.nutFree)} (${kindOf(params.nutFree)})`
       : `sliced ${show(params.sliced)} (${kindOf(params.sliced)})`
     return `${params.loafName}: quantity ${show(params.quantity)} (${kindOf(params.quantity)}), ${flag}. ${note}`
+    // endregion: object-hasown-4
   }
 
   record(line) {

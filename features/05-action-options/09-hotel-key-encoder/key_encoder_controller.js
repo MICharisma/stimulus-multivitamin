@@ -20,6 +20,8 @@ export default class extends Controller {
     this.statusTarget.textContent = "Enter encodes a card for room 412, until some other key spends the :once listener."
   }
 
+  // region: keyboardevent-key
+  // focus: event.key
   noteKey(event) {
     const line = document.createElement("li")
     line.textContent = this.enterListenerGone
@@ -28,12 +30,16 @@ export default class extends Controller {
     this.keyLogTarget.append(line)
     if (event.key !== "Enter") this.enterListenerGone = true
   }
+  // endregion: keyboardevent-key
 
+  // region: defaultprevented
+  // focus: defaultPrevented
   encodeFromEnter(event) {
     this.enterEncodeCount += 1
     this.enterListenerGone = true
     this.renderPass("Enter", event.defaultPrevented)
   }
+  // endregion: defaultprevented
 
   encodeFromButton() {
     this.buttonEncodeCount += 1

@@ -48,19 +48,27 @@ export default class extends Controller {
     if (!this.wideLayout) this.menuButtonTarget.focus()
   }
 
+  // region: keydown-document
+  // focus: "Escape"
   closeOnEscape(event) {
     if (event.key === "Escape") this.close()
   }
+  // endregion: keydown-document
 
   // The link still navigates; only the drawer gets out of the way.
   chooseDepartment() {
     if (this.isOpen) this.dismiss()
   }
 
+  // region: hashchange-window
+  // focus: location.hash
   openForHash() {
     if (location.hash === "#departments") this.open()
   }
+  // endregion: hashchange-window
 
+  // region: resize-window-4
+  // focus: wideLayoutMatches
   adaptToWidth() {
     const wideLayout = this.wideLayoutMatches
     if (wideLayout === this.wideLayout) return
@@ -68,6 +76,7 @@ export default class extends Controller {
     if (wideLayout) this.isOpen = false
     this.render()
   }
+  // endregion: resize-window-4
 
   dismiss() {
     this.isOpen = false

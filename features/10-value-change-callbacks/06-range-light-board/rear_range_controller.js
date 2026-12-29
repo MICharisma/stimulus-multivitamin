@@ -16,10 +16,13 @@ export default class extends Controller {
     this.record(`Color ${shown(color)}, previous ${shown(previous)}. Attribute ${attribute === null ? "absent" : shown(attribute)}. hasColorValue ${this.hasColorValue}.`)
   }
 
+  // region: removeattribute
+  // focus: removeAttribute
   scrapeColor() {
     this.element.removeAttribute("data-rear-range-color-value")
     this.record("Scraped the color attribute.")
   }
+  // endregion: removeattribute
 
   record(line) {
     const item = document.createElement("li")

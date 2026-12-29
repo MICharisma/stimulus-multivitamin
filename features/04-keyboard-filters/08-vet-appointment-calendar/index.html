@@ -65,8 +65,11 @@
     </header>
 
     <main>
+      <!-- region: keydown-alt-page-down -->
+      <!-- focus: keydown.alt+page_down -->
       <section class="scenario" data-controller="appointment-calendar"
                data-action="keydown.left->appointment-calendar#moveByDay keydown.right->appointment-calendar#moveByDay keydown.up->appointment-calendar#moveByDay keydown.down->appointment-calendar#moveByDay keydown.page_up->appointment-calendar#moveByMonth keydown.page_down->appointment-calendar#moveByMonth keydown.alt+page_up->appointment-calendar#moveByYear keydown.alt+page_down->appointment-calendar#moveByYear keydown.home->appointment-calendar#moveToMonthStart keydown.end->appointment-calendar#moveToMonthEnd keydown.enter->appointment-calendar#bookFocusedDay keydown.esc->appointment-calendar#clearBooking">
+      <!-- endregion: keydown-alt-page-down -->
         <h2>Cedar Ridge Veterinary Clinic · Surgery board</h2>
         <p class="muted">Mochi · 2-year-old rabbit · spay. Sundays closed. The 14th, 15th, and 22nd of October are already booked.</p>
         <div class="calendar-toolbar">

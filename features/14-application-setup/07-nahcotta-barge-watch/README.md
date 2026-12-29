@@ -27,7 +27,8 @@ loose and ties on a skiff.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | Unload, stop, the cut, and start |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | Unload, stop, the cut, and start |
 | [`oyster_hold_controller.js`](oyster_hold_controller.js) | Claims and disconnect |
 | [`barge_deck_controller.js`](barge_deck_controller.js) | Connection count and hail |
 | [`skiff_line_controller.js`](skiff_line_controller.js) | Connects on the later start |

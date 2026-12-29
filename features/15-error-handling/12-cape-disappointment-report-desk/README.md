@@ -23,7 +23,8 @@ desk files that message once per second and groups the report.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | The throttle and the grouped mirror |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | The throttle and the grouped mirror |
 | [`fog_horn_controller.js`](fog_horn_controller.js) | Stuck horn and cracked lens |
 
 **Try it**

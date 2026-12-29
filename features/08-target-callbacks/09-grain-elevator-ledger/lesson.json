@@ -1,0 +1,58 @@
+{
+  "title": "Grain elevator ledger",
+  "source": "elevator_ledger_controller.js",
+  "steps": [
+    {
+      "label": "Replace the pit contents with two loads",
+      "api": "innerHTML",
+      "regions": [
+        {
+          "name": "innerhtml",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add bushels from each arriving element",
+      "api": "loadTargetConnected",
+      "regions": [
+        {
+          "name": "loadtargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "innerhtml",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Deduct only the load that left",
+      "api": "loadTargetDisconnected",
+      "regions": [
+        {
+          "name": "loadtargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "loadtargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the running tally with the complete batch",
+      "api": "boardBushels",
+      "regions": [
+        {
+          "name": "boardbushels",
+          "role": "primary"
+        },
+        {
+          "name": "loadtargetdisconnected",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

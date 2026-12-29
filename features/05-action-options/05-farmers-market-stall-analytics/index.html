@@ -64,16 +64,22 @@
     </header>
 
     <main>
+      <!-- region: capture -->
+      <!-- focus: :capture -->
       <section class="scenario" data-controller="market-directory"
                data-action="click->market-directory#recordVisit:capture click->market-directory#recordBubble"
                data-market-directory-stalls-value='{"honey-hickory":{"name":"Honey &amp; Hickory","vendor":"Ruthie Calder","goods":"Wildflower honey, hickory syrup, and comb in pint jars."},"mill-loaf":{"name":"Mill Loaf","vendor":"Owen Havelock","goods":"Country loaves and rye from the mill on Quarry Road."},"marsh-greens":{"name":"Marsh Greens","vendor":"Sana Quist","goods":"Mustard greens, cutting celery, and greenhouse tomatoes."}}'>
+      <!-- endregion: capture -->
         <h2>Brookhaven Green · Saturday market</h2>
         <div class="market-layout">
           <div class="stall-grid">
             <article class="stall-card" data-stall-slug="honey-hickory" data-action="click->market-directory#openStall">
               <h3>Honey &amp; Hickory</h3>
               <p class="muted">Ruthie Calder · stall 12</p>
+              <!-- region: stop -->
+              <!-- focus: :stop -->
               <button type="button" data-stall-slug="honey-hickory" data-action="click->market-directory#openComposer:stop">Text the stall</button>
+              <!-- endregion: stop -->
             </article>
             <article class="stall-card" data-stall-slug="mill-loaf" data-action="click->market-directory#openStall">
               <h3>Mill Loaf</h3>

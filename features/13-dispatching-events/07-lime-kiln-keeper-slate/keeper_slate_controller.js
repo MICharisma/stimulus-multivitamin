@@ -13,16 +13,22 @@ export default class extends Controller {
   static values = { keeper: String }
 
   signWatch() {
+    // region: dispatch
+    // focus: "signed"
     const event = this.dispatch("signed", {
       detail: { keeper: this.keeperValue, watch: "forenoon" }
     })
     this.noteTarget.textContent = `Dispatched ${event.type}.`
+    // endregion: dispatch
   }
 
   relieveWatch() {
+    // region: dispatch-5
+    // focus: "watch-relieved"
     const event = this.dispatch("watch-relieved", {
       detail: { keeper: this.keeperValue }
     })
     this.noteTarget.textContent = `Dispatched ${event.type}.`
+    // endregion: dispatch-5
   }
 }

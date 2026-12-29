@@ -14,6 +14,8 @@ export default class extends Controller {
 
   transcribe() {
     const slipName = this.slipNameTarget.textContent.trim()
+    // region: marksvalue
+    // focus: marksValue
     try {
       const marks = this.marksValue
       const attribute = this.element.getAttribute("data-mark-list-marks-value")
@@ -21,5 +23,6 @@ export default class extends Controller {
     } catch (error) {
       this.readingTarget.textContent = `${slipName} ${error.name}: ${error.message}`
     }
+    // endregion: marksvalue
   }
 }

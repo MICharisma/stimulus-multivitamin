@@ -8,6 +8,9 @@
  */
 
 export function chalkBerth(card, berthName, draftFeet) {
+  // region: setattribute
+  // focus: setAttribute
   card.setAttribute("data-berth-chalk-berth-name-value", berthName)
   card.setAttribute("data-berth-chalk-draft-feet-value", String(draftFeet))
+  // endregion: setattribute
 }

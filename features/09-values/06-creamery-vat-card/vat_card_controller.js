@@ -13,6 +13,8 @@ import MismatchedVatController from "./mismatched_vat_controller.js"
 
 export default class extends Controller {
   static targets = ["reading", "mismatch"]
+  // region: static-values
+  // focus: default: 86
   static values = {
     breed: { type: String, default: "Jersey" },
     temperature: { type: Number, default: 86 },
@@ -20,6 +22,7 @@ export default class extends Controller {
     cultures: { type: Array, default: ["mesophilic"] },
     flagged: { type: Boolean, default: false }
   }
+  // endregion: static-values
 
   connect() {
     this.render()
@@ -31,7 +34,10 @@ export default class extends Controller {
   }
 
   addThermophilic() {
+    // region: array-concat
+    // focus: culturesValue.concat
     this.culturesValue = this.culturesValue.concat(["thermophilic"])
+    // endregion: array-concat
     this.render()
   }
 

@@ -1,0 +1,54 @@
+{
+  "title": "Port Gamble tide staff",
+  "source": "tide_staff_controller.js",
+  "steps": [
+    {
+      "label": "Post a tide reading under the staff identifier",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the station in the tide log",
+      "api": "CustomEvent.detail",
+      "regions": [
+        {
+          "name": "tide_log_controller.js#customevent-detail",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Preserve the hyphen in the second event",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch-3",
+          "role": "primary"
+        },
+        {
+          "name": "tide_log_controller.js#customevent-detail",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare a gauge card posting the same short name",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "gauge_card_controller.js#dispatch-4",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

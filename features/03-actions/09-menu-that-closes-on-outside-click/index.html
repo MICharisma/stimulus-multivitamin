@@ -80,13 +80,19 @@
       <section class="scenario" data-controller="issue-list">
         <h2>Tallyboard · Mobile app · Open issues</h2>
         <div class="issue-toolbar">
+          <!-- region: click-document -->
+          <!-- focus: click@document -->
           <div class="dropdown" data-controller="dropdown-menu"
                data-action="click@document->dropdown-menu#closeIfOutside focusin@document->dropdown-menu#closeIfFocusLeft keydown@document->dropdown-menu#closeOnEscape">
+          <!-- endregion: click-document -->
             <button type="button" class="quiet" aria-expanded="false" aria-controls="sort-menu" data-dropdown-menu-target="toggleButton" data-action="dropdown-menu#toggle">
               Sort: <span data-issue-list-target="sortLabel">Newest first</span> ▾
             </button>
             <ul class="dropdown-panel" id="sort-menu" data-dropdown-menu-target="panel" hidden>
+              <!-- region: data-action -->
+              <!-- focus: issue-list#sortIssues -->
               <li><button type="button" data-sort-key="newest" data-action="issue-list#sortIssues dropdown-menu#closeMenuTree">Newest first</button></li>
+              <!-- endregion: data-action -->
               <li><button type="button" data-sort-key="oldest" data-action="issue-list#sortIssues dropdown-menu#closeMenuTree">Oldest first</button></li>
               <li><button type="button" data-sort-key="priority" data-action="issue-list#sortIssues dropdown-menu#closeMenuTree">Highest priority</button></li>
             </ul>

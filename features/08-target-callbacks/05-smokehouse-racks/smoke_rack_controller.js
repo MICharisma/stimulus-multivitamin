@@ -21,23 +21,32 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: sidetargetconnected
+  // focus: sideTargetConnected
   sideTargetConnected(side) {
     this.chalk.push(side.dataset.sideName)
     this.pounds += Number(side.dataset.pounds)
     this.render()
   }
+  // endregion: sidetargetconnected
 
+  // region: sidetargetdisconnected
+  // focus: sideTargetDisconnected
   sideTargetDisconnected(side) {
     this.chalk = this.chalk.filter((name) => name !== side.dataset.sideName)
     this.pounds -= Number(side.dataset.pounds)
     this.render()
   }
+  // endregion: sidetargetdisconnected
 
+  // region: sidetargets
+  // focus: sideTargets
   moveSalmon() {
     const salmon = this.sideTargets.find((side) => side.dataset.sideName === "Salmon")
     if (!salmon) return
     this.element.querySelector("[data-cabinet-list]").append(salmon)
   }
+  // endregion: sidetargets
 
   render() {
     const names = this.chalk.length ? this.chalk.join(", ") : "none"

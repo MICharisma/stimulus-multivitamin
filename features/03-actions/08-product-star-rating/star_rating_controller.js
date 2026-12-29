@@ -38,11 +38,14 @@ export default class extends Controller {
   }
 
   // Choosing the rating that is already set clears it.
+  // region: click
+  // focus: ratingAtPointer
   chooseRating(event) {
     const chosenRating = this.ratingAtPointer(event)
     if (chosenRating === null) return
     this.rate(chosenRating === this.ratingValue ? 0 : chosenRating)
   }
+  // endregion: click
 
   adjustWithKeys(event) {
     const adjustments = {
@@ -72,6 +75,8 @@ export default class extends Controller {
 
   // Stimulus calls this after the method that set the value has returned,
   // so the event goes out from here, once the hidden field is up to date.
+  // region: dispatch
+  // focus: this.dispatch
   ratingValueChanged() {
     this.valueFieldTarget.value = this.ratingValue
     this.starsTarget.setAttribute("aria-valuenow", String(this.ratingValue))
@@ -79,6 +84,7 @@ export default class extends Controller {
     this.render()
     this.dispatch("rated", { detail: { aspect: this.aspectValue, rating: this.ratingValue } })
   }
+  // endregion: dispatch
 
   // The left half of a star is a half-star rating. The star's own box is
   // the one to measure: event.target is a <path> inside it, and

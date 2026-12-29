@@ -36,6 +36,8 @@
         }
       }
     </script>
+    <!-- region: application-handleerror -->
+    <!-- focus: application.handleError -->
     <script type="module">
       import { Application } from "@hotwired/stimulus"
       import TideStaffController from "./tide_staff_controller.js"
@@ -69,6 +71,7 @@
       application.register("tide-staff", TideStaffController)
       application.register("bell-watch", BellWatchController)
     </script>
+    <!-- endregion: application-handleerror -->
   </head>
   <body>
     <header class="masthead">

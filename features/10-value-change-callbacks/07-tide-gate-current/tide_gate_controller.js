@@ -14,19 +14,31 @@ export default class extends Controller {
   static targets = ["log"]
   static values = { place: String, stage: String, current: String }
 
+  // region: stagevaluechanged
+  // focus: stageValueChanged
   stageValueChanged(stage, previous) {
     if (stage === "ebb" && this.currentValue !== "south") this.currentValue = "south"
     if (stage === "flood" && this.currentValue !== "north") this.currentValue = "north"
+  // endregion: stagevaluechanged
+    // region: currentvalue
+    // focus: currentValue
     this.record(`${this.placeValue} stage ${shown(stage)}, previous ${shown(previous)}. Current getter ${shown(this.currentValue)}.`)
     this.record(`${this.placeValue} stage callback returned.`)
   }
+    // endregion: currentvalue
 
+  // region: currentvaluechanged
+  // focus: currentValueChanged
   currentValueChanged(current, previous) {
     this.record(`${this.placeValue} current ${shown(current)}, previous ${shown(previous)}.`)
   }
+  // endregion: currentvaluechanged
 
   startEbb() {
+    // region: stagevalue
+    // focus: "ebb"
     this.stageValue = "ebb"
+    // endregion: stagevalue
   }
 
   record(line) {

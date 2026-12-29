@@ -1,0 +1,54 @@
+{
+  "title": "Museum gallery labels",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Put the accession number on the East wing action",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the number even on a nested title click",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "gallery_wall_controller.js#event-params",
+          "role": "primary"
+        },
+        {
+          "name": "data-param",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Contrast a West wing label inside a larger action",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param-3",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Find the label and compare it with the room’s parameters",
+      "api": "target",
+      "regions": [
+        {
+          "name": "gallery_wall_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "data-param-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -22,19 +22,25 @@ export default class extends Controller {
     if (this.isOpen) this.dismiss()
   }
 
+  // region: currenttarget
+  // focus: returnFocusTo
   open({ currentTarget: prepareButton }) {
     this.returnFocusTo = prepareButton
     this.isOpen = true
     this.panelTarget.hidden = false
     this.confirmButtonTarget.focus()
   }
+  // endregion: currenttarget
 
+  // region: dismiss
+  // focus: returnFocusTo?.focus()
   dismiss() {
     if (!this.isOpen) return
     this.isOpen = false
     this.panelTarget.hidden = true
     this.returnFocusTo?.focus()
   }
+  // endregion: dismiss
 
   confirm() {
     const prescription = this.headingTarget.textContent

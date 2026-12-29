@@ -18,6 +18,8 @@ export default class extends Controller {
     this.liveTarget.textContent = `${this.kindValue} ${reading}`
   }
 
+  // region: faultvaluechanged
+  // focus: faultValueChanged
   faultValueChanged(fault) {
     const offline = Boolean(fault)
     if (this.hasOfflineClass) {
@@ -26,6 +28,7 @@ export default class extends Controller {
     this.liveTarget.hidden = offline
     this.fallbackTarget.hidden = !offline
     if (offline) {
+  // endregion: faultvaluechanged
       this.fallbackTarget.textContent = `${this.kindValue} tile offline. Last good reading ${this.readingValue}.`
     }
   }
@@ -36,9 +39,14 @@ export default class extends Controller {
 
   failSensor() {
     this.liveTarget.textContent = `${this.kindValue} sensor tripped.`
+    // region: throw
+    // focus: throw
     throw new Error("sensor tripped")
+    // endregion: throw
   }
 
+  // region: catch
+  // focus: catch
   readBlank() {
     try {
       throw new Error("Sensor blank.")
@@ -47,9 +55,13 @@ export default class extends Controller {
       this.dispatch("caught", { detail: { kind: this.kindValue, reason: error.message } })
     }
   }
+  // endregion: catch
 
+  // region: faultvalue
+  // focus: faultValue
   retry() {
     this.faultValue = ""
     this.liveTarget.textContent = `${this.kindValue} ${this.readingValue}`
+  // endregion: faultvalue
   }
 }

@@ -1,0 +1,68 @@
+{
+  "title": "Bay Center ticket load",
+  "source": "application.js",
+  "steps": [
+    {
+      "label": "Pair each ticket identifier with its class",
+      "api": "Definition",
+      "regions": [
+        {
+          "name": "definition",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare a single definition list with an extra argument",
+      "api": "Application.load",
+      "regions": [
+        {
+          "name": "application-load",
+          "role": "primary"
+        },
+        {
+          "name": "definition",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pass the two definitions separately",
+      "api": "Application.load",
+      "regions": [
+        {
+          "name": "application-load-3",
+          "role": "primary"
+        },
+        {
+          "name": "application-load",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Drop the scale house and inspect the buyer board",
+      "api": "Application.unload",
+      "regions": [
+        {
+          "name": "application-unload",
+          "role": "primary"
+        },
+        {
+          "name": "application-load-3",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "See why nesting the list fails",
+      "api": "Application.load",
+      "regions": [
+        {
+          "name": "application-load-5",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

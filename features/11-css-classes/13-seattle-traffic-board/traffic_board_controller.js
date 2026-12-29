@@ -19,14 +19,20 @@ export default class extends Controller {
     watch: String
   }
 
+  // region: crowdedvaluechanged
+  // focus: crowdedValueChanged
   crowdedValueChanged(crowded) {
     const [wear, shed] = crowded ? [this.crowdedClasses, this.quietClasses] : [this.quietClasses, this.crowdedClasses]
     this.boardTarget.classList.remove(...shed)
     this.boardTarget.classList.add(...wear)
+  // endregion: crowdedvaluechanged
+    // region: priorityclasses
+    // focus: priorityClasses
     for (const { classList } of this.vesselTargets) {
       // toggle takes one token, so the stack is forced token by token.
       this.priorityClasses.forEach((token) => classList.toggle(token, crowded))
     }
+    // endregion: priorityclasses
     this.paint()
   }
 
@@ -44,7 +50,10 @@ export default class extends Controller {
 
   toggleCalling({ target }) {
     const vessel = target.closest("[data-traffic-board-target~='vessel']")
+    // region: classlist-toggle
+    // focus: classList.toggle
     const calling = vessel.classList.toggle(this.callingClass)
+    // endregion: classlist-toggle
     this.logTarget.textContent = `${vessel.dataset.vesselName} calling ${calling}.`
   }
 

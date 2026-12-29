@@ -10,7 +10,10 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  // region: static-outlets
+  // focus: static outlets
   static outlets = ["lens-cabinet", "keeper--slate"]
+  // endregion: static-outlets
   static targets = ["reading"]
 
   connect() {
@@ -18,12 +21,18 @@ export default class extends Controller {
   }
 
   advanceLens() {
+    // region: lenscabinetoutlet
+    // focus: lensCabinetOutlet
     const order = this.lensCabinetOutlet.advanceOrder()
+    // endregion: lenscabinetoutlet
     this.render(`order ${order}.`)
   }
 
   signSlate() {
+    // region: keeperslateoutlet
+    // focus: keeperSlateOutlet
     const keeper = this.keeperSlateOutlet.signWatch()
+    // endregion: keeperslateoutlet
     this.render(`signed by ${keeper}.`)
   }
 

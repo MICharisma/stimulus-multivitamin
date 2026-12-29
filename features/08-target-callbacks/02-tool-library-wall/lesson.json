@@ -1,0 +1,58 @@
+{
+  "title": "Tool library wall",
+  "source": "tool_wall_controller.js",
+  "steps": [
+    {
+      "label": "Stamp tools according to when they arrived",
+      "api": "toolTargetConnected",
+      "regions": [
+        {
+          "name": "tooltargetconnected",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Mark the wall open after the first callbacks",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "tooltargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Turn a new check-in into a tool target",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "setattribute",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the action log with the later callback",
+      "api": "Element.append",
+      "regions": [
+        {
+          "name": "element-append",
+          "role": "primary"
+        },
+        {
+          "name": "setattribute",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

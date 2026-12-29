@@ -17,6 +17,8 @@ export default class extends Controller {
   static targets = ["limit", "premium"]
   static values = { coverageName: String }
 
+  // region: connect
+  // focus: findQuote()
   connect() {
     const quote = this.findQuote()
     if (quote) {
@@ -28,13 +30,17 @@ export default class extends Controller {
     }
     this.render()
   }
+  // endregion: connect
 
+  // region: disconnect
+  // focus: leaveQuote(this)
   disconnect() {
     const quoteState = this.quote === null ? "never joined a quote" : this.quote.acceptingCoverages ? "left the quote" : "quote already disconnected"
     recordLifecycle(`coverage-option disconnected · ${this.coverageNameValue} · ${quoteState}`)
     this.quote?.leaveQuote(this)
     this.quote = null
   }
+  // endregion: disconnect
 
   joinQuote(quote) {
     this.quote = quote

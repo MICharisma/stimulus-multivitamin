@@ -25,14 +25,20 @@ export default class extends Controller {
     const line = document.createElement("li")
     line.textContent = `option ${payload.name} value=${payload.value} element=${payload.elementName} controller=${payload.identifier} acknowledged=${payload.acknowledged} returned=${payload.returned}`
     this.optionLogTarget.append(line)
+    // region: confirmed-4
+    // focus: payload.returned
     if (payload.returned === "false") {
       this.statusTarget.textContent = "Cancellation blocked: the :confirmed option returned false, so cancelShare() never ran."
     }
+    // endregion: confirmed-4
   }
 
+  // region: target
+  // focus: acknowledgementTarget
   get hasAcknowledgement() {
     return this.acknowledgementTarget.checked
   }
+  // endregion: target
 
   cancelShare() {
     this.cancelled = true

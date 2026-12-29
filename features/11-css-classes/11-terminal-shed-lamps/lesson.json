@@ -1,0 +1,72 @@
+{
+  "title": "Terminal shed lamps",
+  "source": "wharf_controller.js",
+  "steps": [
+    {
+      "label": "Name the shed lamp from the wharf",
+      "api": "static classes",
+      "regions": [
+        {
+          "name": "static-classes",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Name it again from the shed",
+      "api": "static classes",
+      "regions": [
+        {
+          "name": "wharf_shed_controller.js#static-classes-2",
+          "role": "primary"
+        },
+        {
+          "name": "static-classes",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Resolve both getters to one lamp attribute",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "index.html#data-class",
+          "role": "primary"
+        },
+        {
+          "name": "wharf_shed_controller.js#static-classes-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Change the shared signal",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "setattribute",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Change the two pile colors separately",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "setattribute-5",
+          "role": "primary"
+        },
+        {
+          "name": "setattribute",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

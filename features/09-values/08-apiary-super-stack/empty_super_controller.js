@@ -10,14 +10,20 @@ import { report, rawAttribute, textOf, listOr } from "../../../assets/readout.js
 
 export default class extends Controller {
   static targets = ["hiveName", "reading"]
+  // region: array
+  // focus: Array
   static values = { frames: Array }
+  // endregion: array
 
   connect() {
     this.render("Opened the package.")
   }
 
   dropPollenFrame() {
+    // region: array-push-5
+    // focus: framesValue.push
     this.framesValue.push("pollen")
+    // endregion: array-push-5
     this.render("Dropped a pollen frame in memory.")
   }
 

@@ -13,35 +13,47 @@ export default class extends Controller {
 
   callDesk() {
     this.quiet()
+    // region: dispatch
+    // focus: dispatch
     const event = this.dispatch("called", { detail: { from: "desk" } })
+    // endregion: dispatch
     this.reportTarget.textContent = `Started on the desk. type ${event.type}. bubbles ${event.bubbles}.`
   }
 
   callShed() {
     this.quiet()
+    // region: target
+    // focus: target: this.shedTarget
     const event = this.dispatch("called", {
       target: this.shedTarget,
       detail: { from: "shed" }
     })
+    // endregion: target
     this.reportTarget.textContent = `Started on the shed. type ${event.type}. bubbles ${event.bubbles}.`
   }
 
   callShedStill() {
     this.quiet()
+    // region: bubbles
+    // focus: bubbles: false
     const event = this.dispatch("called", {
       target: this.shedTarget,
       bubbles: false,
       detail: { from: "shed-still" }
     })
+    // endregion: bubbles
     this.reportTarget.textContent = `Started on the shed. bubbles ${event.bubbles}.`
   }
 
   callDocument() {
     this.quiet()
+    // region: target-4
+    // focus: target: document
     const event = this.dispatch("called", {
       target: document,
       detail: { from: "document" }
     })
+    // endregion: target-4
     this.reportTarget.textContent = `Started on document. bubbles ${event.bubbles}.`
   }
 

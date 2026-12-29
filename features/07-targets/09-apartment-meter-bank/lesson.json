@@ -1,0 +1,58 @@
+{
+  "title": "Apartment meter bank",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give the heater a different controller name",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep its meter in the building’s scope",
+      "api": "data-*-target",
+      "regions": [
+        {
+          "name": "data-target",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Start a nested bank for Unit 2",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller-3",
+          "role": "primary"
+        },
+        {
+          "name": "data-target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Sum each bank’s own meters",
+      "api": "meterTargets",
+      "regions": [
+        {
+          "name": "meter_bank_controller.js#metertargets",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

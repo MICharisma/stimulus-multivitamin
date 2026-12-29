@@ -23,25 +23,37 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: lanterntargetconnected
+  // focus: lanternTargetConnected
   lanternTargetConnected(lantern) {
     this.circuit.push(lantern.dataset.lanternName)
     this.render()
   }
+  // endregion: lanterntargetconnected
 
+  // region: lanterntargetdisconnected
+  // focus: lanternTargetDisconnected
   lanternTargetDisconnected(lantern) {
     this.circuit = this.circuit.filter((name) => name !== lantern.dataset.lanternName)
     this.render()
   }
+  // endregion: lanterntargetdisconnected
 
+  // region: setattribute
+  // focus: setAttribute
   wire(event) {
     const lantern = event.currentTarget.closest("[data-lantern-name]")
     lantern.setAttribute("data-frost-watch-target", "lantern")
   }
+  // endregion: setattribute
 
+  // region: removeattribute
+  // focus: removeAttribute
   unwire(event) {
     const lantern = event.currentTarget.closest("[data-lantern-name]")
     lantern.removeAttribute("data-frost-watch-target")
   }
+  // endregion: removeattribute
 
   render() {
     const names = this.circuit.length ? this.circuit.join(", ") : "none"

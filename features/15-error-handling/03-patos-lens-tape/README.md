@@ -29,7 +29,8 @@ page's logger is the tape. `window.onerror` is recorded beside it.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | Logger, `window.onerror`, and the `error` listener |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | Logger, `window.onerror`, and the `error` listener |
 | [`wick_lamp_controller.js`](wick_lamp_controller.js) | Throws in `connect()` |
 | [`lens_cabinet_controller.js`](lens_cabinet_controller.js) | Throws, then stamps |
 

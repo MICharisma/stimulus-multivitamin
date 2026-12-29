@@ -24,9 +24,12 @@ export default class extends Controller {
 
   sound(detail) {
     const tape = []
+    // region: dispatch
+    // focus: dispatch
     const event = this.dispatch("strike", {
       detail: { ...detail, tape }
     })
     this.readingTarget.textContent = `tape ${tape.join(" ")}. outerPrevented ${event.defaultPrevented}.`
+    // endregion: dispatch
   }
 }

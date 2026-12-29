@@ -16,13 +16,19 @@ export default class extends Controller {
     this.setNote = "Set went out before the striker was listening."
     this.armedNames = []
     this.leavingNote = "none"
+    // region: dispatch
+    // focus: dispatch
     this.dispatch("set", { detail: { feet: "6.1" } })
+    // endregion: dispatch
     this.render()
   }
 
   disconnect() {
+    // region: target-5
+    // focus: target: window
     this.dispatch("step", { target: window, detail: { who: "drum" } })
     this.dispatch("goodbye", { target: window, detail: { who: "drum" } })
+    // endregion: target-5
   }
 
   armed(event) {

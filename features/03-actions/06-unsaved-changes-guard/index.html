@@ -78,10 +78,16 @@
     </header>
 
     <main>
+      <!-- region: beforeunload-window -->
+      <!-- focus: beforeunload@window -->
       <form class="scenario profile-form" novalidate data-controller="unsaved-changes"
             data-action="input->unsaved-changes#trackChanges change->unsaved-changes#trackChanges submit->unsaved-changes#saveProfile reset->unsaved-changes#discardChanges beforeunload@window->unsaved-changes#warnBeforeUnload">
+      <!-- endregion: beforeunload-window -->
         <nav class="profile-nav" aria-label="Volunteer portal">
+          <!-- region: data-action -->
+          <!-- focus: unsaved-changes#confirmLeaving -->
           <a href="dashboard/" data-action="unsaved-changes#confirmLeaving">← Volunteer dashboard</a>
+          <!-- endregion: data-action -->
           <a href="dashboard/#shift-calendar" data-action="unsaved-changes#confirmLeaving">Shift calendar</a>
         </nav>
         <div class="profile-heading">

@@ -11,13 +11,19 @@ export default class extends Controller {
   static targets = ["log"]
   static values = { intensity: Number }
 
+  // region: intensityvaluechanged
+  // focus: intensityValueChanged
   intensityValueChanged(intensity, previous) {
     const attribute = this.element.getAttribute("data-zero-lamp-intensity-value")
     this.record(`Intensity ${shown(intensity)}, previous ${shown(previous)}. Attribute ${attribute === null ? "absent" : shown(attribute)}. hasIntensityValue ${this.hasIntensityValue}.`)
   }
+  // endregion: intensityvaluechanged
 
   clearZero() {
+    // region: undefined-3
+    // focus: undefined
     this.intensityValue = undefined
+    // endregion: undefined-3
   }
 
   record(line) {

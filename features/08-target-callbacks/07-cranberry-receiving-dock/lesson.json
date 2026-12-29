@@ -1,0 +1,72 @@
+{
+  "title": "Cranberry receiving dock",
+  "source": "receiving_dock_controller.js",
+  "steps": [
+    {
+      "label": "Bring both cranberry varieties in on one tote",
+      "api": "DocumentFragment",
+      "regions": [
+        {
+          "name": "documentfragment",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Replace the receiving slip with two loose loads",
+      "api": "innerHTML",
+      "regions": [
+        {
+          "name": "innerhtml",
+          "role": "primary"
+        },
+        {
+          "name": "documentfragment",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add a late truck without replacing the others",
+      "api": "insertAdjacentHTML",
+      "regions": [
+        {
+          "name": "insertadjacenthtml",
+          "role": "primary"
+        },
+        {
+          "name": "innerhtml",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Copy the standard box",
+      "api": "cloneNode",
+      "regions": [
+        {
+          "name": "clonenode",
+          "role": "primary"
+        },
+        {
+          "name": "insertadjacenthtml",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare arrivals and departures across the four operations",
+      "api": "berryTargetConnected",
+      "regions": [
+        {
+          "name": "berrytargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "clonenode",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

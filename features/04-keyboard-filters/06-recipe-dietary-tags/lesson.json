@@ -1,0 +1,58 @@
+{
+  "title": "Recipe dietary tags",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give a dietary tag three commit and exit keys",
+      "api": "keydown.tab",
+      "regions": [
+        {
+          "name": "keydown-tab",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Let an empty draft keep normal Tab behavior",
+      "api": "preventDefault",
+      "regions": [
+        {
+          "name": "dietary_tags_controller.js#preventdefault",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-tab",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Treat a comma as a separator",
+      "api": "KeyboardEvent.key",
+      "regions": [
+        {
+          "name": "dietary_tags_controller.js#keyboardevent-key",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-tab",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remove the last tag only from an empty draft",
+      "api": "KeyboardEvent.key",
+      "regions": [
+        {
+          "name": "dietary_tags_controller.js#keyboardevent-key-4",
+          "role": "primary"
+        },
+        {
+          "name": "dietary_tags_controller.js#keyboardevent-key",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -11,18 +11,24 @@ import ParcelTrackingController from "./parcel_tracking_controller.js"
 
 const priceFormatter = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" })
 
+// region: extends-3
+// focus: extends ParcelTrackingController
 export default class extends ParcelTrackingController {
   static targets = ["customsStatus", "payDutiesButton"]
   static values = { dutiesOwed: Number }
+// endregion: extends-3
 
   payDuties() {
     this.dutiesOwedValue = 0
     this.render()
   }
 
+  // region: super
+  // focus: super.canAdvance
   canAdvance() {
     return super.canAdvance() && !this.isHeldForDuties
   }
+  // endregion: super
 
   describeScan(scan) {
     const description = super.describeScan(scan)

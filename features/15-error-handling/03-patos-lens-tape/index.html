@@ -40,57 +40,7 @@
         }
       }
     </script>
-    <script type="module">
-      import { Application } from "@hotwired/stimulus"
-      import WickLampController from "./wick_lamp_controller.js"
-      import LensCabinetController from "./lens_cabinet_controller.js"
-
-      const application = Application.start()
-      const tape = []
-      const onerrorTape = []
-      let errorEvents = 0
-
-      application.logger = {
-        log() {},
-        warn() {},
-        groupCollapsed() {},
-        groupEnd() {},
-        error(format, message, error, detail) {
-          const keys = detail ? Object.keys(detail).join(", ") : ""
-          const elementId = detail && detail.element ? detail.element.id : ""
-          const targetId = detail && detail.event && detail.event.target ? detail.event.target.id : ""
-          const index = detail && Object.prototype.hasOwnProperty.call(detail, "index") ? detail.index : "none"
-          const eventType = detail && detail.event ? detail.event.type : "none"
-          tape.push(
-            [
-              `format ${format}`,
-              `message ${message}`,
-              `error ${error && error.message}`,
-              `keys ${keys}`,
-              `element ${elementId}`,
-              `index ${index}`,
-              `event ${eventType}`,
-              `target ${targetId}`
-            ].join("\n")
-          )
-          document.getElementById("lens-tape").textContent = tape.join("\n\n")
-          document.getElementById("logger-count").textContent = `Logger lines ${tape.length}.`
-        }
-      }
-
-      window.onerror = (message, source, lineno, colno, error) => {
-        onerrorTape.push(`onerror ${message} | ${source} | ${lineno} | ${colno} | ${error && error.message}`)
-        document.getElementById("onerror-tape").textContent = onerrorTape.join("\n")
-        return true
-      }
-      window.addEventListener("error", () => {
-        errorEvents += 1
-        document.getElementById("event-note").textContent = `Error events ${errorEvents}.`
-      })
-
-      application.register("wick-lamp", WickLampController)
-      application.register("lens-cabinet", LensCabinetController)
-    </script>
+    <script type="module" src="./application.js"></script>
   </head>
   <body>
     <header class="masthead">
@@ -138,7 +88,7 @@
         <ul>
           <li><a href="wick_lamp_controller.js"><code>wick_lamp_controller.js</code></a> — throw in connect()</li>
           <li><a href="lens_cabinet_controller.js"><code>lens_cabinet_controller.js</code></a> — throw in an action, then stamp</li>
-          <li>This page's source — the logger and <code>window.onerror</code></li>
+          <li><a href="application.js"><code>application.js</code></a> — the logger and <code>window.onerror</code></li>
         </ul>
       </section>
     </main>

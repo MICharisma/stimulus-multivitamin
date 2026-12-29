@@ -69,6 +69,8 @@
 
     <main>
       <div class="dryer">
+        <!-- region: data-class -->
+        <!-- focus: scorching-class -->
         <article
           class="scenario tray"
           data-controller="dryer-tray"
@@ -76,6 +78,7 @@
           data-dryer-tray-scorching-class="tray-scorch"
           data-dryer-tray-steady-class="tray-steady"
         >
+        <!-- endregion: data-class -->
           <h2 data-dryer-tray-target="trayName">Dulse</h2>
           <p>Rack 2, pulled at dawn. The scorch mark is on the card.</p>
           <div class="actions">
@@ -84,12 +87,15 @@
           <p class="reading" data-dryer-tray-target="reading" aria-live="polite"></p>
         </article>
 
+        <!-- region: data-class-2 -->
+        <!-- focus: steady-class -->
         <article
           class="scenario tray"
           data-controller="dryer-tray"
           data-dryer-tray-guard-value="true"
           data-dryer-tray-steady-class="tray-steady"
         >
+        <!-- endregion: data-class-2 -->
           <h2 data-dryer-tray-target="trayName">Wing kelp</h2>
           <p>Rack 5. Nobody wrote a scorching class. Steady is on the card.</p>
           <div class="actions">

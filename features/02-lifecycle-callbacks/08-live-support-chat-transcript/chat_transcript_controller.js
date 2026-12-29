@@ -15,16 +15,22 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["messageList", "newMessagesButton", "body", "minimizedSummary", "minimizeButton"]
 
+  // region: initialize
+  // focus: MutationObserver
   initialize() {
     this.messageObserver = new MutationObserver((records) => this.messagesChanged(records))
     this.unreadCount = 0
     this.followingLatest = true
     this.readingPosition = 0
   }
+  // endregion: initialize
 
+  // region: connect
+  // focus: childList
   connect() {
     this.pageTitle = document.title
     this.messageObserver.observe(this.messageListTarget, { childList: true })
+  // endregion: connect
     if (this.followingLatest) {
       this.scrollToLatest()
     } else {
@@ -33,14 +39,20 @@ export default class extends Controller {
     this.renderUnread()
   }
 
+  // region: disconnect
+  // focus: document.title
   disconnect() {
     this.messageObserver.disconnect()
     document.title = this.pageTitle
   }
+  // endregion: disconnect
 
+  // region: mutationrecord
+  // focus: addedNodes
   messagesChanged(records) {
     const newMessages = records
       .flatMap((record) => [...record.addedNodes])
+  // endregion: mutationrecord
       .filter((node) => node.nodeType === Node.ELEMENT_NODE && node.matches(".chat-message"))
     if (newMessages.length === 0) return
 

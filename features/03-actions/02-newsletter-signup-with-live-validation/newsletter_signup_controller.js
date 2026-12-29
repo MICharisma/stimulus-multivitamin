@@ -29,12 +29,15 @@ export default class extends Controller {
     this.emailTouched = false
   }
 
+  // region: array-destructuring
+  // focus: extra
   normalizeEmail() {
     const cleaned = this.emailTarget.value.replace(/\s+/g, "")
-    const [localPart, domain] = cleaned.split("@")
-    const normalized = domain === undefined ? cleaned : `${localPart}@${domain.toLowerCase()}`
+    const [localPart, domain, extra] = cleaned.split("@")
+    const normalized = domain === undefined || extra !== undefined ? cleaned : `${localPart}@${domain.toLowerCase()}`
     if (normalized !== this.emailTarget.value) this.emailTarget.value = normalized
   }
+  // endregion: array-destructuring
 
   validateEmail() {
     this.renderSuggestion()
@@ -63,6 +66,8 @@ export default class extends Controller {
     this.emailTouched = true
     this.renderEmailError()
     this.validateTopics()
+    // region: stopimmediatepropagation
+    // focus: stopImmediatePropagation
     if (this.emailProblem || this.chosenTopicCount === 0) {
       event.preventDefault()
       event.stopImmediatePropagation()
@@ -70,13 +75,17 @@ export default class extends Controller {
       const firstProblemField = this.emailProblem ? this.emailTarget : this.topicsTarget.querySelector("input")
       firstProblemField.focus()
     }
+    // endregion: stopimmediatepropagation
   }
 
+  // region: preventdefault
+  // focus: preventDefault
   async subscribe(event) {
     event.preventDefault()
     this.submitButtonTarget.disabled = true
     this.statusTarget.textContent = "Subscribing…"
     await new Promise((resolve) => setTimeout(resolve, 400))
+  // endregion: preventdefault
     const topicCount = this.chosenTopicCount
     this.statusTarget.textContent = `Check ${this.emailTarget.value} for a confirmation link to start your ${topicCount === 1 ? "newsletter" : `${topicCount} newsletters`}.`
     this.submitButtonTarget.disabled = false
@@ -89,8 +98,8 @@ export default class extends Controller {
   }
 
   renderSuggestion() {
-    const domain = this.emailTarget.value.split("@")[1]
-    const correction = likelyDomainTypos[domain]
+    const [, domain, extra] = this.emailTarget.value.split("@")
+    const correction = extra === undefined && Object.hasOwn(likelyDomainTypos, domain) && likelyDomainTypos[domain]
     this.suggestionTarget.hidden = !correction
     if (correction) this.suggestedEmailTarget.textContent = this.emailTarget.value.replace(/@.*$/, `@${correction}`)
   }

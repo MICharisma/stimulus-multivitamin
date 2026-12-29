@@ -1,0 +1,82 @@
+{
+  "title": "Quillayute chart desk",
+  "source": "chart_desk_controller.js",
+  "steps": [
+    {
+      "label": "Declare the chart desk’s horn",
+      "api": "static outlets",
+      "regions": [
+        {
+          "name": "static-outlets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add a bell on the tide desk",
+      "api": "static outlets",
+      "regions": [
+        {
+          "name": "tide_desk_controller.js#static-outlets-2",
+          "role": "primary"
+        },
+        {
+          "name": "static-outlets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Supply the horn under the subclass name",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "index.html#data-outlet",
+          "role": "primary"
+        },
+        {
+          "name": "tide_desk_controller.js#static-outlets-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the inherited element with the local one",
+      "api": "hornOutletElement",
+      "regions": [
+        {
+          "name": "tide_desk_controller.js#hornoutletelement",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give two keeper identifiers the same getter spelling",
+      "api": "static outlets",
+      "regions": [
+        {
+          "name": "collision_plate_controller.js#static-outlets-5",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check which controller that getter resolves",
+      "api": "keeperLogOutletElement",
+      "regions": [
+        {
+          "name": "collision_plate_controller.js#keeperlogoutletelement",
+          "role": "primary"
+        },
+        {
+          "name": "collision_plate_controller.js#static-outlets-5",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -15,27 +15,39 @@ export default class extends Controller {
   static targets = ["thumbnail", "fileName", "room", "progress", "status", "cancelButton"]
   static values = { uploadId: String }
 
+  // region: connect
+  // focus: uploadIdValue
   connect() {
     const upload = getUpload(this.uploadIdValue)
     if (!upload) return
+  // endregion: connect
 
     // An object URL keeps the file's bytes alive until it is revoked. Every
     // re-render builds new rows, so a URL that isn't revoked here leaks a
     // full-size photo each time.
+    // region: url-createobjecturl
+    // focus: URL.createObjectURL
     this.thumbnailUrl = URL.createObjectURL(upload.file)
     this.thumbnailTarget.src = this.thumbnailUrl
+    // endregion: url-createobjecturl
 
+    // region: abortcontroller
+    // focus: progressListeners.signal
     this.progressListeners = new AbortController()
     watchUpload(this.uploadIdValue, (latest) => this.render(latest), { signal: this.progressListeners.signal })
     this.render(upload)
   }
+    // endregion: abortcontroller
 
+  // region: disconnect
+  // focus: URL.revokeObjectURL
   disconnect() {
     this.progressListeners?.abort()
     this.progressListeners = null
     if (this.thumbnailUrl) URL.revokeObjectURL(this.thumbnailUrl)
     this.thumbnailUrl = null
   }
+  // endregion: disconnect
 
   assignRoom() {
     assignRoom(this.uploadIdValue, this.roomTarget.value)

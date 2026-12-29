@@ -100,6 +100,17 @@ features/01-controllers/
   scenario must still work if the stylesheet fails to load.
 - Include a breadcrumb back to `index.html` and links to each controller file.
 
+## Reader and stories
+
+Each chapter lists its APIs in `feature.json`. Each `lesson.json` names the
+primary file and a sequence of steps. Use a matching `region:`, `focus:`
+and `endregion:` in line comments in JavaScript or in HTML comments outside
+the complete tag. Keep markers outside template literals and embedded
+scripts. An entry in `stories.json` follows numbered examples across
+chapters. Each stop names one concrete thing to check with the page open.
+The highlighted reader adds a return link when it packages the runnable
+pages. Local examples remain independent of the reader.
+
 ## Planned `quirked` branch
 
 A future `quirked` branch will keep every Stimulus technique and the same

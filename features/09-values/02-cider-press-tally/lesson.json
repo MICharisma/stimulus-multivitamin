@@ -1,0 +1,58 @@
+{
+  "title": "Cider press tally",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Start with a padded bushel count",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "data-value",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Cast both press readings as numbers",
+      "api": "Number",
+      "regions": [
+        {
+          "name": "press_tally_controller.js#number",
+          "role": "primary"
+        },
+        {
+          "name": "data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Rewrite the bushel attribute after pressing",
+      "api": "bushelsValue",
+      "regions": [
+        {
+          "name": "press_tally_controller.js#bushelsvalue",
+          "role": "primary"
+        },
+        {
+          "name": "press_tally_controller.js#number",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Start drawing gallons from the missing value’s zero",
+      "api": "gallonsValue",
+      "regions": [
+        {
+          "name": "press_tally_controller.js#gallonsvalue",
+          "role": "primary"
+        },
+        {
+          "name": "press_tally_controller.js#bushelsvalue",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

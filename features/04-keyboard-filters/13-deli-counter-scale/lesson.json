@@ -1,0 +1,72 @@
+{
+  "title": "Deli counter scale",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give punctuation and function keys filter names",
+      "api": "keyMappings",
+      "regions": [
+        {
+          "name": "keymappings",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Bind scale actions with the new vocabulary",
+      "api": "keydown.plus",
+      "regions": [
+        {
+          "name": "keydown-plus",
+          "role": "primary"
+        },
+        {
+          "name": "keymappings",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Weigh a quarter unit up or down",
+      "api": "KeyboardEvent.key",
+      "regions": [
+        {
+          "name": "deli_scale_controller.js#keyboardevent-key",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-plus",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Build a weight from individual digits",
+      "api": "keydown.0",
+      "regions": [
+        {
+          "name": "deli_scale_controller.js#keydown-0",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-plus",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Allow a single decimal point",
+      "api": "keydown.dot",
+      "regions": [
+        {
+          "name": "deli_scale_controller.js#keydown-dot",
+          "role": "primary"
+        },
+        {
+          "name": "deli_scale_controller.js#keydown-0",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

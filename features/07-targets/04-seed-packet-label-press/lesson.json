@@ -1,0 +1,58 @@
+{
+  "title": "Seed packet label press",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Name a label field in camel case",
+      "api": "data-*-target",
+      "regions": [
+        {
+          "name": "data-target",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Leave the bean label’s token hyphenated",
+      "api": "data-*-target",
+      "regions": [
+        {
+          "name": "data-target-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare a missing target with an undeclared getter",
+      "api": "hasVarietyNameTarget",
+      "regions": [
+        {
+          "name": "label_press_controller.js#hasvarietynametarget",
+          "role": "primary"
+        },
+        {
+          "name": "data-target-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Print an optional warning only when it exists",
+      "api": "hasWarningTarget",
+      "regions": [
+        {
+          "name": "label_press_controller.js#haswarningtarget",
+          "role": "primary"
+        },
+        {
+          "name": "data-target",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

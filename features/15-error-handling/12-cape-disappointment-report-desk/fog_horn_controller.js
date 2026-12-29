@@ -16,11 +16,17 @@ export default class extends Controller {
 
   stick() {
     this.readingTarget.textContent = "Horn stuck."
+    // region: throw
+    // focus: throw
     throw new Error("horn solenoid stuck")
+    // endregion: throw
   }
 
   crack() {
     this.readingTarget.textContent = "Lens cracked."
+    // region: throw-5
+    // focus: throw
     throw new Error("lens cracked")
+    // endregion: throw-5
   }
 }

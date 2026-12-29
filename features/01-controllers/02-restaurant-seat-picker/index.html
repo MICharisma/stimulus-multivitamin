@@ -68,7 +68,10 @@
         <p class="muted">Pick seats at any table, then book them. Online holds stop at four seats per table.</p>
 
         <div class="floor-plan">
+          <!-- region: data-controller -->
+          <!-- focus: dining-table -->
           <article class="dining-table" data-controller="dining-table">
+          <!-- endregion: data-controller -->
             <h3 data-dining-table-target="tableName">Window 1</h3>
             <div class="seat-row">
               <button type="button" value="W1-A" data-dining-table-target="seat" data-action="dining-table#toggleSeat">A</button>

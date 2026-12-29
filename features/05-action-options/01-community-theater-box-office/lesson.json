@@ -1,0 +1,58 @@
+{
+  "title": "Community theater box office",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Reserve one intercepted charge click",
+      "api": ":prevent:once",
+      "regions": [
+        {
+          "name": "prevent-once",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Count charges and assemble the theatre order",
+      "api": "charge",
+      "regions": [
+        {
+          "name": "box_office_controller.js#charge",
+          "role": "primary"
+        },
+        {
+          "name": "prevent-once",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show how the link’s navigation was cancelled",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "box_office_controller.js#defaultprevented",
+          "role": "primary"
+        },
+        {
+          "name": "box_office_controller.js#charge",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remove the spent link from further use",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "box_office_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "box_office_controller.js#defaultprevented",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

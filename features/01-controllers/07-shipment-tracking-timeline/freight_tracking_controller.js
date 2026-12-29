@@ -17,11 +17,14 @@ export default class extends TrackingTimelineController {
     this.render()
   }
 
+  // region: super-5
+  // focus: super.describeScan
   describeScan(scan) {
     const description = super.describeScan(scan)
     if (scan.palletsScanned === undefined) return description
     return `${description}: ${scan.palletsScanned} of ${this.palletCountValue} pallets`
   }
+  // endregion: super-5
 
   renderDetails(latestScan) {
     super.renderDetails(latestScan)

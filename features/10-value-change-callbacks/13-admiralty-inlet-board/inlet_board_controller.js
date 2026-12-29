@@ -33,6 +33,8 @@ export default class extends Controller {
     muted: Boolean
   }
 
+  // region: initialize
+  // focus: initialize
   initialize() {
     this.pilotTimer = null
     this.pilotCalls = 0
@@ -42,6 +44,7 @@ export default class extends Controller {
     const muted = localStorage.getItem(storageKey)
     if (muted === "true" || muted === "false") this.mutedValue = muted === "true"
   }
+  // endregion: initialize
 
   disconnect() {
     clearTimeout(this.pilotTimer)
@@ -53,6 +56,8 @@ export default class extends Controller {
     this.writeStation()
   }
 
+  // region: heightvaluechanged
+  // focus: heightValueChanged
   heightValueChanged(height, previous) {
     this.staffTarget.textContent = `${height} ft`
     this.staffTarget.style.height = `${Math.min(96, height * 8)}px`
@@ -60,11 +65,15 @@ export default class extends Controller {
     const stream = height >= turnFeet ? "flood" : "ebb"
     if (this.streamValue !== stream) this.streamValue = stream
     this.schedulePilot(height)
+  // endregion: heightvaluechanged
   }
 
+  // region: streamvaluechanged
+  // focus: streamValueChanged
   streamValueChanged(stream) {
     this.streamTarget.textContent = stream === "flood" ? "Stream flood." : stream === "ebb" ? "Stream ebb." : "Stream unset."
   }
+  // endregion: streamvaluechanged
 
   soundingValueChanged(sounding) {
     this.hornTarget.textContent = sounding ? "Horn sounding." : "Horn quiet."
@@ -75,8 +84,8 @@ export default class extends Controller {
   }
 
   readingValueChanged(reading) {
-    const depth = Object.prototype.hasOwnProperty.call(reading, "depth_ft") ? reading.depth_ft : "absent"
-    const bottom = Object.prototype.hasOwnProperty.call(reading, "bottom") ? reading.bottom : "absent"
+    const depth = Object.hasOwn(reading, "depth_ft") ? reading.depth_ft : "absent"
+    const bottom = Object.hasOwn(reading, "bottom") ? reading.bottom : "absent"
     this.noteTarget.textContent = `depth_ft ${depth}, bottom ${bottom}.`
   }
 
@@ -111,14 +120,19 @@ export default class extends Controller {
     this.scribbleTarget.textContent = `Pushed middle. Returned ${watches.join(", ")}. Board reads ${this.watchesValue.join(", ")}.`
   }
 
+  // region: watchesvalue
+  // focus: watchesValue.concat
   writeMiddle() {
     this.watchesValue = this.watchesValue.concat(["middle"])
   }
+  // endregion: watchesvalue
 
   toggleMute() {
     this.mutedValue = !this.mutedValue
   }
 
+  // region: settimeout
+  // focus: setTimeout
   schedulePilot(height) {
     clearTimeout(this.pilotTimer)
     this.pilotTimer = setTimeout(() => {
@@ -127,6 +141,7 @@ export default class extends Controller {
       this.pilotCallTarget.textContent = `Call ${this.pilotCalls} ${held} at ${height} ft.`
     }, pilotDelayMs)
   }
+  // endregion: settimeout
 
   writeStation() {
     const params = new URLSearchParams(location.search)

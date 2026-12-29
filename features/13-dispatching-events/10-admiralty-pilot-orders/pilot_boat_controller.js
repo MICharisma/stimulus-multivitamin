@@ -19,16 +19,22 @@ export default class extends Controller {
   hail(event) {
     this.dispatch("cleared")
     const tape = []
+    // region: dispatch
+    // focus: dispatch
     this.dispatch("hailed", {
       detail: { manner: event.params.manner, vessel: "Wicklow", tape }
     })
     this.tapeTarget.textContent = `manner ${event.params.manner}. tape ${tape.join(" ")}.`
+    // endregion: dispatch
   }
 
   logHail(event) {
+    // region: stoppropagation
+    // focus: stopPropagation
     event.detail.tape.push("log")
     if (event.detail.manner === "stop") event.stopPropagation()
     if (event.detail.manner === "immediate") event.stopImmediatePropagation()
+    // endregion: stoppropagation
   }
 
   bellHail(event) {

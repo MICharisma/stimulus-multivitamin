@@ -38,12 +38,15 @@ export default class extends Controller {
     this.paint()
   }
 
+  // region: traysvaluechanged
+  // focus: traysValueChanged
   traysValueChanged(trays, previous) {
     const sameList = trays === previous
     this.record(`Trays ${JSON.stringify(trays)}, previous ${JSON.stringify(previous)}. Same list ${sameList}.`)
     this.paint()
   }
 
+  // endregion: traysvaluechanged
   readingValueChanged(reading, previous) {
     const sameNote = reading === previous
     this.record(`Reading ${JSON.stringify(reading)}, previous ${JSON.stringify(previous)}. Same note ${sameNote}.`)
@@ -55,15 +58,21 @@ export default class extends Controller {
     this.paint()
   }
 
+  // region: array-push
+  // focus: trays.push
   dropCultch() {
     const trays = this.traysValue
     trays.push("cultch")
     this.record(`Pushed cultch. Returned list ${trays.join(", ")}. Card reads ${this.traysValue.join(", ")}.`)
   }
+  // endregion: array-push
 
+  // region: traysvalue
+  // focus: traysValue.concat
   writeTrays() {
     this.traysValue = this.traysValue.concat(["cultch"])
   }
+  // endregion: traysvalue
 
   scribbleBay() {
     const reading = this.readingValue

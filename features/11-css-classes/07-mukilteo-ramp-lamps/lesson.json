@@ -1,0 +1,54 @@
+{
+  "title": "Mukilteo ramp lamps",
+  "source": "ramp_lamp_controller.js",
+  "steps": [
+    {
+      "label": "Write the selected ramp state only",
+      "api": "stateValue",
+      "regions": [
+        {
+          "name": "statevalue",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Replace the lamp’s previous token",
+      "api": "stateValueChanged",
+      "regions": [
+        {
+          "name": "statevaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "statevalue",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Select the moving style through its presence check",
+      "api": "switch",
+      "regions": [
+        {
+          "name": "switch",
+          "role": "primary"
+        },
+        {
+          "name": "statevaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give Clinton a different open signal",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "index.html#data-class",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Nahcotta barge watch",
+  "source": "application.js",
+  "steps": [
+    {
+      "label": "Open the barge watch over three controllers",
+      "api": "Application.start",
+      "regions": [
+        {
+          "name": "application-start",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Look for the oyster hold immediately after unloading",
+      "api": "Application.unload",
+      "regions": [
+        {
+          "name": "application-unload",
+          "role": "primary"
+        },
+        {
+          "name": "application-start",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Attach a new instance to the same hold",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register",
+          "role": "primary"
+        },
+        {
+          "name": "application-unload",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pause observation without unloading",
+      "api": "Application.stop",
+      "regions": [
+        {
+          "name": "application-stop",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Cut the hold loose while stopped",
+      "api": "Element.remove",
+      "regions": [
+        {
+          "name": "element-remove",
+          "role": "primary"
+        },
+        {
+          "name": "application-stop",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Restart and count the deck controllers",
+      "api": "Application.start",
+      "regions": [
+        {
+          "name": "application-start-6",
+          "role": "primary"
+        },
+        {
+          "name": "element-remove",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

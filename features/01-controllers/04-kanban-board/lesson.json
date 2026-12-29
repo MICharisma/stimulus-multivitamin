@@ -1,0 +1,58 @@
+{
+  "title": "Kanban board with independent columns",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Set the boundary of one column",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Find a destination relative to the current column",
+      "api": "params",
+      "regions": [
+        {
+          "name": "kanban_board_controller.js#params",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Move the existing card into its new list",
+      "api": "Element.append",
+      "regions": [
+        {
+          "name": "kanban_column_controller.js#element-append",
+          "role": "primary"
+        },
+        {
+          "name": "kanban_board_controller.js#params",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Recount both columns as the card changes scope",
+      "api": "cardTargetConnected",
+      "regions": [
+        {
+          "name": "kanban_column_controller.js#cardtargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "kanban_column_controller.js#element-append",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

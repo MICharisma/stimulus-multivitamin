@@ -1,0 +1,18 @@
+{
+  "feature": "action-parameters",
+  "title": "Action parameters",
+  "covers": [
+    "data-*-param",
+    "event.params",
+    "Object.entries",
+    "Object.hasOwn",
+    "Array.isArray",
+    "setAttribute",
+    "HTMLElement.click",
+    "target",
+    "Value",
+    "DOMStringMap",
+    "await",
+    "JSON.stringify"
+  ]
+}

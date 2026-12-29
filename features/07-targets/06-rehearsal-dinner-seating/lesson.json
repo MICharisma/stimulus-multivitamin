@@ -1,0 +1,58 @@
+{
+  "title": "Rehearsal dinner seating",
+  "source": "rehearsal_dinner_controller.js",
+  "steps": [
+    {
+      "label": "Copy a guest card from the dinner template",
+      "api": "HTMLTemplateElement.content",
+      "regions": [
+        {
+          "name": "htmltemplateelement-content",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Label the copy before it enters the table",
+      "api": "dataset",
+      "regions": [
+        {
+          "name": "dataset",
+          "role": "primary"
+        },
+        {
+          "name": "htmltemplateelement-content",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Place the card in the live seating list",
+      "api": "tableListTarget",
+      "regions": [
+        {
+          "name": "tablelisttarget",
+          "role": "primary"
+        },
+        {
+          "name": "dataset",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare seated guests with the blueprint",
+      "api": "guestTargets",
+      "regions": [
+        {
+          "name": "guesttargets",
+          "role": "primary"
+        },
+        {
+          "name": "tablelisttarget",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -25,20 +25,29 @@ export default class extends Controller {
     this.write(`Log disconnect, outlets still ${ids}.`)
   }
 
+  // region: tidestaffoutletconnected
+  // focus: tideStaffOutletConnected
   tideStaffOutletConnected(outlet, element) {
     const watch = element.dataset.watch || "missing"
     this.write(`${outlet.stationValue} connected. Height ${outlet.heightValue}. Watch ${watch}.`)
   }
+  // endregion: tidestaffoutletconnected
 
+  // region: tidestaffoutletdisconnected
+  // focus: tideStaffOutletDisconnected
   tideStaffOutletDisconnected(outlet, element) {
     this.write(`${outlet.stationValue} outlet disconnected. Life ${element.dataset.life || "none"}. Watch ${element.dataset.watch || "missing"}.`)
   }
+  // endregion: tidestaffoutletdisconnected
 
   pullEdiz() {
     const staff = this.slipTarget
     staff.remove()
     setTimeout(() => {
+      // region: removeattribute
+      // focus: removeAttribute
       staff.removeAttribute("data-controller")
+      // endregion: removeattribute
       this.ashoreTarget.append(staff)
     }, 0)
   }
@@ -47,7 +56,10 @@ export default class extends Controller {
     const staff = document.createElement("article")
     staff.id = "slip-point"
     staff.className = "entrance-staff staff"
+    // region: setattribute
+    // focus: setAttribute
     staff.setAttribute("data-controller", "tide-staff")
+    // endregion: setattribute
     staff.setAttribute("data-tide-staff-station-value", "Slip Point")
     staff.setAttribute("data-tide-staff-height-value", "8")
     staff.innerHTML = `<h2>Slip Point</h2><p class="status" data-tide-staff-target="status"></p>`

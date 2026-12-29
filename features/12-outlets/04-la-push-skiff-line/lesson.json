@@ -1,0 +1,72 @@
+{
+  "title": "La Push skiff line",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Begin on Kestrel",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "data-outlet",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Switch the selector to Murrelet",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "skiff_line_controller.js#setattribute",
+          "role": "primary"
+        },
+        {
+          "name": "data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Record the boat that left the line",
+      "api": "skiffOutletDisconnected",
+      "regions": [
+        {
+          "name": "skiff_line_controller.js#skiffoutletdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "skiff_line_controller.js#setattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Clear the selector entirely",
+      "api": "removeAttribute",
+      "regions": [
+        {
+          "name": "skiff_line_controller.js#removeattribute",
+          "role": "primary"
+        },
+        {
+          "name": "skiff_line_controller.js#skiffoutletdisconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Match Gull before registering the controller on its element",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "skiff_line_controller.js#setattribute-5",
+          "role": "primary"
+        },
+        {
+          "name": "skiff_line_controller.js#removeattribute",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

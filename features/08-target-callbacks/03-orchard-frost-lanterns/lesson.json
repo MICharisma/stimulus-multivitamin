@@ -1,0 +1,58 @@
+{
+  "title": "Orchard frost lanterns",
+  "source": "frost_watch_controller.js",
+  "steps": [
+    {
+      "label": "Wire a lantern without moving it",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "setattribute",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "List the newly wired lantern",
+      "api": "lanternTargetConnected",
+      "regions": [
+        {
+          "name": "lanterntargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "setattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Cut its connection in place",
+      "api": "removeAttribute",
+      "regions": [
+        {
+          "name": "removeattribute",
+          "role": "primary"
+        },
+        {
+          "name": "lanterntargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Take it off the circuit",
+      "api": "lanternTargetDisconnected",
+      "regions": [
+        {
+          "name": "lanterntargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "removeattribute",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -29,14 +29,20 @@ export default class extends Controller {
     this.lockedChoice = null
   }
 
+  // region: keyboardevent-key
+  // focus: event.key.toLowerCase()
   lockAnswer(event) {
     if (this.startedInEditableField(event)) return
     const choice = answersByKey[event.key.toLowerCase()]
     if (!choice || this.lockedChoice) return
+  // endregion: keyboardevent-key
+    // region: preventdefault
+    // focus: preventDefault
     event.preventDefault()
     this.lockedChoice = choice
     this.renderLock()
   }
+    // endregion: preventdefault
 
   pickChoice({ currentTarget: choiceButton }) {
     if (this.lockedChoice) return

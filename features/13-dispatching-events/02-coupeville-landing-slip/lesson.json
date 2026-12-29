@@ -1,0 +1,58 @@
+{
+  "title": "Coupeville landing slip",
+  "source": "slip_caller_controller.js",
+  "steps": [
+    {
+      "label": "Keep a Boolean flag distinct from the word false",
+      "api": "Map",
+      "regions": [
+        {
+          "name": "map",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Omit the option for the default landing",
+      "api": "prefix",
+      "regions": [
+        {
+          "name": "prefix",
+          "role": "primary"
+        },
+        {
+          "name": "map",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Report the event type actually returned",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        },
+        {
+          "name": "prefix",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare all four falsy prefixes",
+      "api": "prefix",
+      "regions": [
+        {
+          "name": "prefix-4",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

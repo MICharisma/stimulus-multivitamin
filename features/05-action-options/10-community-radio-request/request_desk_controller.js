@@ -19,9 +19,12 @@ export default class extends Controller {
     this.statusTarget.textContent = "WPOV 91.7 is live. Open the request sheet, then click inside it or on the studio clock."
   }
 
+  // region: capture-2
+  // focus: "window capture"
   recordWindowCapture() {
     this.appendPhase("window capture")
   }
+  // endregion: capture-2
 
   recordWindowBubble() {
     this.appendPhase("window bubble")
@@ -29,18 +32,24 @@ export default class extends Controller {
     this.lastInteractionTarget.textContent = `Last studio interaction ${stamp}`
   }
 
+  // region: click-document
+  // focus: overlayTarget.contains
   closeIfOutside({ target }) {
     this.appendPhase("document bubble")
     if (this.overlayTarget.hidden) return
     if (this.overlayTarget.contains(target) || this.openerTarget.contains(target)) return
     this.overlayTarget.hidden = true
     this.statusTarget.textContent = "Closed the request sheet from click@document. The click was outside the form."
+  // endregion: click-document
   }
 
+  // region: stop-4
+  // focus: appendPhase
   keepSheetOpen() {
     this.appendPhase("form bubble (:stop)")
     this.statusTarget.textContent = "Click stayed inside the sheet. :stop hid it from document and window bubble; window capture already ran."
   }
+  // endregion: stop-4
 
   openSheet() {
     this.overlayTarget.hidden = false

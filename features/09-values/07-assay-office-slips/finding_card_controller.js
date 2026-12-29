@@ -15,6 +15,8 @@ export default class extends Controller {
 
   transcribe() {
     const slipName = textOf(this.slipNameTarget)
+    // region: findingvalue
+    // focus: findingValue
     try {
       const finding = this.findingValue
       const { fine, mint } = finding
@@ -22,5 +24,6 @@ export default class extends Controller {
     } catch (error) {
       this.readingTarget.textContent = `${slipName} ${error.name}: ${error.message}`
     }
+    // endregion: findingvalue
   }
 }

@@ -24,6 +24,8 @@ export default class extends Controller {
     bidCount: Number,
   }
 
+  // region: initialize
+  // focus: this.closesAt
   initialize() {
     // The server sends seconds remaining, not a timestamp, so a client with
     // a wrong clock still sees the right countdown. If this ran in
@@ -31,7 +33,10 @@ export default class extends Controller {
     this.closesAt = Date.now() + this.closesInSecondsValue * 1000
     this.clockTimer = null
   }
+  // endregion: initialize
 
+  // region: connect
+  // focus: startClock()
   connect() {
     // Kept for disconnect(): once this element is detached, closest() can't
     // reach the catalog and a bubbling event would never arrive there.
@@ -39,10 +44,14 @@ export default class extends Controller {
     this.render()
     if (!this.isClosed) this.startClock()
   }
+  // endregion: connect
 
+  // region: disconnect
+  // focus: stopClock()
   disconnect() {
     this.stopClock()
   }
+  // endregion: disconnect
 
   placeBid() {
     if (this.isClosed) return
@@ -74,9 +83,12 @@ export default class extends Controller {
   }
 
   stopClock() {
+    // region: clearinterval
+    // focus: clearInterval
     if (this.clockTimer === null) return
     clearInterval(this.clockTimer)
     this.clockTimer = null
+    // endregion: clearinterval
     this.announce("clock-stopped")
   }
 

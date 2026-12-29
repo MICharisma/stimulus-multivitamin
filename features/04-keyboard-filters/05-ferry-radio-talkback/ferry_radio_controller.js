@@ -18,6 +18,8 @@ export default class extends Controller {
     this.eventLog = []
   }
 
+  // region: keydown-space
+  // focus: this.transmitting
   startTalkback(event) {
     if (this.startedInEditableField(event)) return
     event.preventDefault()
@@ -27,15 +29,26 @@ export default class extends Controller {
     this.render()
     this.statusTarget.textContent = `Talkback live on ${this.channelTarget.textContent}. Hold Space.`
   }
+  // endregion: keydown-space
 
+  // region: keyup-space
+  // focus: releaseChannel()
   endTalkback(event) {
-    if (this.startedInEditableField(event)) return
+    if (!this.transmitting && this.startedInEditableField(event)) return
     this.record("keyup", "space")
+    this.releaseChannel()
+  }
+  // endregion: keyup-space
+
+  // region: blur-window
+  // focus: releaseChannel()
+  releaseChannel() {
     if (!this.transmitting) return
     this.transmitting = false
     this.render()
     this.statusTarget.textContent = "Channel clear. Press Space to talk."
   }
+  // endregion: blur-window
 
   recordSpaceKeypress(event) {
     if (this.startedInEditableField(event)) return

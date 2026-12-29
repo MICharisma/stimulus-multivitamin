@@ -63,8 +63,11 @@
         <h2>Slip C-14 · October</h2>
         <label>
           Slip fee
+          <!-- region: data-target -->
+          <!-- focus: data-moorage-bill-ledger-target -->
           <input id="slip-fee" type="number" min="0" step="0.01" value="186"
                  data-moorage-bill-target="slipFee" data-moorage-bill-ledger-target="charge">
+          <!-- endregion: data-target -->
         </label>
         <label>
           Power
@@ -93,6 +96,7 @@
         <ul>
           <li><a href="moorage_bill_controller.js"><code>moorage_bill_controller.js</code></a> — slip fee and power, and how many slip-fee targets the bill can see</li>
           <li><a href="moorage_bill_ledger_controller.js"><code>moorage_bill_ledger_controller.js</code></a> — the same slip fee as a ledger charge</li>
+          <li><a href="usd.js"><code>usd.js</code></a> — dollar amounts for both desks</li>
           <li>This page's source — both attributes on the slip fee, and only the ledger attribute on the $999 field</li>
         </ul>
       </section>

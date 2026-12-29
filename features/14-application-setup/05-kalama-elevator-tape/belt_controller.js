@@ -13,7 +13,10 @@ export default class extends Controller {
     writeTape("belt connect.")
   }
 
+  // region: afterload
+  // focus: afterLoad
   static afterLoad(identifier) {
     writeTape(`${identifier} afterLoad.`)
   }
+  // endregion: afterload
 }

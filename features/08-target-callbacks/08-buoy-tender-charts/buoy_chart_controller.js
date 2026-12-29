@@ -15,7 +15,10 @@ export default class extends Controller {
   static targets = ["buoy", "gearCount"]
 
   initialize() {
+    // region: weakmap
+    // focus: WeakMap
     this.gearByBuoy = new WeakMap()
+    // endregion: weakmap
     this.listening = 0
     this.destroyed = 0
   }
@@ -24,6 +27,8 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: buoytargetconnected
+  // focus: buoyTargetConnected
   buoyTargetConnected(buoy) {
     const widget = new SparkWidget(buoy)
     const observer = new ResizeObserver(() => {
@@ -31,18 +36,24 @@ export default class extends Controller {
       buoy.dataset.buoyObserved = "yes"
     })
     observer.observe(buoy)
+  // endregion: buoytargetconnected
     const hailButton = buoy.querySelector("[data-buoy-hail]")
     const hail = () => {
       const hailCount = Number(buoy.dataset.hailCount || "0") + 1
       buoy.dataset.hailCount = String(hailCount)
       buoy.querySelector("[data-hail-line]").textContent = `Hailed ${hailCount}`
     }
+    // region: weakmap-set
+    // focus: gearByBuoy.set
     hailButton.addEventListener("click", hail)
     this.gearByBuoy.set(buoy, { widget, observer, hailButton, hail })
     this.listening += 1
     this.render()
+    // endregion: weakmap-set
   }
 
+  // region: buoytargetdisconnected
+  // focus: buoyTargetDisconnected
   buoyTargetDisconnected(buoy) {
     const gear = this.gearByBuoy.get(buoy)
     if (!gear) return
@@ -50,6 +61,7 @@ export default class extends Controller {
     gear.observer.disconnect()
     gear.widget.destroy()
     this.gearByBuoy.delete(buoy)
+  // endregion: buoytargetdisconnected
     this.listening -= 1
     this.destroyed += 1
     this.render()

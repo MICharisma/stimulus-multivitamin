@@ -1,0 +1,58 @@
+{
+  "title": "Buoy depot paint rack",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Set the colors at the rack",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Put a conflicting token on just one can",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Apply the rack’s own low color to the nun buoy",
+      "api": "lowClass",
+      "regions": [
+        {
+          "name": "paint_rack_controller.js#lowclass",
+          "role": "primary"
+        },
+        {
+          "name": "data-class-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Restore the fresh color on a can",
+      "api": "freshClass",
+      "regions": [
+        {
+          "name": "paint_rack_controller.js#freshclass",
+          "role": "primary"
+        },
+        {
+          "name": "paint_rack_controller.js#lowclass",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -16,6 +16,9 @@ export default class extends Controller {
 
   postReading() {
     this.readingTarget.textContent = "Foul mark entered."
+    // region: throw
+    // focus: throw
     throw new Error("Staff reading is foul.")
+    // endregion: throw
   }
 }

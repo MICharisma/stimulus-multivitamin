@@ -1,0 +1,72 @@
+{
+  "title": "Admiralty pilot orders",
+  "source": "pilot_boat_controller.js",
+  "steps": [
+    {
+      "label": "Hail the station with a shared event log",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare stopping the path with stopping this listener list",
+      "api": "stopPropagation",
+      "regions": [
+        {
+          "name": "stoppropagation",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Record the pilot station’s turn",
+      "api": "CustomEvent.detail",
+      "regions": [
+        {
+          "name": "pilot_station_controller.js#customevent-detail",
+          "role": "primary"
+        },
+        {
+          "name": "stoppropagation",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add the document entry",
+      "api": "@document",
+      "regions": [
+        {
+          "name": "order_book_controller.js#document",
+          "role": "primary"
+        },
+        {
+          "name": "pilot_station_controller.js#customevent-detail",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the descriptor order of the window binding",
+      "api": "@window",
+      "regions": [
+        {
+          "name": "index.html#window",
+          "role": "primary"
+        },
+        {
+          "name": "order_book_controller.js#document",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

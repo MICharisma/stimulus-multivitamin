@@ -13,7 +13,10 @@ export default class extends Controller {
     this.readingTarget.textContent = "Bell is quiet."
   }
 
+  // region: target
+  // focus: readingTarget
   ring() {
     this.readingTarget.textContent = "Bell rang."
   }
+  // endregion: target
 }

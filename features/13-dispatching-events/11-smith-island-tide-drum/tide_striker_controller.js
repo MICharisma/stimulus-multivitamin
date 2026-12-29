@@ -18,13 +18,21 @@ export default class extends Controller {
     this.drumElement = this.element.closest("[data-controller~='tide-drum']")
     this.heardSet = false
     this.armedHeard = []
+    // region: dispatch-2
+    // focus: "armed"
     this.dispatch("armed", { detail: { name: this.nameValue } })
+    // endregion: dispatch-2
     this.render()
   }
 
+  // region: disconnect
+  // focus: "leaving"
   disconnect() {
     this.dispatch("step", { target: window, detail: { who: `striker ${this.nameValue}` } })
     this.dispatch("leaving", { detail: { who: this.nameValue, via: "detached" } })
+  // endregion: disconnect
+    // region: target
+    // focus: target: this.drumElement
     if (this.drumElement) {
       this.dispatch("leaving", {
         target: this.drumElement,
@@ -32,6 +40,7 @@ export default class extends Controller {
         detail: { who: this.nameValue, via: "drum" }
       })
     }
+    // endregion: target
     this.dispatch("leaving", {
       target: window,
       detail: { who: this.nameValue, via: "window" }

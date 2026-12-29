@@ -1,0 +1,64 @@
+{
+  "title": "Strait chart locker",
+  "source": "chart_correction_controller.js",
+  "steps": [
+    {
+      "label": "Declare the chart names with an array",
+      "api": "static classes",
+      "regions": [
+        {
+          "name": "static-classes",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare successive reads of the class list",
+      "api": "staleClasses",
+      "regions": [
+        {
+          "name": "staleclasses",
+          "role": "primary"
+        },
+        {
+          "name": "static-classes",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Diagnose the original attribute spelling on a miss",
+      "api": "getAttribute",
+      "regions": [
+        {
+          "name": "getattribute",
+          "role": "primary"
+        },
+        {
+          "name": "staleclasses",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try an ignored object declaration",
+      "api": "static classes",
+      "regions": [
+        {
+          "name": "plate_object_controller.js#static-classes-4",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare an ignored string declaration",
+      "api": "static classes",
+      "regions": [
+        {
+          "name": "plate_string_controller.js#static-classes-5",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Parking garage occupancy panel",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Identify the first parking deck",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read a level controller from the independent sensor feed",
+      "api": "getControllerForElementAndIdentifier",
+      "regions": [
+        {
+          "name": "sensor_feed.js#getcontrollerforelementandidentifier",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Deliver one sample to an open level",
+      "api": "recordSensorReading",
+      "regions": [
+        {
+          "name": "sensor_feed.js#recordsensorreading",
+          "role": "primary"
+        },
+        {
+          "name": "sensor_feed.js#getcontrollerforelementandidentifier",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Expose the closure state on the level",
+      "api": "dataset",
+      "regions": [
+        {
+          "name": "parking_level_controller.js#dataset",
+          "role": "primary"
+        },
+        {
+          "name": "sensor_feed.js#recordsensorreading",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Collect live levels for the entrance sign",
+      "api": "Controller.application",
+      "regions": [
+        {
+          "name": "garage_overview_controller.js#controller-application",
+          "role": "primary"
+        },
+        {
+          "name": "parking_level_controller.js#dataset",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

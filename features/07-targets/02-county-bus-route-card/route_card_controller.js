@@ -31,9 +31,15 @@ export default class extends Controller {
   }
 
   render() {
+    // region: stoptargets
+    // focus: stopTargets
     const stops = this.stopTargets.map((stop) => stop.textContent.trim())
     const end = this.terminusTarget.textContent.trim()
+    // endregion: stoptargets
+    // region: terminustarget
+    // focus: includes(this.terminusTarget)
     const shared = this.stopTargets.includes(this.terminusTarget) ? "yes" : "no"
     this.summaryTarget.textContent = `Stops: ${stops.join(", ")}. End of the line: ${end}. Shared with the stop list: ${shared}.`
+    // endregion: terminustarget
   }
 }

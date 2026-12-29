@@ -1,0 +1,72 @@
+{
+  "title": "Kitchen expo menubar",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Register the kitchen’s menu shortcuts",
+      "api": "keydown.alt+r@window",
+      "regions": [
+        {
+          "name": "keydown-alt-r-window",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Move within the menubar using arrows",
+      "api": "keydown.right",
+      "regions": [
+        {
+          "name": "keydown-right",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-alt-r-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep horizontal movement inside the menu",
+      "api": "stopPropagation",
+      "regions": [
+        {
+          "name": "kitchen_menubar_controller.js#stoppropagation",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-right",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Open at the first available command",
+      "api": "keydown.down",
+      "regions": [
+        {
+          "name": "kitchen_menubar_controller.js#keydown-down",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-right",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Open from the opposite end",
+      "api": "keydown.up",
+      "regions": [
+        {
+          "name": "kitchen_menubar_controller.js#keydown-up",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-right",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

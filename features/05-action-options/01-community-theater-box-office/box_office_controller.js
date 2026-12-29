@@ -29,6 +29,8 @@ export default class extends Controller {
     this.statusTarget.textContent = "Ticket mix updated. The card has not been charged."
   }
 
+  // region: charge
+  // focus: chargeCount
   charge(event) {
     this.chargeCount += 1
     const lines = [
@@ -36,11 +38,18 @@ export default class extends Controller {
     ]
     if (this.programTarget.checked) lines.push("a printed program")
     if (this.drinkVoucherTarget.checked) lines.push("an intermission drink voucher")
+  // endregion: charge
+    // region: defaultprevented
+    // focus: event.defaultPrevented
     this.receiptTarget.hidden = false
     this.receiptTarget.textContent = `${lines.join(", ")} — ${dollars.format(this.totalCents / 100)}. Order ${this.orderNumberValue}. Charged once.`
     this.statusTarget.textContent = `Card charged (defaultPrevented=${event.defaultPrevented}). :once already removed the listener, so a second click will not run charge() (charges this visit: ${this.chargeCount}).`
+    // endregion: defaultprevented
+    // region: currenttarget
+    // focus: currentTarget
     event.currentTarget.removeAttribute("href")
     event.currentTarget.setAttribute("aria-disabled", "true")
+    // endregion: currenttarget
   }
 
   renderTotal() {

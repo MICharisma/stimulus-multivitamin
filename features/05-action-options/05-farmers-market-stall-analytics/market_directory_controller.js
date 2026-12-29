@@ -20,15 +20,21 @@ export default class extends Controller {
     this.statusTarget.textContent = "Click a stall to open it, or Text the stall to write without opening it."
   }
 
+  // region: target
+  // focus: captureLogTarget
   recordVisit({ target }) {
     const stall = this.stallFor(target)
     this.append(this.captureLogTarget, `capture: ${stall ? stall.name : "the directory"}`)
   }
+  // endregion: target
 
+  // region: target-4
+  // focus: bubbleLogTarget
   recordBubble({ target }) {
     const stall = this.stallFor(target)
     this.append(this.bubbleLogTarget, `bubble: ${stall ? stall.name : "the directory"}`)
   }
+  // endregion: target-4
 
   openStall({ currentTarget: card }) {
     const stall = this.stallsValue[card.dataset.stallSlug]

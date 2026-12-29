@@ -25,6 +25,8 @@ export default class extends Controller {
 
   // Clicks usually land on the <img> or the caption inside the button, so
   // event.target has no data-photo-index. The button is currentTarget.
+  // region: currenttarget
+  // focus: thumbnailButton
   open({ currentTarget: thumbnailButton }) {
     this.returnFocusTo = thumbnailButton
     this.show(this.thumbnailTargets.indexOf(thumbnailButton))
@@ -32,6 +34,7 @@ export default class extends Controller {
     document.documentElement.style.overflow = "hidden"
     this.overlayTarget.querySelector("[data-lightbox-close]").focus()
   }
+  // endregion: currenttarget
 
   close() {
     this.overlayTarget.hidden = true
@@ -42,9 +45,12 @@ export default class extends Controller {
 
   // The overlay's action also hears clicks on the photo and buttons inside
   // it. Only a click on the backdrop itself has target === currentTarget.
+  // region: target
+  // focus: event.target
   closeFromBackdrop(event) {
     if (event.target === event.currentTarget) this.close()
   }
+  // endregion: target
 
   showPrevious() {
     this.show(this.currentIndex - 1)
@@ -54,6 +60,8 @@ export default class extends Controller {
     this.show(this.currentIndex + 1)
   }
 
+  // region: defaultprevented
+  // focus: defaultPrevented
   navigateWithKeys(event) {
     if (!this.isOpen || event.defaultPrevented) return
     const keyActions = { ArrowLeft: () => this.showPrevious(), ArrowRight: () => this.showNext(), Escape: () => this.close() }
@@ -62,6 +70,7 @@ export default class extends Controller {
     event.preventDefault()
     keyAction()
   }
+  // endregion: defaultprevented
 
   fitPhoto() {
     if (!this.isOpen) return

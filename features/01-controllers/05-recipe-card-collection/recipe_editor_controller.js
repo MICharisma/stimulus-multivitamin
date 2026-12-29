@@ -61,10 +61,13 @@ export default class extends Controller {
     this.stopEditing()
   }
 
+  // region: this-identifier
+  // focus: this.identifier
   stopEditing() {
     const remainingIdentifiers = this.element.dataset.controller
       .split(/\s+/)
       .filter((identifier) => identifier !== this.identifier)
     this.element.dataset.controller = remainingIdentifiers.join(" ")
   }
+  // endregion: this-identifier
 }

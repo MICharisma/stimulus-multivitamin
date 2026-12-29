@@ -1,0 +1,68 @@
+{
+  "title": "Lime Kiln keeper slate",
+  "source": "keeper_slate_controller.js",
+  "steps": [
+    {
+      "label": "Sign the keeper’s slate",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the full namespace on the document binding",
+      "api": "@document",
+      "regions": [
+        {
+          "name": "index.html#document",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the station from the action and keeper from the event",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "watch_book_controller.js#event-params",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#document",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Log the same signature on the document",
+      "api": "Event.type",
+      "regions": [
+        {
+          "name": "watch_book_controller.js#event-type",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#document",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Preserve the hyphenated relief name",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch-5",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

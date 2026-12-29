@@ -1,0 +1,68 @@
+{
+  "title": "Branching customer survey",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Route every cabin survey submission through one action",
+      "api": "submit",
+      "regions": [
+        {
+          "name": "submit",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Advance to review before sending answers",
+      "api": "preventDefault",
+      "regions": [
+        {
+          "name": "stay_survey_controller.js#preventdefault",
+          "role": "primary"
+        },
+        {
+          "name": "submit",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Let guests add a reason",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Insert another reason with its own action",
+      "api": "cloneNode",
+      "regions": [
+        {
+          "name": "stay_survey_controller.js#clonenode",
+          "role": "primary"
+        },
+        {
+          "name": "data-action",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remove just the row that owns the button",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "stay_survey_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "stay_survey_controller.js#clonenode",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

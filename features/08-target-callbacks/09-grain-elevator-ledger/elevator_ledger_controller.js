@@ -21,15 +21,21 @@ export default class extends Controller {
     this.note("Window open")
   }
 
+  // region: loadtargetconnected
+  // focus: loadTargetConnected
   loadTargetConnected(load) {
     this.chalk += Number(load.dataset.bushels)
     this.note(`+ ${load.dataset.grainName} ${load.dataset.bushels} · chalk ${this.chalk} · board ${this.boardBushels()}`)
   }
+  // endregion: loadtargetconnected
 
+  // region: loadtargetdisconnected
+  // focus: loadTargetDisconnected
   loadTargetDisconnected(load) {
     this.chalk -= Number(load.dataset.bushels)
     this.note(`- ${load.dataset.grainName} ${load.dataset.bushels} · chalk ${this.chalk} · board ${this.boardBushels()}`)
   }
+  // endregion: loadtargetdisconnected
 
   checkInSoftWhite() {
     const load = document.createElement("p")
@@ -41,15 +47,21 @@ export default class extends Controller {
   }
 
   reprintTicket() {
+    // region: innerhtml
+    // focus: innerHTML
     this.pitTarget.innerHTML = [
       `<p data-elevator-ledger-target="load" data-grain-name="Rye" data-bushels="500">Rye · 500 bu</p>`,
       `<p data-elevator-ledger-target="load" data-grain-name="Malting barley" data-bushels="220">Malting barley · 220 bu</p>`
     ].join("")
+    // endregion: innerhtml
   }
 
+  // region: boardbushels
+  // focus: boardBushels
   boardBushels() {
     return this.loadTargets.reduce((sum, load) => sum + Number(load.dataset.bushels), 0)
   }
+  // endregion: boardbushels
 
   note(line) {
     this.lines.push(line)

@@ -1,0 +1,58 @@
+{
+  "title": "Repertory seat holds",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Choose a balcony seat inside a row action",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Capture the seat details before yielding",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "seat_hold_controller.js#event-params",
+          "role": "primary"
+        },
+        {
+          "name": "data-param",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Let the same event reach the row",
+      "api": "await",
+      "regions": [
+        {
+          "name": "seat_hold_controller.js#await",
+          "role": "primary"
+        },
+        {
+          "name": "seat_hold_controller.js#event-params",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the original object with the row’s replacement",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "seat_hold_controller.js#event-params-4",
+          "role": "primary"
+        },
+        {
+          "name": "seat_hold_controller.js#await",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

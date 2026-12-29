@@ -1,0 +1,68 @@
+{
+  "title": "Totten Inlet nursery",
+  "source": "nursery_card_controller.js",
+  "steps": [
+    {
+      "label": "Change only the returned tray list",
+      "api": "Array.push",
+      "regions": [
+        {
+          "name": "array-push",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Write the next list through the setter",
+      "api": "traysValue",
+      "regions": [
+        {
+          "name": "traysvalue",
+          "role": "primary"
+        },
+        {
+          "name": "array-push",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare old and new tray counts",
+      "api": "traysValueChanged",
+      "regions": [
+        {
+          "name": "traysvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "traysvalue",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show why a comma-separated fax is invalid JSON",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "index.html#data-value",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Find the callback the invalid fax never reaches",
+      "api": "menuValueChanged",
+      "regions": [
+        {
+          "name": "hatchery_fax_controller.js#menuvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-value",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -16,17 +16,23 @@ export default class extends Controller {
     this.strikes = 0
   }
 
+  // region: slipintervalvaluechanged
+  // focus: slipIntervalValueChanged
   slipIntervalValueChanged(interval) {
     this.strike("Slip Point", interval, () => {
       this.waadahIntervalValue = interval + 1
     })
   }
+  // endregion: slipintervalvaluechanged
 
+  // region: waadahintervalvaluechanged
+  // focus: waadahIntervalValueChanged
   waadahIntervalValueChanged(interval) {
     this.strike("Waadah Island", interval, () => {
       this.slipIntervalValue = interval + 1
     })
   }
+  // endregion: waadahintervalvaluechanged
 
   strike(place, interval, writeOther) {
     this.strikes += 1

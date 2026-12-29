@@ -63,13 +63,22 @@
         <h2>Building closet</h2>
         <p class="total" data-meter-bank-target="total" aria-live="polite"></p>
         <p class="meter" data-meter-bank-target="meter" data-meter-name="Lobby lights" data-kilowatt-hours="40">Lobby lights · 40 kWh</p>
+        <!-- region: data-controller -->
+        <!-- focus: water-heater -->
         <article class="bank" data-controller="water-heater">
+        <!-- endregion: data-controller -->
           <h3>Laundry</h3>
+          <!-- region: data-target -->
+          <!-- focus: meter-bank-target -->
           <p class="meter" data-meter-bank-target="meter" data-meter-name="Laundry heater" data-kilowatt-hours="15">Laundry heater · 15 kWh</p>
+          <!-- endregion: data-target -->
           <p data-water-heater-target="model">Rheem 50-gallon</p>
           <p class="heater-note" data-water-heater-target="note"></p>
         </article>
+        <!-- region: data-controller-3 -->
+        <!-- focus: meter-bank -->
         <section class="bank unit" data-controller="meter-bank" data-bank-name="Unit 2" data-meter-bank-target="meter" data-meter-name="Unit panel" data-kilowatt-hours="80">
+        <!-- endregion: data-controller-3 -->
           <h3>Unit 2</h3>
           <p class="total" data-meter-bank-target="total" aria-live="polite"></p>
           <p class="meter" data-meter-bank-target="meter" data-meter-name="Kitchen" data-kilowatt-hours="22">Kitchen · 22 kWh</p>

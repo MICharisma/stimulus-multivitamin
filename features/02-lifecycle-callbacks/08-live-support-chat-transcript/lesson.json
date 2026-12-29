@@ -1,0 +1,58 @@
+{
+  "title": "Live support chat transcript",
+  "source": "chat_transcript_controller.js",
+  "steps": [
+    {
+      "label": "Start with a reader following the latest messages",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Watch for message rows and remember the tab title",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Collect added messages across mutation records",
+      "api": "MutationRecord",
+      "regions": [
+        {
+          "name": "mutationrecord",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Stop observing and restore the original title",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "mutationrecord",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

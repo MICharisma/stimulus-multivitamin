@@ -32,7 +32,8 @@ key map.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | Both schemas and the key inputs |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | Both schemas and their key mappings |
 | [`keeper_lamp_controller.js`](keeper_lamp_controller.js) | Renamed attributes, wick callback |
 | [`bare_lamp_controller.js`](bare_lamp_controller.js) | Horn-only key map |
 

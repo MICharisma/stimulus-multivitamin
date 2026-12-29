@@ -1,0 +1,58 @@
+{
+  "title": "Seed vault tray",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Store seed accessions as JSON",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "data-value",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Decode a fresh list for each read",
+      "api": "Array",
+      "regions": [
+        {
+          "name": "vault_tray_controller.js#array",
+          "role": "primary"
+        },
+        {
+          "name": "data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try to add an accession without writing back",
+      "api": "Array.push",
+      "regions": [
+        {
+          "name": "vault_tray_controller.js#array-push",
+          "role": "primary"
+        },
+        {
+          "name": "vault_tray_controller.js#array",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Deduplicate the list and assign the replacement",
+      "api": "Set",
+      "regions": [
+        {
+          "name": "vault_tray_controller.js#set",
+          "role": "primary"
+        },
+        {
+          "name": "vault_tray_controller.js#array-push",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

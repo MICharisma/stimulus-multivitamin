@@ -1,0 +1,32 @@
+{
+  "feature": "application-setup",
+  "title": "Application setup and registration",
+  "covers": [
+    "Application.start",
+    "Application.register",
+    "getControllerForElementAndIdentifier",
+    "afterLoad",
+    "this.identifier",
+    "hasReadingTarget",
+    "Element.append",
+    "shouldLoad",
+    "connect",
+    "Definition",
+    "Application.load",
+    "Application.unload",
+    "Application.stop",
+    "Element.remove",
+    "getElementById",
+    "Logger",
+    "Application.debug",
+    "Application.logger",
+    "controllerAttribute",
+    "defaultSchema",
+    "keyMappings",
+    "importmap",
+    "replace",
+    "Set",
+    "import()",
+    "instanceof"
+  ]
+}

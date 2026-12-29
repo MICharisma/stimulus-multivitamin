@@ -14,6 +14,8 @@ export default class extends Controller {
     this.readingTarget.textContent = "Range lamp connected."
   }
 
+  // region: bearingvaluechanged
+  // focus: bearingValueChanged
   bearingValueChanged(bearing) {
     if (bearing === "foul") {
       this.readingTarget.textContent = "Bearing went foul."
@@ -21,6 +23,7 @@ export default class extends Controller {
     }
     this.readingTarget.textContent = `Bearing ${bearing}.`
   }
+  // endregion: bearingvaluechanged
 
   foul() {
     this.bearingValue = "foul"

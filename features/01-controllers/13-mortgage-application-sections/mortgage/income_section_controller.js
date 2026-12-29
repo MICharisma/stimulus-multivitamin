@@ -8,8 +8,11 @@
  */
 import SectionController from "./section_controller.js"
 
+// region: extends
+// focus: extends SectionController
 export default class IncomeSectionController extends SectionController {
   static targets = ["baseMonthlyIncome", "otherMonthlyIncome"]
+// endregion: extends
 
   additionalProblems() {
     const problems = []

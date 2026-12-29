@@ -10,7 +10,10 @@ import { Controller } from "@hotwired/stimulus"
 import { report } from "../../../assets/readout.js"
 
 export default class extends Controller {
+  // region: static-classes-2
+  // focus: static classes
   static classes = ["lamp", "pile", "spruce"]
+  // endregion: static-classes-2
   static targets = ["sharedLamp", "pileLamp", "reading"]
 
   connect() {

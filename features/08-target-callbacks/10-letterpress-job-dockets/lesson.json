@@ -1,0 +1,58 @@
+{
+  "title": "Letterpress job dockets",
+  "source": "job_docket_controller.js",
+  "steps": [
+    {
+      "label": "Send chapel cards to the tray",
+      "api": "chaseForm",
+      "regions": [
+        {
+          "name": "chaseform",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Insert a ghost form while observation is paused",
+      "api": "docketTargetConnected",
+      "regions": [
+        {
+          "name": "dockettargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "chaseform",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Defer the poster overrun until observation resumes",
+      "api": "queueMicrotask",
+      "regions": [
+        {
+          "name": "queuemicrotask",
+          "role": "primary"
+        },
+        {
+          "name": "dockettargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Stamp only a docket that reached the callback",
+      "api": "stamp",
+      "regions": [
+        {
+          "name": "stamp",
+          "role": "primary"
+        },
+        {
+          "name": "queuemicrotask",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -34,10 +34,13 @@ export default class extends Controller {
   }
 
   recalculate() {
+    // region: array-reduce
+    // focus: .reduce
     const subtotalInCents = this.lineItemControllers.reduce(
       (runningTotal, lineItem) => runningTotal + lineItem.subtotalInCents,
       0
     )
+    // endregion: array-reduce
     const taxInCents = Math.round((subtotalInCents * this.taxRatePercent) / 100)
 
     this.lineItemCountTarget.textContent = this.describeLineItemCount(this.lineItemTargets.length)
@@ -49,11 +52,14 @@ export default class extends Controller {
   // Row controllers connect after this one (on page load and when a row is
   // appended), so some can be missing here. Each row calls recalculate()
   // again as soon as it connects, which fills the gap.
+  // region: getcontrollerforelementandidentifier
+  // focus: getControllerForElementAndIdentifier
   get lineItemControllers() {
     return this.lineItemTargets
       .map((row) => this.application.getControllerForElementAndIdentifier(row, "line-item"))
       .filter((lineItem) => lineItem !== null)
   }
+  // endregion: getcontrollerforelementandidentifier
 
   get taxRatePercent() {
     const enteredRate = Number.parseFloat(this.taxRateTarget.value)

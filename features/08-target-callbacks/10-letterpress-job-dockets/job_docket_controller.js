@@ -20,27 +20,39 @@ export default class extends Controller {
     this.deferNext = false
   }
 
+  // region: dockettargetconnected
+  // focus: docketTargetConnected
   docketTargetConnected(docket) {
     if (docket.dataset.jobName === "Chapel cards" && this.chaseNext) {
       this.chaseNext = false
       this.appendDocket("Ghost form")
       this.trayNoteTarget.textContent = "Ghost form is in the tray without a serial. The callback that inserted it was paused, so the press never called back."
     }
+  // endregion: dockettargetconnected
+    // region: queuemicrotask
+    // focus: queueMicrotask
     if (docket.dataset.jobName === "Run-on posters" && this.deferNext) {
       this.deferNext = false
       queueMicrotask(() => this.appendDocket("Overrun"))
     }
+    // endregion: queuemicrotask
+    // region: stamp
+    // focus: this.stamp(docket)
     this.stamp(docket)
+    // endregion: stamp
   }
 
   addBroadside() {
     this.appendDocket("Poetry broadside")
   }
 
+  // region: chaseform
+  // focus: chaseForm
   chaseForm() {
     this.chaseNext = true
     this.appendDocket("Chapel cards")
   }
+  // endregion: chaseform
 
   deferOverrun() {
     this.deferNext = true

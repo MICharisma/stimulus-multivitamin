@@ -35,7 +35,8 @@ the identifier.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | The buttons that trip each pitfall |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | Registration, overlapping applications and restart checks |
 | [`ediz_bell_controller.js`](ediz_bell_controller.js) | Registered twice |
 | [`day_watch_controller.js`](day_watch_controller.js) | Stays up |
 | [`dark_watch_controller.js`](dark_watch_controller.js) | `shouldLoad` false |

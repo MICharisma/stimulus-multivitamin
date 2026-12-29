@@ -63,15 +63,21 @@ export default class extends Controller {
     this.renderCalendar()
   }
 
+  // region: currenttarget
+  // focus: dayButton.dataset.date
   chooseDay({ currentTarget: dayButton }) {
     this.chooseDate(dayButton.dataset.date)
   }
+  // endregion: currenttarget
 
+  // region: pointerenter
+  // focus: previewCheckOutDate
   previewCheckOut({ currentTarget: dayButton }) {
     if (!this.checkIn || this.checkOut) return
     this.previewCheckOutDate = dayButton.dataset.date > this.checkIn ? dayButton.dataset.date : null
     this.renderHighlights()
   }
+  // endregion: pointerenter
 
   endPreview() {
     this.previewCheckOutDate = null
@@ -201,7 +207,10 @@ export default class extends Controller {
       dayButton.type = "button"
       dayButton.className = "calendar-day"
       dayButton.dataset.date = date
+      // region: dataset-action
+      // focus: dataset.action
       dayButton.dataset.action = "stay-dates#chooseDay pointerenter->stay-dates#previewCheckOut focus->stay-dates#previewCheckOut"
+      // endregion: dataset-action
       dayButton.textContent = String(toDate(date).getUTCDate())
       dayButton.setAttribute("aria-label", longDate.format(toDate(date)))
       const outOfSeason = date < this.firstBookableDateValue || date > this.lastBookableDateValue

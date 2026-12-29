@@ -66,10 +66,13 @@
       <section class="scenario house" data-controller="seat-hold">
         <h2>Lantern Repertory · Friday house</h2>
         <div class="seat-row" data-action="click->seat-hold#noteRow" data-seat-hold-house-note-param="Balcony rail is loose">
+          <!-- region: data-param -->
+          <!-- focus: section-name-param -->
           <button type="button" data-action="seat-hold#hold"
                   data-seat-hold-section-name-param="Balcony"
                   data-seat-hold-row-letter-param="C"
                   data-seat-hold-seat-number-param="12">
+          <!-- endregion: data-param -->
             <span>Balcony C12</span>
           </button>
           <button type="button" data-action="click->seat-hold#hold:stop"

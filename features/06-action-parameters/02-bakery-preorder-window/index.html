@@ -59,10 +59,13 @@
       <section class="scenario" data-controller="bakery-order">
         <h2>Hearth &amp; Rye · Saturday window</h2>
         <div class="preset-row">
+          <!-- region: data-param -->
+          <!-- focus: quantity-param -->
           <button type="button" data-action="bakery-order#addLoaf"
                   data-bakery-order-loaf-name-param="Caraway rye"
                   data-bakery-order-quantity-param="2"
                   data-bakery-order-sliced-param="false">
+          <!-- endregion: data-param -->
             2 caraway rye, unsliced
           </button>
           <button type="button" data-action="bakery-order#addLoaf"
@@ -71,11 +74,14 @@
                   data-bakery-order-sliced-param="false">
             1.5 lb maple granola
           </button>
+          <!-- region: data-param-2 -->
+          <!-- focus: gift-note-param -->
           <button type="button" data-action="bakery-order#addLoaf"
                   data-bakery-order-loaf-name-param="Flourless chocolate"
                   data-bakery-order-quantity-param="1"
                   data-bakery-order-nut-free-param="true"
                   data-bakery-order-gift-note-param="null">
+          <!-- endregion: data-param-2 -->
             Flourless chocolate, nut-free, no gift note
           </button>
           <button type="button" data-action="bakery-order#addLoaf"

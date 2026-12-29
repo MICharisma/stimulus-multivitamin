@@ -14,15 +14,21 @@ import { Controller } from "@hotwired/stimulus"
 import { report, textOf } from "../../../assets/readout.js"
 
 export default class extends Controller {
+  // region: static-classes
+  // focus: static classes
   static classes = ["stale", "fresh"]
+  // endregion: static-classes
   static targets = ["plateName", "reading", "fault"]
 
   connect() {
     this.reads = 1
     const plateName = textOf(this.plateNameTarget)
     try {
+      // region: staleclasses
+      // focus: staleClasses
       const token = this.staleClass
       const sameList = this.staleClasses === this.staleClasses
+      // endregion: staleclasses
       report(
         this.readingTarget,
         `${plateName} staleClass ${token}.`,
@@ -30,6 +36,8 @@ export default class extends Controller {
         `Same list ${sameList}.`,
         `freshClass ${this.freshClass}.`
       )
+    // region: getattribute
+    // focus: getAttribute
     } catch ({ name, message }) {
       const spelled = (suffix) => this.element.getAttribute(`data-chart-correction-${suffix}`) ?? "absent"
       report(
@@ -39,6 +47,7 @@ export default class extends Controller {
         `Lowercased attribute ${spelled("staleclass")}.`,
         `Underscore attribute ${spelled("stale_class")}.`,
         `freshClass ${this.hasFreshClass ? this.freshClass : "absent"}.`
+    // endregion: getattribute
       )
     }
   }

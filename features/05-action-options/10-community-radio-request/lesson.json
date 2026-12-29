@@ -1,0 +1,72 @@
+{
+  "title": "Community radio request",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Listen at both ends of the window’s event path",
+      "api": ":capture",
+      "regions": [
+        {
+          "name": "capture",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Record the first phase",
+      "api": ":capture",
+      "regions": [
+        {
+          "name": "request_desk_controller.js#capture-2",
+          "role": "primary"
+        },
+        {
+          "name": "capture",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep a form click inside the radio request sheet",
+      "api": ":stop",
+      "regions": [
+        {
+          "name": "stop",
+          "role": "primary"
+        },
+        {
+          "name": "request_desk_controller.js#capture-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show which phases a form click skipped",
+      "api": ":stop",
+      "regions": [
+        {
+          "name": "request_desk_controller.js#stop-4",
+          "role": "primary"
+        },
+        {
+          "name": "stop",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Close the sheet only on a genuine outside click",
+      "api": "click@document",
+      "regions": [
+        {
+          "name": "request_desk_controller.js#click-document",
+          "role": "primary"
+        },
+        {
+          "name": "capture",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

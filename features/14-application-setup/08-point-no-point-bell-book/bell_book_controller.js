@@ -12,15 +12,24 @@ export default class extends Controller {
   static targets = ["reading"]
 
   readBook() {
+    // region: getelementbyid
+    // focus: getElementById
     const outer = document.getElementById("outer-bell")
     const inner = document.getElementById("inner-bell")
     const shore = document.getElementById("shore-bell")
+    // endregion: getelementbyid
+    // region: getcontrollerforelementandidentifier
+    // focus: getControllerForElementAndIdentifier
     const outerBell = this.application.getControllerForElementAndIdentifier(outer, "fog-bell")
     const innerBell = this.application.getControllerForElementAndIdentifier(inner, "fog-bell")
     const watch = this.application.getControllerForElementAndIdentifier(outer, "watch-flag")
+    // endregion: getcontrollerforelementandidentifier
+    // region: getcontrollerforelementandidentifier-4
+    // focus: shoreBell
     const missing = this.application.getControllerForElementAndIdentifier(outer, "shore-bell")
     const shoreBell = this.application.getControllerForElementAndIdentifier(shore, "fog-bell")
     const crossed = this.application.getControllerForElementAndIdentifier(inner, "watch-flag")
+    // endregion: getcontrollerforelementandidentifier-4
 
     this.readingTarget.textContent = [
       `Outer ${outerBell.stationName()}.`,

@@ -37,13 +37,18 @@ export default class extends Controller {
       }
       this.render()
     }
+    // region: weakmap-set
+    // focus: gearByTruck.set
     button.addEventListener("click", gear.reweigh)
     this.gearByTruck.set(truck, gear)
     this.listeners += 1
     this.tons += Number(truck.dataset.tons)
     this.note(`+ ${truck.dataset.crewName} ${truck.dataset.tons} t`)
+    // endregion: weakmap-set
   }
 
+  // region: trucktargetdisconnected
+  // focus: truckTargetDisconnected
   truckTargetDisconnected(truck) {
     const gear = this.gearByTruck.get(truck)
     if (gear) {
@@ -52,14 +57,21 @@ export default class extends Controller {
       this.gearByTruck.delete(truck)
       this.listeners -= 1
     }
+  // endregion: trucktargetdisconnected
+    // region: domstringmap
+    // focus: truck.dataset.tons
     this.tons -= Number(truck.dataset.tons)
     this.note(`- ${truck.dataset.crewName} ${truck.dataset.tons} t`)
   }
+    // endregion: domstringmap
 
+  // region: element-remove
+  // focus: parks.remove()
   voidParks() {
     const parks = this.truckTargets.find((truck) => truck.dataset.crewName === "Parks crew")
     if (parks) parks.remove()
   }
+  // endregion: element-remove
 
   replaceSlip() {
     this.scaleTarget.innerHTML = `<article class="truck" data-compost-scale-target="truck" data-crew-name="School kitchens" data-tons="3">

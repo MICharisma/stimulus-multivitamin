@@ -66,14 +66,20 @@
         <p><button type="button" data-action="buoy-ledger#layUp">Lay the buoys up</button></p>
         <h2 class="pier-label">Working pier</h2>
         <div class="pier" data-buoy-ledger-target="working">
+          <!-- region: boolean -->
+          <!-- focus: "false" -->
           <article class="buoy" data-controller="bell-buoy" data-bell-buoy-place-value="Partridge Point" data-bell-buoy-sounding-value="false">
+          <!-- endregion: boolean -->
             <h2>Partridge Point</h2>
             <p>The tender wrote false.</p>
             <p class="reading" data-bell-buoy-target="reading" aria-live="polite"></p>
             <ol class="log" data-bell-buoy-target="log"></ol>
           </article>
 
+          <!-- region: boolean-2 -->
+          <!-- focus: Smith Island -->
           <article class="buoy" data-controller="bell-buoy" data-bell-buoy-place-value="Smith Island">
+          <!-- endregion: boolean-2 -->
             <h2>Smith Island</h2>
             <p>No sounding was written on the card.</p>
             <p class="reading" data-bell-buoy-target="reading" aria-live="polite"></p>

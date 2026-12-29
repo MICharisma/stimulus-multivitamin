@@ -1,0 +1,44 @@
+{
+  "title": "Campus mail tray",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Set one mail tray’s route and postage",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Mark the routing action’s parameters",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "mail_tray_controller.js#event-params",
+          "role": "primary"
+        },
+        {
+          "name": "data-param",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check whether that mark reaches the weighing action",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "mail_tray_controller.js#event-params-3",
+          "role": "primary"
+        },
+        {
+          "name": "mail_tray_controller.js#event-params",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

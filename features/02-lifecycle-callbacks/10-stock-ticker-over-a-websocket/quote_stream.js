@@ -19,6 +19,8 @@ let socket = null
 let socketOpenCount = 0
 let cleanupTimer = null
 
+// region: set
+// focus: new Set()
 export function subscribe(symbol, quoteListener) {
   ensureSocket()
   if (!listenersBySymbol.has(symbol)) {
@@ -27,12 +29,16 @@ export function subscribe(symbol, quoteListener) {
   }
   listenersBySymbol.get(symbol).add(quoteListener)
   if (latestQuotes.has(symbol)) quoteListener(latestQuotes.get(symbol))
+// endregion: set
   notifyStatus()
 
+  // region: unsubscribe
+  // focus: unsubscribe
   return function unsubscribe() {
     listenersBySymbol.get(symbol)?.delete(quoteListener)
     scheduleCleanup()
   }
+  // endregion: unsubscribe
 }
 
 export function watchStatus(statusListener) {
@@ -73,10 +79,13 @@ function scheduleCleanup() {
       latestQuotes.delete(symbol)
       sendWhenOpen({ type: "unsubscribe", symbol })
     }
+    // region: websocket-close
+    // focus: socket.close()
     if (listenersBySymbol.size === 0 && socket !== null) {
       socket.close()
       socket = null
     }
+    // endregion: websocket-close
     notifyStatus()
   }, cleanupDelayMilliseconds)
 }

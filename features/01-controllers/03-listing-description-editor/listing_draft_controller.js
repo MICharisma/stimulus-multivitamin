@@ -17,11 +17,14 @@ export default class extends Controller {
   static targets = ["field", "status", "discardButton"]
   static values = { storageKey: String }
 
+  // region: connect
+  // focus: readDraft()
   connect() {
     const savedDraft = this.readDraft()
     if (savedDraft && savedDraft.copy !== this.fieldTarget.value) {
       this.fieldTarget.value = savedDraft.copy
       this.showStatus(`Restored your draft from ${timeFormatter.format(new Date(savedDraft.savedAt))}`)
+  // endregion: connect
     } else {
       this.showStatus("Matches the published listing")
     }

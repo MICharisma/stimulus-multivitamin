@@ -14,8 +14,11 @@ export default class extends Controller {
   }
 
   hear(event) {
+    // region: document
+    // focus: tape.push
     event.detail.tape.push("book")
     this.lineTarget.textContent = `Book heard ${event.detail.vessel}.`
+    // endregion: document
   }
 
   clear() {

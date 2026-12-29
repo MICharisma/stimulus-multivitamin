@@ -1,0 +1,44 @@
+{
+  "title": "Smokehouse racks",
+  "source": "smoke_rack_controller.js",
+  "steps": [
+    {
+      "label": "Transfer the salmon into the nested cabinet",
+      "api": "sideTargets",
+      "regions": [
+        {
+          "name": "sidetargets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Deduct its weight from the old rack",
+      "api": "sideTargetDisconnected",
+      "regions": [
+        {
+          "name": "sidetargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "sidetargets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add its weight to the receiving rack",
+      "api": "sideTargetConnected",
+      "regions": [
+        {
+          "name": "sidetargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "sidetargetdisconnected",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

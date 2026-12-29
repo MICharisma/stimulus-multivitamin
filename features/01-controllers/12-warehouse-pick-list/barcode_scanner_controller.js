@@ -31,6 +31,8 @@ export default class extends Controller {
     this.scanInputTarget.focus()
   }
 
+  // region: getcontrollerforelementandidentifier
+  // focus: this.element
   deliverScan(barcode) {
     if (barcode === "") return
     const pickList = this.application.getControllerForElementAndIdentifier(this.element, "pick-list")
@@ -38,6 +40,7 @@ export default class extends Controller {
       this.showFeedback("rejected", "The pick list isn't ready yet. Scan again in a moment.")
       return
     }
+  // endregion: getcontrollerforelementandidentifier
     const { outcome, message } = pickList.recordScan(barcode)
     this.showFeedback(outcome, `${barcode}: ${message}`)
   }

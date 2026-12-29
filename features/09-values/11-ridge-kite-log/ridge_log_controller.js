@@ -10,16 +10,22 @@
 import KiteLogController from "./kite_log_controller.js"
 import { report, rawAttribute } from "../../../assets/readout.js"
 
+// region: extends
+// focus: extends
 export default class extends KiteLogController {
   static targets = ["reading"]
   static values = { gustKnots: Number }
+// endregion: extends
 
   connect() {
     this.readLog()
   }
 
   markLaunched() {
+    // region: launchedvalue
+    // focus: launchedValue
     this.launchedValue = true
+    // endregion: launchedvalue
     this.readLog()
   }
 

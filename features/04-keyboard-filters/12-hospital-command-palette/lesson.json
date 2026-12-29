@@ -1,0 +1,72 @@
+{
+  "title": "Hospital command palette",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Make the hospital palette available across the page",
+      "api": "keydown.meta+k@window",
+      "regions": [
+        {
+          "name": "keydown-meta-k-window",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Use the same chord to open and close",
+      "api": "preventDefault",
+      "regions": [
+        {
+          "name": "command_palette_controller.js#preventdefault",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-meta-k-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remember the previous control before focusing search",
+      "api": "Event.target",
+      "regions": [
+        {
+          "name": "command_palette_controller.js#event-target",
+          "role": "primary"
+        },
+        {
+          "name": "command_palette_controller.js#preventdefault",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep navigation keys local to the search field",
+      "api": "keydown.esc",
+      "regions": [
+        {
+          "name": "keydown-esc",
+          "role": "primary"
+        },
+        {
+          "name": "command_palette_controller.js#event-target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Restore the prior control on dismissal",
+      "api": "focus",
+      "regions": [
+        {
+          "name": "command_palette_controller.js#focus",
+          "role": "primary"
+        },
+        {
+          "name": "command_palette_controller.js#event-target",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

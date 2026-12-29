@@ -23,18 +23,24 @@ export default class extends Controller {
     this.renderPosition()
   }
 
+  // region: event-params
+  // focus: startSeconds
   jump(event) {
     this.positionSeconds = event.params.startSeconds
     this.chapterTitle = event.params.chapterTitle
     this.renderPosition()
   }
+  // endregion: event-params
 
+  // region: event-params-4
+  // focus: skipSeconds
   skip(event) {
     const direction = event.key === "ArrowLeft" ? -1 : 1
     const step = event.params.skipSeconds
     this.positionSeconds = Math.max(0, this.positionSeconds + direction * step)
     this.renderPosition()
   }
+  // endregion: event-params-4
 
   saveNotes(event) {
     event.preventDefault()

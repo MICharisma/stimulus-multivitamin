@@ -10,7 +10,10 @@ export default class extends Controller {
   static targets = ["reading"]
 
   async initialize() {
+    // region: async
+    // focus: throw
     throw new Error("async init tore")
+    // endregion: async
   }
 
   connect() {
@@ -26,6 +29,9 @@ export default class extends Controller {
   }
 
   async disconnect() {
+    // region: async-5
+    // focus: throw
     throw new Error("async disconnect tore")
+    // endregion: async-5
   }
 }

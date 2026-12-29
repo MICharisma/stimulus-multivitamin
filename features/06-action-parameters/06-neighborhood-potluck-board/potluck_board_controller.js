@@ -15,17 +15,23 @@ export default class extends Controller {
   static targets = ["list", "status", "immediate", "dishName", "servings", "vegetarian", "chiliButton"]
 
   signUp(event) {
+    // region: event-params
+    // focus: event.params
     this.claimWasSameTurn = true
     const { dishName, servings, vegetarian } = event.params
     this.statusTarget.textContent = `${dishName} (${kindOf(dishName)}), servings ${show(servings)} (${kindOf(servings)}), vegetarian ${show(vegetarian)} (${kindOf(vegetarian)}).`
+    // endregion: event-params
   }
 
+  // region: setattribute
+  // focus: setAttribute
   doubleChili() {
     const button = this.chiliButtonTarget
     const current = Number(button.getAttribute("data-potluck-board-servings-param"))
     const doubled = String(current * 2)
     button.setAttribute("data-potluck-board-servings-param", doubled)
     this.statusTarget.textContent = `Chili servings attribute is now ${doubled}. Bring it again to read the param.`
+  // endregion: setattribute
   }
 
   addDish(event) {
@@ -40,10 +46,13 @@ export default class extends Controller {
     event.preventDefault()
     const dish = this.dishFromForm()
     if (!dish) return
+    // region: htmlelement-click
+    // focus: button.click()
     const button = this.insertDish(dish)
     this.claimWasSameTurn = false
     button.click()
     this.immediateTarget.hidden = false
+    // endregion: htmlelement-click
     this.immediateTarget.textContent = this.claimWasSameTurn
       ? "The new card claimed in the same turn."
       : "The new card did not claim in the same turn. Stimulus binds its action after this method returns."

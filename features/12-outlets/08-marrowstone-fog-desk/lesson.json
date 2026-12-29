@@ -1,0 +1,72 @@
+{
+  "title": "Marrowstone fog desk",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Select a horn outside the desk",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "data-outlet",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Collect a direct method result",
+      "api": "foghornOutlet",
+      "regions": [
+        {
+          "name": "fog_desk_controller.js#foghornoutlet",
+          "role": "primary"
+        },
+        {
+          "name": "data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send a separate event up the desk’s ancestors",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "fog_desk_controller.js#dispatch",
+          "role": "primary"
+        },
+        {
+          "name": "fog_desk_controller.js#foghornoutlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Break the outlet link",
+      "api": "removeAttribute",
+      "regions": [
+        {
+          "name": "fog_desk_controller.js#removeattribute",
+          "role": "primary"
+        },
+        {
+          "name": "fog_desk_controller.js#dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "See why a failed call prevents the later dispatch",
+      "api": "catch",
+      "regions": [
+        {
+          "name": "fog_desk_controller.js#catch",
+          "role": "primary"
+        },
+        {
+          "name": "fog_desk_controller.js#removeattribute",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

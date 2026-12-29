@@ -1,0 +1,58 @@
+{
+  "title": "La Conner cannery pass",
+  "source": "retort_basket_controller.js",
+  "steps": [
+    {
+      "label": "Send a cooked basket up from the retort",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Let its ancestor read the basket",
+      "api": "CustomEvent.detail",
+      "regions": [
+        {
+          "name": "cannery_floor_controller.js#customevent-detail",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Directly request a sibling inspection",
+      "api": "batchInspectorOutlet",
+      "regions": [
+        {
+          "name": "cannery_floor_controller.js#batchinspectoroutlet",
+          "role": "primary"
+        },
+        {
+          "name": "cannery_floor_controller.js#customevent-detail",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare a missing outlet with a missed event",
+      "api": "removeAttribute",
+      "regions": [
+        {
+          "name": "cannery_floor_controller.js#removeattribute",
+          "role": "primary"
+        },
+        {
+          "name": "cannery_floor_controller.js#batchinspectoroutlet",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

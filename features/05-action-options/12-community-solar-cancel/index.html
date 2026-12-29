@@ -36,6 +36,8 @@
         }
       }
     </script>
+    <!-- region: registeractionoption -->
+    <!-- focus: registerActionOption("confirmed" -->
     <script type="module">
       import { Application } from "@hotwired/stimulus"
       import SolarShareController from "./solar_share_controller.js"
@@ -56,6 +58,7 @@
         return allowed
       })
     </script>
+    <!-- endregion: registeractionoption -->
   </head>
   <body>
     <header class="masthead">
@@ -88,8 +91,14 @@
             I understand the co-op will offer this 2.4 kW to the waitlist and I cannot undo it from this page.
           </label>
           <div class="share-actions">
+            <!-- region: confirmed -->
+            <!-- focus: :confirmed -->
             <button type="button" data-action="click->solar-share#cancelShare:confirmed">Cancel my share</button>
+            <!-- endregion: confirmed -->
+            <!-- region: confirmed-5 -->
+            <!-- focus: :!confirmed -->
             <button type="button" class="quiet" data-action="click->solar-share#keepShare:!confirmed">Keep my share</button>
+            <!-- endregion: confirmed-5 -->
           </div>
         </article>
 

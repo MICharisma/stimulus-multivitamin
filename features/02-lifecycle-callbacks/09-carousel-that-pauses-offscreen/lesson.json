@@ -1,0 +1,58 @@
+{
+  "title": "Carousel that pauses offscreen",
+  "source": "photo_carousel_controller.js",
+  "steps": [
+    {
+      "label": "Keep the carousel paused until the first visibility report",
+      "api": "Set",
+      "regions": [
+        {
+          "name": "set",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Follow the visitor’s reduced motion setting",
+      "api": "AbortController",
+      "regions": [
+        {
+          "name": "abortcontroller",
+          "role": "primary"
+        },
+        {
+          "name": "set",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Observe the carousel before starting playback",
+      "api": "IntersectionObserver",
+      "regions": [
+        {
+          "name": "intersectionobserver",
+          "role": "primary"
+        },
+        {
+          "name": "abortcontroller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Retire the observer, listener and slide timer",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "intersectionobserver",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

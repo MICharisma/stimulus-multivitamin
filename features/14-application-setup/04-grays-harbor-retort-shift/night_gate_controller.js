@@ -10,9 +10,12 @@ import { Controller } from "@hotwired/stimulus"
 import { writeKettle } from "./kettle_log.js"
 
 export default class extends Controller {
+  // region: shouldload
+  // focus: get shouldLoad
   static get shouldLoad() {
     return document.body.dataset.retortShift === "day"
   }
+  // endregion: shouldload
 
   connect() {
     this.element.querySelector("[data-reading]").textContent = "Night gate connected."

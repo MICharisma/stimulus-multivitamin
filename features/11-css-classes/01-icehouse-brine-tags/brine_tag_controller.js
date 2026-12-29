@@ -12,7 +12,10 @@ import { Controller } from "@hotwired/stimulus"
 import { report, textOf } from "../../../assets/readout.js"
 
 export default class extends Controller {
+  // region: static-classes
+  // focus: static classes
   static classes = ["coldHold"]
+  // endregion: static-classes
   static targets = ["toteName", "reading"]
 
   connect() {
@@ -28,11 +31,17 @@ export default class extends Controller {
   }
 
   get #onTheTote() {
+    // region: coldholdclass
+    // focus: coldHoldClass
     return this.element.classList.contains(this.coldHoldClass)
+    // endregion: coldholdclass
   }
 
   #chill(cold) {
+    // region: classlist-toggle
+    // focus: classList.toggle
     this.element.classList.toggle(this.coldHoldClass, cold)
+    // endregion: classlist-toggle
     this.render()
   }
 

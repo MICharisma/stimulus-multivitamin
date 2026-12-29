@@ -1,0 +1,58 @@
+{
+  "title": "Pet clinic visit date pickers",
+  "source": "visit_date_picker_controller.js",
+  "steps": [
+    {
+      "label": "Count clinic days on the local calendar",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Attach the date picker to this visit",
+      "api": "flatpickr",
+      "regions": [
+        {
+          "name": "flatpickr",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Respect the booking window and closed weekdays",
+      "api": "Value",
+      "regions": [
+        {
+          "name": "value",
+          "role": "primary"
+        },
+        {
+          "name": "flatpickr",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remove the picker along with its generated controls",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "value",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

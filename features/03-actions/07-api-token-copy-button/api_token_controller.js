@@ -27,11 +27,14 @@ export default class extends Controller {
     this.revealedValue = !this.revealedValue
   }
 
+  // region: clipboard-writetext
+  // focus: navigator.clipboard.writeText
   async copySecret({ currentTarget: copyButton }) {
     try {
       await navigator.clipboard.writeText(this.secretValue)
       this.showCopied()
       copyButton.focus()
+  // endregion: clipboard-writetext
     } catch {
       this.selectSecretForManualCopy()
     }
@@ -39,11 +42,14 @@ export default class extends Controller {
 
   // A manual Ctrl+C on the masked text would copy the dots. The copy event
   // carries clipboardData, so the action can put the real token there.
+  // region: clipboardevent-clipboarddata
+  // focus: clipboardData
   copyFullSecret(event) {
     event.preventDefault()
     event.clipboardData.setData("text/plain", this.secretValue)
     this.showCopied()
   }
+  // endregion: clipboardevent-clipboarddata
 
   async rollSecret({ currentTarget: rollButton }) {
     rollButton.disabled = true

@@ -12,11 +12,14 @@ export default class extends Controller {
   static targets = ["premiumGigabytes", "hotspotGigabytes", "result"]
 
   connect() {
+    // region: getcontrollerforelementandidentifier
+    // focus: plans--comparison
     const comparisonElement = this.element.closest('[data-controller~="plans--comparison"]')
     this.comparison = comparisonElement
       ? this.application.getControllerForElementAndIdentifier(comparisonElement, "plans--comparison")
       : null
     this.estimate()
+    // endregion: getcontrollerforelementandidentifier
   }
 
   disconnect() {

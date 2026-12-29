@@ -25,22 +25,28 @@ export default class extends Controller {
     this.acceptingCoverages = false
   }
 
+  // region: connect-2
+  // focus: alreadyConnected
   connect() {
     this.acceptingCoverages = true
     const alreadyConnected = this.coverageTargets
       .map((element) => this.application.getControllerForElementAndIdentifier(element, "coverage-option"))
       .filter((coverage) => coverage !== null)
     for (const coverage of alreadyConnected) coverage.joinQuote(this)
+  // endregion: connect-2
     recordLifecycle(`insurance-quote connected · ${this.quoteNameValue} · found ${alreadyConnected.length} coverages already connected`)
     this.statusTarget.textContent = ""
     this.queueRecalculation()
   }
 
+  // region: set-clear
+  // focus: coverages.clear()
   disconnect() {
     recordLifecycle(`insurance-quote disconnected · ${this.quoteNameValue}`)
     this.acceptingCoverages = false
     this.coverages.clear()
   }
+  // endregion: set-clear
 
   addCoverage(coverage) {
     if (!this.acceptingCoverages) return

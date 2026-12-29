@@ -1,0 +1,54 @@
+{
+  "title": "Kalama elevator tape",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Register the belt before the router starts observing",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Note the belt’s early load hook",
+      "api": "afterLoad",
+      "regions": [
+        {
+          "name": "belt_controller.js#afterload",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Watch a late annex connect to its existing bin",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "annex_controller.js#connect",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Seed a second bin in the annex loading hook",
+      "api": "afterLoad",
+      "regions": [
+        {
+          "name": "annex_controller.js#afterload-4",
+          "role": "primary"
+        },
+        {
+          "name": "annex_controller.js#connect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

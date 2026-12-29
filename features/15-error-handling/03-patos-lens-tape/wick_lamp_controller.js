@@ -12,6 +12,9 @@ export default class extends Controller {
 
   connect() {
     this.readingTarget.textContent = "Wick lamp reached connect."
+    // region: throw
+    // focus: throw
     throw new Error("wick buried")
+    // endregion: throw
   }
 }

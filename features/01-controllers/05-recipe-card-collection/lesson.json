@@ -1,0 +1,58 @@
+{
+  "title": "Recipe card collection",
+  "source": "recipe_box_controller.js",
+  "steps": [
+    {
+      "label": "Load more recipes into the box",
+      "api": "insertAdjacentHTML",
+      "regions": [
+        {
+          "name": "insertadjacenthtml",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Count cards that arrive after the first connection",
+      "api": "cardTargetConnected",
+      "regions": [
+        {
+          "name": "cardtargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "insertadjacenthtml",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Enable a second controller on an existing recipe",
+      "api": "dataset.controller",
+      "regions": [
+        {
+          "name": "recipe_card_controller.js#dataset-controller",
+          "role": "primary"
+        },
+        {
+          "name": "cardtargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Finish editing without disconnecting the recipe card",
+      "api": "this.identifier",
+      "regions": [
+        {
+          "name": "recipe_editor_controller.js#this-identifier",
+          "role": "primary"
+        },
+        {
+          "name": "recipe_card_controller.js#dataset-controller",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Apiary super stack",
+  "source": "hive_stack_controller.js",
+  "steps": [
+    {
+      "label": "Give neighboring hives the same custom frame list",
+      "api": "static values",
+      "regions": [
+        {
+          "name": "static-values",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Mutate the default in place",
+      "api": "Array.push",
+      "regions": [
+        {
+          "name": "array-push",
+          "role": "primary"
+        },
+        {
+          "name": "static-values",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give one hive its own serialized copy",
+      "api": "framesValue",
+      "regions": [
+        {
+          "name": "framesvalue",
+          "role": "primary"
+        },
+        {
+          "name": "array-push",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare an unconfigured super",
+      "api": "Array",
+      "regions": [
+        {
+          "name": "empty_super_controller.js#array",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Try the same push on a fresh default",
+      "api": "Array.push",
+      "regions": [
+        {
+          "name": "empty_super_controller.js#array-push-5",
+          "role": "primary"
+        },
+        {
+          "name": "empty_super_controller.js#array",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

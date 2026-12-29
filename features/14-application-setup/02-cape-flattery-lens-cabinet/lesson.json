@@ -1,0 +1,58 @@
+{
+  "title": "Cape Flattery lens cabinet",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give the same cabinet class two identifiers",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Record each name against the same constructor",
+      "api": "afterLoad",
+      "regions": [
+        {
+          "name": "lens_drawer_controller.js#afterload",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show which drawer actually opened",
+      "api": "this.identifier",
+      "regions": [
+        {
+          "name": "lens_drawer_controller.js#this-identifier",
+          "role": "primary"
+        },
+        {
+          "name": "lens_drawer_controller.js#afterload",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "File a note in the selected drawer",
+      "api": "this.identifier",
+      "regions": [
+        {
+          "name": "lens_drawer_controller.js#this-identifier-4",
+          "role": "primary"
+        },
+        {
+          "name": "lens_drawer_controller.js#this-identifier",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

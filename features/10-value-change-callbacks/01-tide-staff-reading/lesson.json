@@ -1,0 +1,58 @@
+{
+  "title": "Tide staff reading",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Supply a reading for Ediz Hook",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "data-value",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Leave the Tongue Point height unspecified",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "data-value-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the first height with its previous value",
+      "api": "heightValueChanged",
+      "regions": [
+        {
+          "name": "tide_staff_controller.js#heightvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "data-value-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the reading already on the staff",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "tide_staff_controller.js#connect",
+          "role": "primary"
+        },
+        {
+          "name": "tide_staff_controller.js#heightvaluechanged",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

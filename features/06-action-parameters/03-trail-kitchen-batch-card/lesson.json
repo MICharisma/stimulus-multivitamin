@@ -1,0 +1,58 @@
+{
+  "title": "Trail kitchen batch card",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Pack ingredients and nutrition as JSON",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Unpack the trail meal in one assignment",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "trail_kitchen_controller.js#event-params",
+          "role": "primary"
+        },
+        {
+          "name": "data-param",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Handle a valid list and a malformed one separately",
+      "api": "Array.isArray",
+      "regions": [
+        {
+          "name": "trail_kitchen_controller.js#array-isarray",
+          "role": "primary"
+        },
+        {
+          "name": "trail_kitchen_controller.js#event-params",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the spelling inside the nested nutrition object",
+      "api": "Object.hasOwn",
+      "regions": [
+        {
+          "name": "trail_kitchen_controller.js#object-hasown",
+          "role": "primary"
+        },
+        {
+          "name": "trail_kitchen_controller.js#array-isarray",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

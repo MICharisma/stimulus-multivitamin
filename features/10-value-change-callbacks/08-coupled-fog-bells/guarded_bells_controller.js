@@ -11,15 +11,21 @@ export default class extends Controller {
   static targets = ["log"]
   static values = { slipInterval: Number, waadahInterval: Number }
 
+  // region: slipintervalvaluechanged-3
+  // focus: !==
   slipIntervalValueChanged(interval) {
     this.record(`Slip Point ${interval}.`)
     if (this.waadahIntervalValue !== interval) this.waadahIntervalValue = interval
   }
+  // endregion: slipintervalvaluechanged-3
 
+  // region: waadahintervalvaluechanged-4
+  // focus: !==
   waadahIntervalValueChanged(interval) {
     this.record(`Waadah Island ${interval}.`)
     if (this.slipIntervalValue !== interval) this.slipIntervalValue = interval
   }
+  // endregion: waadahintervalvaluechanged-4
 
   strikeSlipPoint() {
     this.slipIntervalValue = 8

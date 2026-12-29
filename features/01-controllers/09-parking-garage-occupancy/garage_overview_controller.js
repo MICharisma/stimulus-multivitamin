@@ -39,11 +39,14 @@ export default class extends Controller {
 
   // application.controllers is in connection order; the sign lists levels
   // in page order, top of the ramp first.
+  // region: controller-application
+  // focus: application.controllers
   get parkingLevels() {
     return this.application.controllers
       .filter((controller) => controller.identifier === "parking-level")
       .sort((first, second) =>
         first.element.compareDocumentPosition(second.element) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1
+  // endregion: controller-application
       )
   }
 }

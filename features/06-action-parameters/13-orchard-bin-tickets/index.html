@@ -73,11 +73,14 @@
     </header>
 
     <main>
+      <!-- region: data-param -->
+      <!-- focus: printer-copies-param -->
       <section class="scenario shed" data-controller="bin-ticket bin-ticket-printer"
                data-action="click->bin-ticket#readSlip keydown.ctrl+p@window->bin-ticket-printer#printBatch:prevent keydown.meta+p@window->bin-ticket-printer#printBatch:prevent"
                data-bin-ticket-shed-name-param="North packing"
                data-bin-ticket-printer-copies-param="2"
                data-bin-ticket-printer-tray-name-param="East tray">
+      <!-- endregion: data-param -->
         <h2>Red Barn Orchard · North packing</h2>
         <div class="shed-actions">
           <button type="button">Read the shed slip</button>

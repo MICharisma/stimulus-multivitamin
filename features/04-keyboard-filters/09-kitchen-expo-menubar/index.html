@@ -67,12 +67,18 @@
     </header>
 
     <main>
+      <!-- region: keydown-alt-r-window -->
+      <!-- focus: keydown.alt+r@window -->
       <section class="scenario" data-controller="kitchen-menubar"
                data-action="keydown.alt+r@window->kitchen-menubar#openFromMnemonic keydown.alt+b@window->kitchen-menubar#openFromMnemonic keydown.alt+u@window->kitchen-menubar#openFromMnemonic keydown.alt+p@window->kitchen-menubar#openFromMnemonic keydown@window->kitchen-menubar#openFromCode">
+      <!-- endregion: keydown-alt-r-window -->
         <h2>Hearth &amp; Rye · Expo rail</h2>
 
+        <!-- region: keydown-right -->
+        <!-- focus: keydown.right -->
         <div class="menubar" role="menubar" aria-label="Ticket actions"
              data-action="keydown.left->kitchen-menubar#moveAlongBar keydown.right->kitchen-menubar#moveAlongBar keydown.down->kitchen-menubar#openDown keydown.up->kitchen-menubar#openUp keydown.enter->kitchen-menubar#openDown keydown.space->kitchen-menubar#openDown keydown.home->kitchen-menubar#moveToEdge keydown.end->kitchen-menubar#moveToEdge keydown.esc->kitchen-menubar#closeMenu">
+        <!-- endregion: keydown-right -->
           <div class="menu">
             <button type="button" role="menuitem" data-kitchen-menubar-target="menu" data-action="kitchen-menubar#focusMenu" data-menu="recall" aria-haspopup="true" aria-expanded="false" tabindex="0">Recall</button>
             <ul class="menu-panel" role="menu" data-menu-panel="recall" hidden data-action="keydown.up->kitchen-menubar#moveAmongItems keydown.down->kitchen-menubar#moveAmongItems keydown.home->kitchen-menubar#moveToEdge keydown.end->kitchen-menubar#moveToEdge keydown.esc->kitchen-menubar#closeMenu keydown.left->kitchen-menubar#moveAlongBar keydown.right->kitchen-menubar#moveAlongBar">

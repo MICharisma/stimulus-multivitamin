@@ -45,13 +45,19 @@ export default class extends Controller {
     this.renderOutbox()
   }
 
+  // region: for-of
+  // focus: await this.deliver
   async sendQueuedNotes() {
     for (const note of this.queuedNoteTargets) await this.deliver(note)
   }
+  // endregion: for-of
 
+  // region: visibilitychange-document
+  // focus: document.visibilityState
   sendQueuedNotesIfVisible() {
     if (document.visibilityState === "visible" && navigator.onLine) this.sendQueuedNotes()
   }
+  // endregion: visibilitychange-document
 
   // Called from saveNote, retryNote, and both global events, which can
   // overlap, so a note already on its way is left alone.

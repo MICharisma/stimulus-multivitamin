@@ -19,6 +19,8 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: cardtargetconnected
+  // focus: cardTargetConnected
   cardTargetConnected() {
     this.render()
   }
@@ -26,10 +28,14 @@ export default class extends Controller {
   cardTargetDisconnected() {
     this.render()
   }
+  // endregion: cardtargetconnected
 
+  // region: element-append
+  // focus: this.listTarget.append
   acceptCard(card) {
     this.listTarget.append(card)
   }
+  // endregion: element-append
 
   render() {
     const cardCount = this.cardTargets.length

@@ -22,39 +22,51 @@ export default class extends Controller {
 
   flyDefault() {
     this.blank()
+    // region: composed
+    // focus: composed
     const event = this.dispatch("hoisted", {
       detail: { flag: "baker" },
       composed: true
     })
     this.reportTarget.textContent = `type ${event.type}. bubbles ${event.bubbles}. cancelable ${event.cancelable}. composed ${event.composed}. defaultPrevented ${event.defaultPrevented}.`
+    // endregion: composed
   }
 
   flyStill() {
     this.blank()
+    // region: bubbles
+    // focus: bubbles: false
     const event = this.dispatch("hoisted", {
       bubbles: false,
       detail: { flag: "still" }
     })
     this.reportTarget.textContent = `bubbles ${event.bubbles}. defaultPrevented ${event.defaultPrevented}.`
+    // endregion: bubbles
   }
 
   flyFixed() {
     this.blank()
+    // region: cancelable
+    // focus: cancelable: false
     const event = this.dispatch("hoisted", {
       cancelable: false,
       detail: { flag: "fixed" }
     })
     this.reportTarget.textContent = `cancelable ${event.cancelable}. defaultPrevented ${event.defaultPrevented}.`
+    // endregion: cancelable
   }
 
   flyWorded() {
     this.blank()
+    // region: cancelable-5
+    // focus: cancelable: "false"
     const event = this.dispatch("hoisted", {
       bubbles: "false",
       cancelable: "false",
       detail: { flag: "worded" }
     })
     this.reportTarget.textContent = `string bubbles ${event.bubbles}. string cancelable ${event.cancelable}. defaultPrevented ${event.defaultPrevented}.`
+    // endregion: cancelable-5
   }
 
   flyZero() {

@@ -18,17 +18,22 @@ export default class extends Controller {
   static targets = ["time", "title"]
   static values = { trackId: String, durationSeconds: Number, onAir: Boolean }
 
+  // region: initialize
+  // focus: dragSession
   initialize() {
     this.clockTimer = null
     this.dragSession = null
     this.reconnectsDuringDrag = 0
     this.cachedRunningOrder = null
   }
+  // endregion: initialize
 
   // Stimulus calls this before connect(), and again when the attribute
   // changes. A move does not call it again: onAir is present on the
   // element. Starting and stopping the clock are both no-ops when they
   // have nothing to do.
+  // region: onairvaluechanged
+  // focus: onAirValueChanged
   onAirValueChanged(onAir) {
     if (onAir) {
       this.startClock()
@@ -36,17 +41,24 @@ export default class extends Controller {
       this.stopClock()
     }
   }
+  // endregion: onairvaluechanged
 
+  // region: connect
+  // focus: reconnectsDuringDrag
   connect() {
     if (this.dragSession) this.reconnectsDuringDrag += 1
     this.renderTime()
   }
+  // endregion: connect
 
+  // region: disconnect
+  // focus: isConnected
   disconnect() {
     if (this.element.isConnected) return
     this.stopClock()
     this.endDrag()
   }
+  // endregion: disconnect
 
   startDrag(event) {
     if (this.dragSession || !this.element.closest('[data-running-order-target="upNextList"]')) return
@@ -78,11 +90,14 @@ export default class extends Controller {
     this.dispatch("reordered", { detail: { trackTitle: this.titleTarget.textContent, reconnects } })
   }
 
+  // region: abortcontroller-abort
+  // focus: dragSession?.abort()
   endDrag() {
     this.dragSession?.abort()
     this.dragSession = null
     this.element.classList.remove("dragging")
   }
+  // endregion: abortcontroller-abort
 
   startClock() {
     if (this.clockTimer !== null) return

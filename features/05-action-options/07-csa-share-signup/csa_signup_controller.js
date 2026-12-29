@@ -23,6 +23,8 @@ export default class extends Controller {
     this.statusTarget.textContent = "Pick a share and a pickup, then join. The form will not leave this page."
   }
 
+  // region: defaultprevented
+  // focus: defaultPrevented
   joinShare(event) {
     this.joinCount += 1
     const share = this.selectedShare
@@ -32,6 +34,7 @@ export default class extends Controller {
     this.statusTarget.textContent = `Joined (defaultPrevented=${event.defaultPrevented}). :once already dropped the submit listener.`
     event.currentTarget.querySelector("button[type='submit']").disabled = true
   }
+  // endregion: defaultprevented
 
   holdShare() {
     this.holdStatusTarget.textContent = "Held a Thornfield share for 24 hours. This click was on the card itself."

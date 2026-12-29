@@ -19,9 +19,12 @@ export default class extends Controller {
     this.record(`Intensity ${shown(intensity)}, previous ${shown(previous)}. ${this.presence("intensity", "hasIntensityValue", this.hasIntensityValue)}`)
   }
 
+  // region: undefined
+  // focus: undefined
   takeColorOff() {
     this.colorValue = undefined
   }
+  // endregion: undefined
 
   dimToNothing() {
     this.intensityValue = undefined

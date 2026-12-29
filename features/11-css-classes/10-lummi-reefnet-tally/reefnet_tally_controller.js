@@ -9,8 +9,11 @@
 import GillnetTallyController from "./gillnet_tally_controller.js"
 import { report, rawAttribute, textOf, listOr } from "../../../assets/readout.js"
 
+// region: static-classes-2
+// focus: static classes
 export default class extends GillnetTallyController {
   static classes = ["soaked"]
+// endregion: static-classes-2
 
   connect() {
     this.render()

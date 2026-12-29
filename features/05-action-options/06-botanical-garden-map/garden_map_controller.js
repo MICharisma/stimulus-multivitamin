@@ -15,6 +15,8 @@ export default class extends Controller {
     scale: { type: Number, default: 1 },
   }
 
+  // region: wheelevent-deltay
+  // focus: event.deltaY
   zoomPlan(event) {
     const direction = event.deltaY < 0 ? 1 : -1
     const nextScale = Math.min(Math.max(this.scaleValue + direction * 0.25, 0.5), 3)
@@ -23,8 +25,12 @@ export default class extends Controller {
     this.scaleTarget.textContent = `${nextScale.toFixed(2)}×`
     this.statusTarget.textContent = `Zoomed the conservatory plan (defaultPrevented=${event.defaultPrevented}). :!passive let :prevent cancel the wheel.`
   }
+  // endregion: wheelevent-deltay
 
+  // region: defaultprevented
+  // focus: defaultPrevented
   notePassiveWheel(event) {
     this.notesStatusTarget.textContent = `Trail notes scrolled (defaultPrevented=${event.defaultPrevented}). A :passive listener cannot cancel the wheel.`
   }
+  // endregion: defaultprevented
 }

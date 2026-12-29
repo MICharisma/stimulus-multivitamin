@@ -14,6 +14,8 @@ import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
   answer(event) {
+    // region: prefix
+    // focus: this.dispatch("reply"
     event.detail.tape.push("answer")
     if (!event.detail.echo) return
     const reply = this.dispatch("reply", {
@@ -24,7 +26,13 @@ export default class extends Controller {
         veto: event.detail.vetoReply
       }
     })
+    // endregion: prefix
+    // region: defaultprevented
+    // focus: reply.defaultPrevented
     event.detail.tape.push(reply.defaultPrevented ? "reply-vetoed" : "reply-open")
+    // endregion: defaultprevented
+    // region: dispatch-4
+    // focus: hops: event.detail.hops + 1
     if (event.detail.hops < event.detail.limit) {
       this.dispatch("strike", {
         prefix: "bell-relay",
@@ -37,6 +45,7 @@ export default class extends Controller {
         }
       })
     }
+    // endregion: dispatch-4
   }
 
   record(event) {

@@ -12,11 +12,17 @@ export default class extends Controller {
   static outlets = ["lane-bell"]
   static targets = ["reading"]
 
+  // region: lanebelloutletconnected
+  // focus: laneBellOutletConnected
   laneBellOutletConnected() {
     throw new Error("lane slip lost the bell")
   }
+  // endregion: lanebelloutletconnected
 
+  // region: connect
+  // focus: connect
   connect() {
     this.readingTarget.textContent = "Lane slip connected."
   }
+  // endregion: connect
 }

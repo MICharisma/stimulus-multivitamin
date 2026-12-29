@@ -47,17 +47,23 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: clonenode
+  // focus: cloneNode
   addOtherReason() {
     const reason = this.otherReasonTemplateTarget.content.firstElementChild.cloneNode(true)
     this.otherReasonListTarget.append(reason)
     this.render()
     reason.querySelector("input").focus()
   }
+  // endregion: clonenode
 
+  // region: currenttarget
+  // focus: removeButton.closest
   removeOtherReason({ currentTarget: removeButton }) {
     removeButton.closest('[data-stay-survey-target="otherReason"]').remove()
     this.render()
   }
+  // endregion: currenttarget
 
   goToNextStep() {
     const problem = this.problemOn(this.currentStep)
@@ -77,6 +83,8 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: preventdefault
+  // focus: preventDefault
   submitSurvey(event) {
     event.preventDefault()
     if (this.currentStep !== "review") {
@@ -85,6 +93,7 @@ export default class extends Controller {
     }
     this.statusTarget.textContent = `Thanks, ${this.selectedCabinShortLabel} guest. Your answers are with the innkeepers.`
   }
+  // endregion: preventdefault
 
   render() {
     for (const step of this.stepTargets) step.hidden = step.dataset.step !== this.currentStep

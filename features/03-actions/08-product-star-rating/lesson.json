@@ -1,0 +1,58 @@
+{
+  "title": "Product star rating",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Separate hovering from choosing a star",
+      "api": "pointermove",
+      "regions": [
+        {
+          "name": "pointermove",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Commit a rating or clear a repeated choice",
+      "api": "click",
+      "regions": [
+        {
+          "name": "star_rating_controller.js#click",
+          "role": "primary"
+        },
+        {
+          "name": "pointermove",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Publish the aspect with its new rating",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "star_rating_controller.js#dispatch",
+          "role": "primary"
+        },
+        {
+          "name": "star_rating_controller.js#click",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Refresh the enclosing review",
+      "api": "CustomEvent",
+      "regions": [
+        {
+          "name": "customevent",
+          "role": "primary"
+        },
+        {
+          "name": "star_rating_controller.js#dispatch",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

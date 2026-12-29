@@ -15,14 +15,22 @@ export default class extends Controller {
   static cabinetKind = "Fresnel"
   static targets = ["reading"]
 
+  // region: this-identifier
+  // focus: this.identifier
   connect() {
     this.readingTarget.textContent = `${this.identifier} is open.`
   }
+  // endregion: this-identifier
 
+  // region: this-identifier-4
+  // focus: this.identifier
   fileDrawer() {
     this.readingTarget.textContent = `${this.identifier} filed the north drawer.`
   }
+  // endregion: this-identifier-4
 
+  // region: afterload
+  // focus: afterLoad
   static afterLoad(identifier, application) {
     const tape = document.getElementById("load-tape")
     const root = application.element.tagName
@@ -31,4 +39,5 @@ export default class extends Controller {
     tape.dataset.started = "yes"
     tape.textContent = prior ? `${prior} ${line}` : line
   }
+  // endregion: afterload
 }

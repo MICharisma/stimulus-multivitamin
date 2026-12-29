@@ -22,18 +22,23 @@ export default class extends Controller {
       this.readingTarget.textContent = `${this.seedPumpOutlet.stationValue} strain ${this.seedPumpOutlet.strainValue}.`
       return
     }
+    // region: hasseedpumpoutlet
+    // focus: hasSeedPumpOutlet
     if (this.hasSeedPumpOutlet) {
       const pump = this.seedPumpOutlet
       this.readingTarget.textContent = [
         `${pump.stationValue} strain ${pump.strainValue}.`,
         `hasSeedPumpOutlet true.`,
         `Outlet ${this.seedPumpOutletElement.id}.`
+    // endregion: hasseedpumpoutlet
       ].join(" ")
       return
     }
     this.readingTarget.textContent = `hasSeedPumpOutlet false. Selector ${this.selectorText()}.`
   }
 
+  // region: seedpumpoutlet
+  // focus: seedPumpOutlet
   readPump() {
     try {
       const pump = this.seedPumpOutlet
@@ -42,9 +47,13 @@ export default class extends Controller {
       this.faultTarget.textContent = `${error.name}: ${error.message}`
     }
   }
+  // endregion: seedpumpoutlet
 
+  // region: getattribute
+  // focus: getAttribute
   selectorText() {
     const attribute = this.element.getAttribute("data-seed-barge-seed-pump-outlet")
     return attribute === null ? "null" : JSON.stringify(attribute)
   }
+  // endregion: getattribute
 }

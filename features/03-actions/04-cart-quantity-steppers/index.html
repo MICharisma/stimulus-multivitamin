@@ -97,9 +97,15 @@
                 </div>
                 <div class="quantity-stepper">
                   <button type="button" aria-label="One fewer Cherokee Purple tomato" data-cart-line-target="decrementButton" data-action="cart-line#decrement shopping-cart#recalculate">−</button>
+                  <!-- region: input -->
+                  <!-- focus: input->cart-line#typeQuantity -->
                   <input type="number" min="1" aria-label="Cherokee Purple tomato packets" data-cart-line-target="quantityField"
                          data-action="input->cart-line#typeQuantity input->shopping-cart#recalculate change->cart-line#settleQuantity">
+                  <!-- endregion: input -->
+                  <!-- region: data-action -->
+                  <!-- focus: cart-line#increment -->
                   <button type="button" aria-label="One more Cherokee Purple tomato" data-cart-line-target="incrementButton" data-action="cart-line#increment shopping-cart#recalculate">+</button>
+                  <!-- endregion: data-action -->
                 </div>
                 <div>
                   <div class="line-subtotal" data-cart-line-target="subtotal"></div>

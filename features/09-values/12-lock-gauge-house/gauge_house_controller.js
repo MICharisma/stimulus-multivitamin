@@ -11,17 +11,23 @@ import { report } from "../../../assets/readout.js"
 
 export default class extends Controller {
   static targets = ["reading"]
+  // region: static-values-2
+  // focus: zeroFeet
   static values = {
     zeroFeet: Number,
     poolFeet: Number
   }
+  // endregion: static-values-2
 
   connect() {
     this.render()
   }
 
   setHousePool() {
+    // region: poolfeetvalue
+    // focus: poolFeetValue
     this.poolFeetValue = 8
+    // endregion: poolfeetvalue
     this.render()
     this.application.getControllerForElementAndIdentifier(this.element, "gauge")?.render()
   }

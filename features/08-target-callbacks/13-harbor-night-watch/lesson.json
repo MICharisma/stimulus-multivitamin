@@ -1,0 +1,86 @@
+{
+  "title": "Harbor night watch",
+  "source": "night_watch_controller.js",
+  "steps": [
+    {
+      "label": "Bring a whole traffic sheet into the fairway",
+      "api": "Element.append",
+      "regions": [
+        {
+          "name": "element-append",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Tally people aboard each arriving vessel",
+      "api": "vesselTargetConnected",
+      "regions": [
+        {
+          "name": "vesseltargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "element-append",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give only overdue vessels a blinker",
+      "api": "overdueTargetConnected",
+      "regions": [
+        {
+          "name": "overduetargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "vesseltargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Dispose of the blinker separately",
+      "api": "overdueTargetDisconnected",
+      "regions": [
+        {
+          "name": "overduetargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "overduetargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Deduct the vessel’s passengers",
+      "api": "vesselTargetDisconnected",
+      "regions": [
+        {
+          "name": "vesseltargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "overduetargetdisconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the vessel count when the watch ends",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "vesseltargetdisconnected",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

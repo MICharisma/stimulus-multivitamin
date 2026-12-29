@@ -1,0 +1,72 @@
+{
+  "title": "Nested comment thread",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Attach a controller to a comment",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Nest the same identifier on a reply",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Start above the reply to find its parent",
+      "api": "closest",
+      "regions": [
+        {
+          "name": "comment_controller.js#closest",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Notify only that parent",
+      "api": "Optional chaining",
+      "regions": [
+        {
+          "name": "comment_controller.js#optional-chaining",
+          "role": "primary"
+        },
+        {
+          "name": "comment_controller.js#closest",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Count the entire discussion from the outer thread",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "comment_thread_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

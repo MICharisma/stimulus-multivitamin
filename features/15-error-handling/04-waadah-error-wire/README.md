@@ -26,7 +26,8 @@ event, and `unhandledrejection`.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | The three wires and the raw bell |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | The three wires and the raw bell |
 | [`horn_wire_controller.js`](horn_wire_controller.js) | The horn and the tide fetch |
 
 **Try it**

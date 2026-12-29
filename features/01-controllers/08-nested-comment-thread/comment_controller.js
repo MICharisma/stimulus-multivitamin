@@ -15,13 +15,19 @@ const MAX_REPLY_DEPTH = 4
 export default class extends Controller {
   static targets = ["author", "replyForm", "replyText", "replies", "repliesToggle"]
 
+  // region: closest
+  // focus: parentElement.closest
   connect() {
     this.thread = this.findController(this.element.closest('[data-controller~="comment-thread"]'), "comment-thread")
     this.parentComment = this.findController(this.element.parentElement.closest('[data-controller~="comment"]'), "comment")
     this.depth = this.parentComment ? this.parentComment.depth + 1 : 1
+  // endregion: closest
+    // region: optional-chaining
+    // focus: parentComment?.
     this.renderRepliesToggle()
     this.parentComment?.replyCountChanged()
   }
+    // endregion: optional-chaining
 
   disconnect() {
     // When a whole branch is deleted, its replies disconnect after it does.

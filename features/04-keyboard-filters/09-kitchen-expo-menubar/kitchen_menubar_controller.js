@@ -36,6 +36,8 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: stoppropagation
+  // focus: stopPropagation
   moveAlongBar(event) {
     event.preventDefault()
     event.stopPropagation()
@@ -45,7 +47,10 @@ export default class extends Controller {
     this.render()
     this.focusCurrent()
   }
+  // endregion: stoppropagation
 
+  // region: keydown-down
+  // focus: itemTargets.find
   openDown(event) {
     event.preventDefault()
     event.stopPropagation()
@@ -53,7 +58,10 @@ export default class extends Controller {
     this.render()
     this.itemTargets.find((item) => item.dataset.menu === this.openMenuName)?.focus()
   }
+  // endregion: keydown-down
 
+  // region: keydown-up
+  // focus: items.length
   openUp(event) {
     event.preventDefault()
     event.stopPropagation()
@@ -62,6 +70,7 @@ export default class extends Controller {
     const items = this.itemsFor(this.openMenuName)
     items[items.length - 1]?.focus()
   }
+  // endregion: keydown-up
 
   moveAmongItems(event) {
     if (!this.openMenuName) return

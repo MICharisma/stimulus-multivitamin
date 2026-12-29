@@ -21,29 +21,44 @@ export default class extends Controller {
   #snapshotAtConnect = []
   #callbackNames = []
 
+  // region: connect
+  // focus: #snapshotAtConnect
   connect() {
     this.#snapshotAtConnect = this.livePlotNames
     this.#writeStatus()
   }
+  // endregion: connect
 
+  // region: plottargets
+  // focus: plotTargets
   get livePlotNames() {
     return this.plotTargets.map(({ dataset }) => dataset.plotName)
   }
+  // endregion: plottargets
 
+  // region: plottargetconnected
+  // focus: plotTargetConnected
   plotTargetConnected({ dataset: { plotName } }) {
     this.#callbackNames.push(plotName)
     this.callbackLogTarget.textContent = `Callbacks so far: ${this.#callbackNames.join(", ")}.`
   }
+  // endregion: plottargetconnected
 
   addPlot() {
     const plotName = this.plotNameTarget.value.trim()
     if (!plotName) return
+    // region: dataset
+    // focus: workDayTarget
     const plot = Object.assign(document.createElement("li"), { textContent: plotName })
     plot.dataset.plotName = plotName
     plot.dataset.workDayTarget = "plot"
     this.rosterTarget.append(plot)
+    // endregion: dataset
+    // region: array-includes
+    // focus: callbackNames
     const callbackAlready = this.#callbackNames.includes(plotName) ? "yes" : "no"
     this.#writeStatus(`Callback had run for ${plotName}: ${callbackAlready}.`)
+    // endregion: array-includes
   }
 
   sendHome({ currentTarget: { dataset: { plotName } } }) {

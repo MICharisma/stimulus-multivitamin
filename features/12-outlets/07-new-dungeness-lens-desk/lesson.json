@@ -1,0 +1,58 @@
+{
+  "title": "New Dungeness lens desk",
+  "source": "lens_desk_controller.js",
+  "steps": [
+    {
+      "label": "Pair a hyphenated cabinet with a namespaced slate",
+      "api": "static outlets",
+      "regions": [
+        {
+          "name": "static-outlets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the namespace in the attribute",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "index.html#data-outlet",
+          "role": "primary"
+        },
+        {
+          "name": "static-outlets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Advance the Fresnel lens order",
+      "api": "lensCabinetOutlet",
+      "regions": [
+        {
+          "name": "lenscabinetoutlet",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Sign the new watch through the camel-cased getter",
+      "api": "keeperSlateOutlet",
+      "regions": [
+        {
+          "name": "keeperslateoutlet",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-outlet",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

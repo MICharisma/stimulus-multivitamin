@@ -9,7 +9,10 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  // region: number
+  // focus: default: "12"
   static values = {
     temperature: { type: Number, default: "12" }
   }
+  // endregion: number
 }

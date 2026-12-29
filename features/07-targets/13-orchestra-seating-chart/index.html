@@ -65,13 +65,19 @@
 
     <main>
       <article class="scenario concert" data-controller="seating-chart concert-program" data-chart-name="Harbor Symphony">
+        <!-- region: data-target -->
+        <!-- focus: concert-program-target -->
         <h2 data-seating-chart-target="pieceTitle" data-concert-program-target="pieceTitle">Pines of Rome</h2>
+        <!-- endregion: data-target -->
         <p data-concert-program-target="movement">The Pines of the Appian Way</p>
         <p class="program-note" data-concert-program-target="programNote" aria-live="polite"></p>
         <p class="intermission" data-seating-chart-target="intermission">Intermission after the Respighi, 20 minutes</p>
         <p class="chart-status" data-seating-chart-target="status" aria-live="polite"></p>
         <ol class="chairs" data-seating-chart-target="roster">
+          <!-- region: data-target-3 -->
+          <!-- focus: chair principal -->
           <li data-seating-chart-target="chair principal" data-section="strings" data-player-name="Helena Cho">
+          <!-- endregion: data-target-3 -->
             <span data-player-label>Helena Cho · violin I</span>
             <button type="button" data-action="seating-chart#moveEarlier">Move Helena Cho earlier</button>
           </li>

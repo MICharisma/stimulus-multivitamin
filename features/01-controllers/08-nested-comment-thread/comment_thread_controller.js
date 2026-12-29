@@ -41,7 +41,10 @@ export default class extends Controller {
   }
 
   renderCommentCount() {
+    // region: target
+    // focus: commentTargets
     const commentCount = this.commentTargets.length
+    // endregion: target
     this.commentCountTarget.textContent = commentCount === 1 ? "1 comment" : `${commentCount} comments`
   }
 }

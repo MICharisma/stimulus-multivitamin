@@ -1,0 +1,58 @@
+{
+  "title": "Trail work crew",
+  "source": "work_crew_controller.js",
+  "steps": [
+    {
+      "label": "Read the current crew roll",
+      "api": "volunteerTargets",
+      "regions": [
+        {
+          "name": "volunteertargets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Move one volunteer earlier within a crew",
+      "api": "insertBefore",
+      "regions": [
+        {
+          "name": "insertbefore",
+          "role": "primary"
+        },
+        {
+          "name": "volunteertargets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Transfer Owen into the nested saw crew",
+      "api": "Element.append",
+      "regions": [
+        {
+          "name": "element-append",
+          "role": "primary"
+        },
+        {
+          "name": "insertbefore",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use the same declaration on each side of the move",
+      "api": "static targets",
+      "regions": [
+        {
+          "name": "static-targets",
+          "role": "primary"
+        },
+        {
+          "name": "element-append",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

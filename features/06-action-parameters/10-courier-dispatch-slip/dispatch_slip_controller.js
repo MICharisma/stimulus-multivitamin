@@ -11,9 +11,12 @@ export default class extends Controller {
   static targets = ["slipLog"]
 
   send(event) {
+    // region: event-params
+    // focus: routeCode
     const keys = Object.keys(event.params).sort().join(", ")
     const channel = event.params.channelName === undefined ? "missing" : event.params.channelName
     this.slipLogTarget.textContent = `Slip keys ${keys}. Route ${event.params.routeCode}, stops ${event.params.stopCount} (${kindOf(event.params.stopCount)}). Channel is ${channel}.`
+    // endregion: event-params
   }
 }
 

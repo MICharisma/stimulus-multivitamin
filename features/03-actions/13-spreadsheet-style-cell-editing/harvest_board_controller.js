@@ -32,28 +32,37 @@ export default class extends Controller {
     this.commitEdit()
   }
 
+  // region: currenttarget
+  // focus: currentTarget: cell
   editCell({ currentTarget: cell }) {
     if (cell === this.editingCell) return
     this.commitEdit()
     this.startEdit(cell)
   }
+  // endregion: currenttarget
 
   previewTotals() {
     if (this.editingCell) this.renderTotals()
   }
 
+  // region: target
+  // focus: editingCell.contains
   commitIfOutside({ target }) {
     if (this.editingCell && !this.editingCell.contains(target)) this.commitEdit()
   }
+  // endregion: target
 
   editWithKeys(event) {
     if (!this.editingCell) return
     const moves = { Enter: [1, 0], Tab: [0, 1], ArrowDown: [1, 0], ArrowUp: [-1, 0], ArrowRight: [0, 1], ArrowLeft: [0, -1] }
+    // region: keyboardevent-key
+    // focus: "Escape"
     if (event.key === "Escape") {
       event.preventDefault()
       this.cancelEdit()
       return
     }
+    // endregion: keyboardevent-key
     const move = moves[event.key]
     if (!move) return
     if (event.key === "Tab" || event.key.startsWith("Arrow") || event.key === "Enter") event.preventDefault()

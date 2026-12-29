@@ -1,0 +1,72 @@
+{
+  "title": "Pilot boarding board",
+  "source": "pilot_board_controller.js",
+  "steps": [
+    {
+      "label": "Record each pilot assignment as the ship arrives",
+      "api": "shipTargetConnected",
+      "regions": [
+        {
+          "name": "shiptargetconnected",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "See the board open after its initial ships",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "shiptargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Retire the whole pilot board",
+      "api": "removeAttribute",
+      "regions": [
+        {
+          "name": "removeattribute",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Count ships when the controller disconnects",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "removeattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the ship name from the departing element",
+      "api": "shipTargetDisconnected",
+      "regions": [
+        {
+          "name": "shiptargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "disconnect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

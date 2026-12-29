@@ -34,6 +34,8 @@
         }
       }
     </script>
+    <!-- region: application-start -->
+    <!-- focus: start(book) -->
     <script type="module">
       import { Application } from "@hotwired/stimulus"
       import BellBookController from "./bell_book_controller.js"
@@ -46,6 +48,7 @@
       application.register("fog-bell", FogBellController)
       application.register("watch-flag", WatchFlagController)
     </script>
+    <!-- endregion: application-start -->
   </head>
   <body>
     <header class="masthead">

@@ -40,17 +40,22 @@ export default class extends Controller {
     event.preventDefault()
     const storyCard = this.focusedStory
     if (!storyCard) return
+    // region: keyboardevent-key
+    // focus: "ArrowRight"
     const delta = event.key === "ArrowRight" ? 1 : -1
     const nextColumn = columnOrder[this.columnIndex(storyCard.dataset.column) + delta]
     if (!nextColumn) return
     this.placeStory(storyCard, nextColumn, "end")
     this.statusTarget.textContent = `${storyCard.dataset.headline} → ${columnLabels[nextColumn]}.`
+    // endregion: keyboardevent-key
   }
 
   moveAlong(event) {
     event.preventDefault()
     const storyCard = this.focusedStory
     if (!storyCard) return
+    // region: keydown-alt-up
+    // focus: "ArrowUp"
     const siblings = this.storiesIn(storyCard.dataset.column)
     const currentIndex = siblings.indexOf(storyCard)
     const swapWith = event.key === "ArrowUp" ? currentIndex - 1 : currentIndex + 1
@@ -60,6 +65,7 @@ export default class extends Controller {
     const neighborRow = neighbor.closest("li") ?? neighbor
     if (event.key === "ArrowUp") neighborRow.before(row)
     else neighborRow.after(row)
+    // endregion: keydown-alt-up
     this.renderFocus()
     this.statusTarget.textContent = `${storyCard.dataset.headline} moved ${event.key === "ArrowUp" ? "up" : "down"} in ${columnLabels[storyCard.dataset.column]}.`
   }
@@ -68,11 +74,16 @@ export default class extends Controller {
     event.preventDefault()
     const storyCard = this.focusedStory
     if (!storyCard) return
+    // region: keydown-shift-alt-left
+    // focus: "pitch"
     const nextColumn = event.key === "ArrowLeft" ? "pitch" : "published"
     this.placeStory(storyCard, nextColumn, "end")
     this.statusTarget.textContent = `${storyCard.dataset.headline} jumped to ${columnLabels[nextColumn]}.`
+    // endregion: keydown-shift-alt-left
   }
 
+  // region: keydown-ctrl-enter
+  // focus: openStory
   openStory(event) {
     event.preventDefault()
     const storyCard = this.focusedStory
@@ -82,6 +93,7 @@ export default class extends Controller {
     this.drawerBodyTarget.textContent = storyCard.dataset.lede
     this.drawerTarget.hidden = false
     this.statusTarget.textContent = `Opened ${storyCard.dataset.headline}.`
+  // endregion: keydown-ctrl-enter
   }
 
   closeDrawer(event) {

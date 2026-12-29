@@ -9,8 +9,11 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  // region: static-values
+  // focus: static values
   static values = {
     stationName: String,
     launched: Boolean
   }
+  // endregion: static-values
 }

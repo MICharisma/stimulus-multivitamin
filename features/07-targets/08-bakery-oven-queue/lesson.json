@@ -1,0 +1,54 @@
+{
+  "title": "Bakery oven queue",
+  "source": "oven_queue_controller.js",
+  "steps": [
+    {
+      "label": "Move a loaf in the oven rack",
+      "api": "Element.before",
+      "regions": [
+        {
+          "name": "element-before",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Yield targets in the new document order",
+      "api": "Symbol.iterator",
+      "regions": [
+        {
+          "name": "symbol-iterator",
+          "role": "primary"
+        },
+        {
+          "name": "element-before",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Print the baker’s pull order",
+      "api": "Spread",
+      "regions": [
+        {
+          "name": "spread",
+          "role": "primary"
+        },
+        {
+          "name": "symbol-iterator",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare a purely visual move",
+      "api": "classList",
+      "regions": [
+        {
+          "name": "classlist",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

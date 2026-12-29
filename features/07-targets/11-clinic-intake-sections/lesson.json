@@ -1,0 +1,58 @@
+{
+  "title": "Clinic intake sections",
+  "source": "intake_section_controller.js",
+  "steps": [
+    {
+      "label": "Define fields shared by all intake sections",
+      "api": "static targets",
+      "regions": [
+        {
+          "name": "static-targets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add a member ID to the insurance section",
+      "api": "extends",
+      "regions": [
+        {
+          "name": "insurance_section_controller.js#extends",
+          "role": "primary"
+        },
+        {
+          "name": "static-targets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use the subclass name even on an inherited field",
+      "api": "data-*-target",
+      "regions": [
+        {
+          "name": "index.html#data-target",
+          "role": "primary"
+        },
+        {
+          "name": "insurance_section_controller.js#extends",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Extend the summary with the member number",
+      "api": "super",
+      "regions": [
+        {
+          "name": "insurance_section_controller.js#super",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-target",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -22,22 +22,34 @@ export default class extends Controller {
     this.write(`Connected ${outlet.boatValue}. Paint ${paint}.`)
   }
 
+  // region: skiffoutletdisconnected
+  // focus: skiffOutletDisconnected
   skiffOutletDisconnected(outlet) {
     this.write(`Disconnected ${outlet.boatValue}.`)
   }
+  // endregion: skiffoutletdisconnected
 
+  // region: setattribute
+  // focus: setAttribute
   followMurrelet() {
     this.element.setAttribute("data-skiff-line-skiff-outlet", "#skiff-murrelet")
   }
+  // endregion: setattribute
 
+  // region: removeattribute
+  // focus: removeAttribute
   clearLine() {
     this.element.removeAttribute("data-skiff-line-skiff-outlet")
     this.write(`Line cleared. hasSkiffOutlet ${this.hasSkiffOutlet}.`)
   }
+  // endregion: removeattribute
 
+  // region: setattribute-5
+  // focus: setAttribute
   putGullOnTheLine() {
     this.element.setAttribute("data-skiff-line-skiff-outlet", "#skiff-gull")
     this.gullTarget.setAttribute("data-controller", "skiff")
+  // endregion: setattribute-5
     this.gullTarget.setAttribute("data-skiff-boat-value", "Gull")
   }
 

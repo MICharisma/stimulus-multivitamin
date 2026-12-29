@@ -1,0 +1,58 @@
+{
+  "title": "Buoy tender charts",
+  "source": "buoy_chart_controller.js",
+  "steps": [
+    {
+      "label": "Store equipment by buoy element",
+      "api": "WeakMap",
+      "regions": [
+        {
+          "name": "weakmap",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Set up a chart and its resize observer",
+      "api": "buoyTargetConnected",
+      "regions": [
+        {
+          "name": "buoytargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "weakmap",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Save the exact click listener alongside the widget",
+      "api": "WeakMap.set",
+      "regions": [
+        {
+          "name": "weakmap-set",
+          "role": "primary"
+        },
+        {
+          "name": "buoytargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Unwire the listener, observer and chart on departure",
+      "api": "buoyTargetDisconnected",
+      "regions": [
+        {
+          "name": "buoytargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "weakmap-set",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

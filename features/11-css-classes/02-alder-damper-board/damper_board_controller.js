@@ -31,6 +31,8 @@ export default class extends Controller {
 
   // Rebuilt on each read: the class getters read the attribute live,
   // so a cached Map would miss a token changed in the markup.
+  // region: map
+  // focus: drawnOpenClass
   get #tokens() {
     return new Map([
       ["drawing", this.drawnOpenClass],
@@ -38,20 +40,27 @@ export default class extends Controller {
       ["shut", this.shutClass]
     ])
   }
+  // endregion: map
 
+  // region: classlist-contains
+  // focus: classList.contains
   get showing() {
     for (const [state, token] of this.#tokens) {
       if (this.element.classList.contains(token)) return state
     }
     return "none"
   }
+  // endregion: classlist-contains
 
+  // region: classlist-toggle
+  // focus: classList.toggle
   #use(chosen) {
     for (const [state, token] of this.#tokens) {
       this.element.classList.toggle(token, state === chosen)
     }
     this.render()
   }
+  // endregion: classlist-toggle
 
   render() {
     report(

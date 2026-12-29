@@ -9,7 +9,10 @@ import { Controller } from "@hotwired/stimulus"
 import { report, textOf } from "../../../assets/readout.js"
 
 export default class extends Controller {
+  // region: static-classes-4
+  // focus: { stale:
   static classes = { stale: "chart-stale" }
+  // endregion: static-classes-4
   static targets = ["plateName", "reading"]
 
   connect() {

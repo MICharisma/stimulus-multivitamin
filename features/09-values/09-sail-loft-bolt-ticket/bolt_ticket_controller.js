@@ -13,10 +13,13 @@ import { report, textOf, listOr } from "../../../assets/readout.js"
 
 export default class extends Controller {
   static targets = ["boltName", "reading"]
+  // region: static-values
+  // focus: meshSize
   static values = {
     meshSize: String,
     clothName: String
   }
+  // endregion: static-values
 
   connect() {
     this.readTicket()
@@ -27,10 +30,13 @@ export default class extends Controller {
     const names = Array.from(this.element.attributes, ({ name }) => name).filter((name) => name.startsWith(prefix))
     report(
       this.readingTarget,
+      // region: hasmeshsizevalue
+      // focus: hasMeshSizeValue
       `${textOf(this.boltNameTarget)} mesh ${JSON.stringify(this.meshSizeValue)}.`,
       `hasMeshSizeValue ${this.hasMeshSizeValue}.`,
       `Cloth ${JSON.stringify(this.clothNameValue)}.`,
       `hasClothNameValue ${this.hasClothNameValue}.`,
+      // endregion: hasmeshsizevalue
       `Attributes ${listOr(names, "none", " ")}.`
     )
   }

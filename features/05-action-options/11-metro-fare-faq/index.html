@@ -38,6 +38,8 @@
         }
       }
     </script>
+    <!-- region: registeractionoption -->
+    <!-- focus: registerActionOption("open" -->
     <script type="module">
       import { Application } from "@hotwired/stimulus"
       import FareGuideController from "./fare_guide_controller.js"
@@ -57,6 +59,7 @@
         return event.target.open === value
       })
     </script>
+    <!-- endregion: registeractionoption -->
   </head>
   <body>
     <header class="masthead">
@@ -80,8 +83,11 @@
         <h2>Harbor Metro · Fares and passes</h2>
         <div class="fare-layout">
           <div class="fare-guide">
+            <!-- region: open -->
+            <!-- focus: :open -->
             <details id="adult-fares" data-fare-guide-topic-param="adult"
                      data-action="toggle->fare-guide#announceOpen:open toggle->fare-guide#announceClosed:!open">
+            <!-- endregion: open -->
               <summary>Adult fares</summary>
               <p>A single ride is $2.75. A day pass is $11, sold on the bus or in the Harbor Street kiosk.</p>
             </details>

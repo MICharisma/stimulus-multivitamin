@@ -15,7 +15,10 @@ export default class extends Controller {
   }
 
   hear(event) {
+    // region: customevent-detail
+    // focus: event.detail.fathoms
     event.detail.fathoms = 0
     this.readingTarget.textContent = `Deck set fathoms to ${event.detail.fathoms}.`
+    // endregion: customevent-detail
   }
 }

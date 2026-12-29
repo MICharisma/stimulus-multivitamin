@@ -11,8 +11,11 @@ export default class extends Controller {
   static values = { strain: Number }
   static targets = ["label"]
 
+  // region: ease
+  // focus: return this.strainValue
   ease() {
     this.strainValue = Math.max(this.strainValue - 1, 0)
     return this.strainValue
   }
+  // endregion: ease
 }

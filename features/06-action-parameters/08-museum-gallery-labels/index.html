@@ -64,9 +64,12 @@
       <div class="wing-grid">
         <section class="scenario wing" data-controller="gallery-wall">
           <h2>Plaques carry the action</h2>
+          <!-- region: data-param -->
+          <!-- focus: accession-number-param -->
           <button type="button" class="plaque" data-action="gallery-wall#choosePlaque"
                   data-gallery-wall-accession-number-param="E-1942-18"
                   data-gallery-wall-wing-name-param="East wing">
+          <!-- endregion: data-param -->
             <span>Harbor at Dusk</span>
             <small>M. Ellison</small>
           </button>
@@ -76,7 +79,10 @@
         <section class="scenario wing" data-controller="gallery-wall">
           <h2>The room listens</h2>
           <div data-action="click->gallery-wall#chooseFromRoom">
+            <!-- region: data-param-3 -->
+            <!-- focus: accession-number-param -->
             <div class="painting" data-gallery-wall-accession-number-param="W-1888-4" data-gallery-wall-wing-name-param="West wing">
+            <!-- endregion: data-param-3 -->
               <span>Winter Orchard</span>
               <small>A. Pell</small>
             </div>

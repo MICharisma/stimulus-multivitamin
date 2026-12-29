@@ -15,6 +15,8 @@ export default class extends Controller {
 
   printLabel() {
     const botanicalGetter = typeof this.botanicalTarget
+    // region: hasvarietynametarget
+    // focus: hasVarietyNameTarget
     if (!this.hasVarietyNameTarget || !this.hasDaysToHarvestTarget) {
       let message = "variety name is present"
       try {
@@ -25,7 +27,11 @@ export default class extends Controller {
       this.previewTarget.textContent = `${message}. Botanical getter: ${botanicalGetter}.`
       return
     }
+    // endregion: hasvarietynametarget
+    // region: haswarningtarget
+    // focus: hasWarningTarget
     const warning = this.hasWarningTarget ? this.warningTarget.textContent.trim() : "No warning line."
     this.previewTarget.textContent = `${this.varietyNameTarget.value} · ${this.daysToHarvestTarget.value} days. ${warning}. Botanical getter: ${botanicalGetter}.`
+    // endregion: haswarningtarget
   }
 }

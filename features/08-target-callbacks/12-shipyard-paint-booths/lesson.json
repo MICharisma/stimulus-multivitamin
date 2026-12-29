@@ -1,0 +1,58 @@
+{
+  "title": "Shipyard paint booths",
+  "source": "paint_booth_controller.js",
+  "steps": [
+    {
+      "label": "Open a nested paint booth around an existing hull",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "setattribute",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "See which booth credits the gallons",
+      "api": "hullTargetConnected",
+      "regions": [
+        {
+          "name": "hulltargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "setattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Roll June over the new boundary",
+      "api": "Element.append",
+      "regions": [
+        {
+          "name": "element-append",
+          "role": "primary"
+        },
+        {
+          "name": "hulltargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Deduct June’s paint from the old booth",
+      "api": "hullTargetDisconnected",
+      "regions": [
+        {
+          "name": "hulltargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "element-append",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

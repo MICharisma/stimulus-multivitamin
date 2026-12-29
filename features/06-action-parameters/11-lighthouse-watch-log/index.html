@@ -60,16 +60,22 @@
     </header>
 
     <main>
+      <!-- region: data-param -->
+      <!-- focus: station-name-param -->
       <section class="scenario watch" data-controller="watch-log"
                data-action="keydown.enter@document->watch-log#stamp:prevent"
                data-watch-log-station-name-param="Cape Ann Light"
                data-watch-log-watch-name-param="Evening">
+      <!-- endregion: data-param -->
         <h2>Cape Ann Light · Evening watch</h2>
         <form class="watch-form" data-action="submit->watch-log#fileLog">
           <label>
             Visitor
+            <!-- region: data-param-2 -->
+            <!-- focus: visitor-name-param -->
             <input type="text" name="visitor" value="Ada Morales" autocomplete="off"
                    data-watch-log-visitor-name-param="Ada Morales">
+            <!-- endregion: data-param-2 -->
           </label>
           <button type="submit">File the log</button>
         </form>

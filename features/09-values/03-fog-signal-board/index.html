@@ -60,7 +60,10 @@
 
     <main>
       <div class="board">
+        <!-- region: boolean -->
+        <!-- focus: "false" -->
         <section class="scenario horn" data-controller="signal-horn" data-signal-horn-sounding-value="false" data-signal-horn-manned-value="true">
+        <!-- endregion: boolean -->
           <h2 data-signal-horn-target="hornName">Point Wilson</h2>
           <p class="slip">Slip says false, and the watch is manned.</p>
           <div class="actions">
@@ -70,7 +73,10 @@
           <p class="reading" data-signal-horn-target="reading" aria-live="polite"></p>
         </section>
 
+        <!-- region: boolean-2 -->
+        <!-- focus: "00" -->
         <section class="scenario horn" data-controller="signal-horn" data-signal-horn-sounding-value="0" data-signal-horn-manned-value="00">
+        <!-- endregion: boolean-2 -->
           <h2 data-signal-horn-target="hornName">Ediz Hook</h2>
           <p class="slip">Sounding was logged as 0. The manned column says 00.</p>
           <div class="actions">
@@ -80,7 +86,10 @@
           <p class="reading" data-signal-horn-target="reading" aria-live="polite"></p>
         </section>
 
+        <!-- region: boolean-3 -->
+        <!-- focus: "FALSE" -->
         <section class="scenario horn" data-controller="signal-horn" data-signal-horn-sounding-value="FALSE" data-signal-horn-manned-value="no">
+        <!-- endregion: boolean-3 -->
           <h2 data-signal-horn-target="hornName">Marrowstone</h2>
           <p class="slip">The keeper wrote FALSE, and "no" in the manned column.</p>
           <div class="actions">

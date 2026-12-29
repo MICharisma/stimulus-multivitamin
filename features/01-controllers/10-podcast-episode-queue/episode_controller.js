@@ -18,13 +18,19 @@ export default class extends Controller {
     this.setPlaybackState(this.element.dataset.playbackState ?? "idle")
   }
 
+  // region: private-accessor
+  // focus: #nowPlaying
   playNow() {
     this.#nowPlaying?.play(this)
   }
+  // endregion: private-accessor
 
+  // region: controller
+  // focus: enqueue(this)
   addToQueue() {
     this.#episodeQueue?.enqueue(this)
   }
+  // endregion: controller
 
   setPlaybackState(playbackState) {
     if (this.element.dataset.playbackState === "played" && playbackState === "idle") return

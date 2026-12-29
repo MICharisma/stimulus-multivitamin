@@ -1,0 +1,58 @@
+{
+  "title": "Anacortes cannery retorts",
+  "source": "retort_chart_controller.js",
+  "steps": [
+    {
+      "label": "Send the office’s corrected reading",
+      "api": "setRetortTemperature",
+      "regions": [
+        {
+          "name": "setretorttemperature",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Write it directly on the retort",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "retort_office.js#setattribute",
+          "role": "primary"
+        },
+        {
+          "name": "setretorttemperature",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Update the figure, bar and accessible meter",
+      "api": "temperatureValueChanged",
+      "regions": [
+        {
+          "name": "temperaturevaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "retort_office.js#setattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep the hidden record and status in step",
+      "api": "recordTarget",
+      "regions": [
+        {
+          "name": "recordtarget",
+          "role": "primary"
+        },
+        {
+          "name": "temperaturevaluechanged",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

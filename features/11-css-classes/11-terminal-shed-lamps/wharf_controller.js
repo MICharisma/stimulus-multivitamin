@@ -11,7 +11,10 @@ import { Controller } from "@hotwired/stimulus"
 import { report } from "../../../assets/readout.js"
 
 export default class extends Controller {
+  // region: static-classes
+  // focus: static classes
   static classes = ["shedLamp", "pile", "amber", "fir"]
+  // endregion: static-classes
   static targets = ["sharedLamp", "pileLamp", "reading"]
 
   connect() {
@@ -31,15 +34,21 @@ export default class extends Controller {
   }
 
   amberSharedLamp() {
+    // region: setattribute
+    // focus: setAttribute
     this.element.setAttribute("data-wharf-shed-lamp-class", this.amberClass)
+    // endregion: setattribute
     this.paint()
     this.shed?.paint()
   }
 
   swapPiles() {
     const { shed } = this
+    // region: setattribute-5
+    // focus: setAttribute
     this.element.setAttribute("data-wharf-pile-class", this.firClass)
     this.element.setAttribute("data-wharf-shed-pile-class", shed.spruceClass)
+    // endregion: setattribute-5
     this.paint()
     shed.paint()
   }

@@ -12,10 +12,13 @@ import { report, rawAttribute } from "../../../assets/readout.js"
 
 export default class extends Controller {
   static targets = ["lot", "evaporator", "reading", "panName"]
+  // region: static-values
+  // focus: evaporatorName
   static values = {
     lotCode: String,
     evaporatorName: String
   }
+  // endregion: static-values
 
   connect() {
     this.render()
@@ -24,15 +27,21 @@ export default class extends Controller {
   moveToNamedPan() {
     const panName = this.panNameTarget.value.trim()
     if (!panName) return
+    // region: evaporatornamevalue
+    // focus: evaporatorNameValue
     this.evaporatorNameValue = panName
+    // endregion: evaporatornamevalue
     this.render()
   }
 
   // A blank String value is "", so has*Value is the only way to tell a
   // missing pan from a pan named nothing.
+  // region: hasevaporatornamevalue
+  // focus: hasEvaporatorNameValue
   get evaporatorLabel() {
     return this.hasEvaporatorNameValue ? this.evaporatorNameValue : "(unnamed)"
   }
+  // endregion: hasevaporatornamevalue
 
   render() {
     this.lotTarget.textContent = this.lotCodeValue

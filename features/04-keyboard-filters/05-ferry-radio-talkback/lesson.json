@@ -1,0 +1,58 @@
+{
+  "title": "Ferry radio talkback",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Pair the press and release on the ferry channel",
+      "api": "keyup.space@window",
+      "regions": [
+        {
+          "name": "keyup-space-window",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Ignore repeat presses while transmitting",
+      "api": "keydown.space",
+      "regions": [
+        {
+          "name": "ferry_radio_controller.js#keydown-space",
+          "role": "primary"
+        },
+        {
+          "name": "keyup-space-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Release even if focus moved during the call",
+      "api": "keyup.space",
+      "regions": [
+        {
+          "name": "ferry_radio_controller.js#keyup-space",
+          "role": "primary"
+        },
+        {
+          "name": "ferry_radio_controller.js#keydown-space",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Clear a stuck transmission if the window loses focus",
+      "api": "blur@window",
+      "regions": [
+        {
+          "name": "ferry_radio_controller.js#blur-window",
+          "role": "primary"
+        },
+        {
+          "name": "ferry_radio_controller.js#keyup-space",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

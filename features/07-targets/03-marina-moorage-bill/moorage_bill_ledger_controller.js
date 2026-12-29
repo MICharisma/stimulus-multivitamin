@@ -7,20 +7,15 @@
  * posted-on field is only a ledger target.
  */
 import { Controller } from "@hotwired/stimulus"
+import { amount, money } from "./usd.js"
 
 export default class extends Controller {
   static targets = ["charge", "postedOn", "ledgerNote"]
 
+  // region: chargetarget
+  // focus: chargeTarget
   postMonth() {
     this.ledgerNoteTarget.textContent = `Ledger charge ${money(amount(this.chargeTarget.value))} posted ${this.postedOnTarget.value}.`
   }
-}
-
-function amount(value) {
-  const parsed = Number(value)
-  return Number.isFinite(parsed) ? parsed : 0
-}
-
-function money(value) {
-  return `$${value.toFixed(2)}`
+  // endregion: chargetarget
 }

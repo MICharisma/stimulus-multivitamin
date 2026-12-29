@@ -18,12 +18,18 @@ export default class extends Controller {
 
   depart(event) {
     if (event.params.jam) this.element.dataset.jam = "yes"
+    // region: cancelable
+    // focus: event.params.cancelable
     const sent = this.dispatch("departed", {
       cancelable: event.params.cancelable !== false,
       detail: { vessel: "Chelan", slip: "Orcas" }
     })
+    // endregion: cancelable
     delete this.element.dataset.jam
+    // region: defaultprevented-4
+    // focus: sent.defaultPrevented
     const decision = sent.defaultPrevented ? "Held" : "Let go"
     this.readingTarget.textContent = `${decision} Chelan. defaultPrevented ${sent.defaultPrevented}. cancelable ${sent.cancelable}. type ${sent.type}.`
+    // endregion: defaultprevented-4
   }
 }

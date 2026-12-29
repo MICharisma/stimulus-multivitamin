@@ -39,69 +39,7 @@
         }
       }
     </script>
-    <script type="module">
-      import { Application } from "@hotwired/stimulus"
-      import FogDeskController from "./fog_desk_controller.js"
-
-      const tape = document.getElementById("debug-tape")
-
-      function writeLine(line) {
-        if (tape.dataset.live !== "yes") {
-          tape.textContent = ""
-          tape.dataset.live = "yes"
-        }
-        tape.textContent = tape.textContent ? `${tape.textContent}\n${line}` : line
-      }
-
-      const pageLogger = {
-        log(message, detail) {
-          if (message === "details:" && detail && detail.identifier) {
-            writeLine(`detail ${detail.identifier}`)
-          }
-        },
-        warn() {},
-        error(_format, message) {
-          writeLine(`reported ${message}`)
-        },
-        groupCollapsed(title) {
-          writeLine(title)
-        },
-        groupEnd() {}
-      }
-
-      const breakingLogger = {
-        log(message, detail) {
-          pageLogger.log(message, detail)
-        },
-        warn() {},
-        error(_format, message) {
-          writeLine(`reported ${message}`)
-        },
-        groupCollapsed(title) {
-          writeLine(title)
-          if (String(title).endsWith("#breakHorn")) {
-            throw new Error("logger collapsed")
-          }
-        },
-        groupEnd() {}
-      }
-
-      const application = Application.start(document.getElementById("fog-station"))
-      application.logger = pageLogger
-      application.debug = new URLSearchParams(location.search).get("debug") !== "0"
-      application.register("fog-desk", FogDeskController)
-
-      document.getElementById("silence-tape").addEventListener("click", () => {
-        application.debug = false
-        document.getElementById("silence-note").textContent = "Tape silenced."
-      })
-
-      document.getElementById("break-logger").addEventListener("click", () => {
-        application.logger = breakingLogger
-        application.debug = true
-        document.getElementById("break-note").textContent = "Logger will throw."
-      })
-    </script>
+    <script type="module" src="./application.js"></script>
   </head>
   <body>
     <header class="masthead">
@@ -140,7 +78,7 @@
         <h2>Read the source</h2>
         <ul>
           <li><a href="fog_desk_controller.js"><code>fog_desk_controller.js</code></a> — connect, sound, and breakHorn</li>
-          <li>This page's source — <code>application.debug</code> and the logger</li>
+          <li><a href="application.js"><code>application.js</code></a> — <code>application.debug</code> and the logger</li>
         </ul>
       </section>
     </main>

@@ -9,7 +9,10 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  // region: static-targets
+  // focus: static targets
   static targets = ["heading", "field", "summary"]
+  // endregion: static-targets
 
   summarize() {
     const heading = this.headingTarget.textContent.trim()

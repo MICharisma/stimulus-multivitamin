@@ -36,10 +36,13 @@ export default class extends Controller {
     this.show(this.selectedIndex + 1)
   }
 
+  // region: keydown-home-2
+  // focus: this.show(0)
   moveFirst(event) {
     event.preventDefault()
     this.show(0)
   }
+  // endregion: keydown-home-2
 
   moveLast(event) {
     event.preventDefault()
@@ -51,14 +54,20 @@ export default class extends Controller {
     this.show(this.selectedIndex)
   }
 
+  // region: target
+  // focus: tabTargets.length
   show(index) {
     const count = this.tabTargets.length
     this.selectedIndex = (index + count) % count
+  // endregion: target
+    // region: tabindex
+    // focus: tabIndex
     this.tabTargets.forEach((tabButton, tabIndex) => {
       const selected = tabIndex === this.selectedIndex
       tabButton.setAttribute("aria-selected", String(selected))
       tabButton.tabIndex = selected ? 0 : -1
     })
+    // endregion: tabindex
     this.panelTargets.forEach((panel, panelIndex) => {
       panel.hidden = panelIndex !== this.selectedIndex
     })

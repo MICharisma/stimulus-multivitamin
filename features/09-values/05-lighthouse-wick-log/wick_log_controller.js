@@ -13,21 +13,29 @@ import { report, rawAttribute, textOf } from "../../../assets/readout.js"
 
 export default class extends Controller {
   static targets = ["stationName", "reading", "spareReading"]
+  // region: object
+  // focus: Object
   static values = {
     lamp: Object,
     spareLamp: Object
   }
+  // endregion: object
 
   connect() {
     this.render()
   }
 
+  // region: lampvalue
+  // focus: wick_height
   trimWick() {
     const { oil } = this.lampValue
     this.lampValue = { wick_height: "8mm", oil: oil ?? "colza" }
     this.render()
   }
+  // endregion: lampvalue
 
+  // region: sparelampvalue
+  // focus: spareLampValue
   readSpare() {
     try {
       const spare = this.spareLampValue
@@ -36,6 +44,7 @@ export default class extends Controller {
       this.spareReadingTarget.textContent = `${name}: ${message}`
     }
   }
+  // endregion: sparelampvalue
 
   render() {
     const { wick_height: wick = "(no wick)", oil = "(no oil)", wickHeight = "absent" } = this.lampValue

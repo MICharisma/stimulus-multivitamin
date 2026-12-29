@@ -1,0 +1,60 @@
+{
+  "title": "Fort Worden guard house",
+  "source": "slip_board_controller.js",
+  "steps": [
+    {
+      "label": "Guard all four optional parts of the slip board",
+      "api": "hasAdvisoryTarget",
+      "regions": [
+        {
+          "name": "hasadvisorytarget",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare the unguarded advisory read",
+      "api": "advisoryTarget",
+      "regions": [
+        {
+          "name": "advisorytarget",
+          "role": "primary"
+        },
+        {
+          "name": "hasadvisorytarget",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try a missing alarm style",
+      "api": "alarmClass",
+      "regions": [
+        {
+          "name": "alarmclass",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read a bell that has no outlet",
+      "api": "bellOutlet",
+      "regions": [
+        {
+          "name": "belloutlet",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep a handled drift on the board",
+      "api": "catch",
+      "regions": [
+        {
+          "name": "catch",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

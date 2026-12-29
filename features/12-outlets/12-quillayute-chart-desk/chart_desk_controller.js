@@ -8,5 +8,8 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  // region: static-outlets
+  // focus: static outlets
   static outlets = ["horn"]
+  // endregion: static-outlets
 }

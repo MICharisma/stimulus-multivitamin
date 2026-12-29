@@ -15,9 +15,12 @@ export default class extends Controller {
   static targets = ["reading"]
   static values = { lane: String }
 
+  // region: alarmclass
+  // focus: alarmClass
   laneValueChanged(lane) {
     this.readingTarget.textContent = `Lane ${lane}. Alarm ${this.alarmClass}.`
   }
+  // endregion: alarmclass
 
   connect() {
     this.readingTarget.textContent = "Lane slip connected."

@@ -12,6 +12,17 @@ Thirteen samples of healthy code for each feature of the
 | Active ingredient | Stimulus 3.2.2 |
 | Build step | 0 mg |
 
+[Read the highlighted source](https://micharisma.github.io/stimulus-multivitamin/) · [Choose a story](https://micharisma.github.io/stimulus-multivitamin/#/stories?catalog=stimulus) · [Run the examples](https://micharisma.github.io/stimulus-multivitamin/play/) · [Combine libraries](https://micharisma.github.io/multivitamin-web/#/combinations?catalog=stimulus)
+
+## Follow a watch
+
+Start [Four aboard the Mary Jane](https://micharisma.github.io/stimulus-multivitamin/#/stories?catalog=stimulus&story=middle-watch).
+Count the crew, check the galley slate, then see which tide correction reaches
+the pilot. Each stop starts with its own fixtures. Use **Run example** to try
+a control in another tab and **Walk through the source** to find the code.
+The error-handling lessons include deliberate failures. Compare the page’s
+log with the browser console.
+
 ## Why
 
 The official Hotwire docs explain each Stimulus feature well, but most of
@@ -57,6 +68,7 @@ features/
     README.md                      what the feature covers and its 13 slots
     01-invoice-line-items/
       index.html                   markup, importmap, controller registration
+      lesson.json                  ordered steps and their source regions
       invoice_controller.js
       line_item_controller.js
       README.md                    what the scenario teaches

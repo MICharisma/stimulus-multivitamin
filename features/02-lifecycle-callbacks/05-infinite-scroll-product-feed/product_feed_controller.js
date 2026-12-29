@@ -15,6 +15,8 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["viewport", "grid", "sentinel", "productCard", "status", "categoryTab"]
 
+  // region: initialize
+  // focus: IntersectionObserver
   initialize() {
     this.sentinelObserver = new IntersectionObserver((entries) => this.sentinelsChanged(entries), {
       root: this.viewportTarget,
@@ -22,23 +24,33 @@ export default class extends Controller {
     })
     this.pageRequest = null
   }
+  // endregion: initialize
 
   connect() {
     this.renderStatus()
   }
 
+  // region: disconnect
+  // focus: pageRequest?.abort()
   disconnect() {
     this.pageRequest?.abort()
     this.pageRequest = null
   }
+  // endregion: disconnect
 
+  // region: sentineltargetconnected
+  // focus: sentinelTargetConnected
   sentinelTargetConnected(sentinel) {
     this.sentinelObserver.observe(sentinel)
   }
+  // endregion: sentineltargetconnected
 
+  // region: sentineltargetdisconnected
+  // focus: sentinelTargetDisconnected
   sentinelTargetDisconnected(sentinel) {
     this.sentinelObserver.unobserve(sentinel)
   }
+  // endregion: sentineltargetdisconnected
 
   sentinelsChanged(entries) {
     for (const entry of entries) {

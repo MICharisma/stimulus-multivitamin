@@ -12,9 +12,12 @@ export default class extends Controller {
   static targets = ["note"]
 
   postGauge() {
+    // region: dispatch-4
+    // focus: "posted"
     const event = this.dispatch("posted", {
       detail: { station: "Port Gamble gauge", feet: "8.1" }
     })
     this.noteTarget.textContent = `Dispatched ${event.type}.`
+    // endregion: dispatch-4
   }
 }

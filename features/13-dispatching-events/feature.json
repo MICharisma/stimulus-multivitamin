@@ -1,0 +1,27 @@
+{
+  "feature": "dispatching-events",
+  "title": "Dispatching custom events",
+  "covers": [
+    "dispatch",
+    "CustomEvent.detail",
+    "Map",
+    "prefix",
+    "detail",
+    "target",
+    "bubbles",
+    "@window",
+    "composed",
+    "preventDefault",
+    "cancelable",
+    "defaultPrevented",
+    "@document",
+    "event.params",
+    "Event.type",
+    "batchInspectorOutlet",
+    "removeAttribute",
+    "stopPropagation",
+    "disconnect",
+    "MouseEvent",
+    "CustomEvent"
+  ]
+}

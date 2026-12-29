@@ -7,8 +7,11 @@
  */
 import SectionController from "./section_controller.js"
 
+// region: extends-3
+// focus: extends SectionController
 export default class DebtsSectionController extends SectionController {
   static targets = ["payment"]
+// endregion: extends-3
 
   additionalProblems() {
     const hasInvalidAmount = this.paymentTargets.some((payment) => Number.isNaN(this.dollarAmountOf(payment)))

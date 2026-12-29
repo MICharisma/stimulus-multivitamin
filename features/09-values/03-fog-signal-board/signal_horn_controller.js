@@ -29,6 +29,8 @@ export default class extends Controller {
     this.sounding = false
   }
 
+  // region: soundingvalue
+  // focus: soundingValue
   get sounding() {
     return this.soundingValue
   }
@@ -37,6 +39,7 @@ export default class extends Controller {
     this.soundingValue = on
     this.render()
   }
+  // endregion: soundingvalue
 
   render() {
     // Quoted, because "", "00", and "false " are the whole lesson.

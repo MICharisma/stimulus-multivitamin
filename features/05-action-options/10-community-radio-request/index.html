@@ -65,8 +65,11 @@
     </header>
 
     <main>
+      <!-- region: capture -->
+      <!-- focus: :capture -->
       <section class="scenario" data-controller="request-desk"
                data-action="click@window->request-desk#recordWindowCapture:capture click@document->request-desk#closeIfOutside click@window->request-desk#recordWindowBubble">
+      <!-- endregion: capture -->
         <h2>WPOV 91.7 · Evening shift</h2>
         <div class="studio">
           <div>
@@ -76,7 +79,10 @@
               <button type="button" data-request-desk-target="opener" data-action="request-desk#openSheet">Request the next song</button>
             </div>
 
+            <!-- region: stop -->
+            <!-- focus: :stop -->
             <form class="request-sheet" data-request-desk-target="overlay" data-action="click->request-desk#keepSheetOpen:stop" hidden>
+            <!-- endregion: stop -->
               <h3>Request sheet</h3>
               <label>
                 Song

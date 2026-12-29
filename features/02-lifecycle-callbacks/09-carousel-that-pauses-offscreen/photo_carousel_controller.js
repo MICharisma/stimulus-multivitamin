@@ -38,10 +38,15 @@ export default class extends Controller {
   connect() {
     // Assume off screen until the observer's first report, which arrives
     // right after observe(), so an offscreen carousel never starts.
+    // region: set
+    // focus: "offscreen"
     this.pauseReasons = new Set(["offscreen"])
     if (this.pausedByVisitor) this.pauseReasons.add("visitor")
     if (document.visibilityState === "hidden") this.pauseReasons.add("hidden-tab")
+    // endregion: set
 
+    // region: abortcontroller
+    // focus: preferenceListeners.signal
     this.motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)")
     if (this.motionPreference.matches) this.pauseReasons.add("reduced-motion")
     this.preferenceListeners = new AbortController()
@@ -50,17 +55,24 @@ export default class extends Controller {
       () => this.setPauseReason("reduced-motion", this.motionPreference.matches),
       { signal: this.preferenceListeners.signal }
     )
+    // endregion: abortcontroller
 
+    // region: intersectionobserver
+    // focus: visibilityObserver.observe
     this.visibilityObserver.observe(this.element)
     this.showSlide(this.currentIndex)
     this.updatePlayback()
+    // endregion: intersectionobserver
   }
 
+  // region: disconnect
+  // focus: preferenceListeners.abort()
   disconnect() {
     this.visibilityObserver.unobserve(this.element)
     this.preferenceListeners.abort()
     this.stopAdvancing()
   }
+  // endregion: disconnect
 
   next() {
     this.showSlide(this.currentIndex + 1)

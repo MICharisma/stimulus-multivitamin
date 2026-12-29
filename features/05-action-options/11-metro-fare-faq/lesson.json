@@ -1,0 +1,72 @@
+{
+  "title": "Metro fare FAQ",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Register a filter that inspects the fare disclosure",
+      "api": "registerActionOption",
+      "regions": [
+        {
+          "name": "registeractionoption",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Attach opposite versions to the same toggle",
+      "api": ":open",
+      "regions": [
+        {
+          "name": "open",
+          "role": "primary"
+        },
+        {
+          "name": "registeractionoption",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Log the option’s value and topic",
+      "api": "Event",
+      "regions": [
+        {
+          "name": "fare_guide_controller.js#event",
+          "role": "primary"
+        },
+        {
+          "name": "open",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Announce the newly expanded topic",
+      "api": ":open",
+      "regions": [
+        {
+          "name": "fare_guide_controller.js#open-4",
+          "role": "primary"
+        },
+        {
+          "name": "open",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Report a collapse separately",
+      "api": ":!open",
+      "regions": [
+        {
+          "name": "fare_guide_controller.js#open-5",
+          "role": "primary"
+        },
+        {
+          "name": "open",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -19,6 +19,8 @@ export default class extends Controller {
   static targets = ["summary", "log"]
   static values = { route: String, draft: Number, night: Boolean }
 
+  // region: initialize
+  // focus: initialize
   initialize() {
     this.userChanged = false
     const params = new URLSearchParams(location.search)
@@ -26,12 +28,16 @@ export default class extends Controller {
     if (params.has("draft")) this.draftValue = Number(params.get("draft"))
     if (params.has("night")) this.nightValue = params.get("night") === "true"
   }
+  // endregion: initialize
 
+  // region: routevaluechanged
+  // focus: routeValueChanged
   routeValueChanged(route, previous) {
     this.record(`Route ${shown(route)}, previous ${shown(previous)}.`)
     this.paint()
     this.writeQuery()
   }
+  // endregion: routevaluechanged
 
   draftValueChanged(draft, previous) {
     this.record(`Draft ${shown(draft)}, previous ${shown(previous)}.`)
@@ -39,11 +45,14 @@ export default class extends Controller {
     this.writeQuery()
   }
 
+  // region: nightvaluechanged
+  // focus: nightValueChanged
   nightValueChanged(night, previous) {
     this.record(`Night ${shown(night)}, previous ${shown(previous)}.`)
     this.paint()
     this.writeQuery()
   }
+  // endregion: nightvaluechanged
 
   chooseKingston() {
     this.userChanged = true

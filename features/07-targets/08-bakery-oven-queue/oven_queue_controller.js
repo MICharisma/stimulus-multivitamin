@@ -14,25 +14,37 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: element-before
+  // focus: before(loaf)
   moveEarlier({ currentTarget }) {
     const loaf = currentTarget.closest("[data-oven-queue-target~='loaf']")
     loaf.previousElementSibling?.before(loaf)
     this.render()
   }
+  // endregion: element-before
 
+  // region: classlist
+  // focus: "visual-front"
   showCiabattaFirst() {
     this.element.classList.add("visual-front")
     this.render()
     this.visualNoteTarget.textContent = `The rack paints Ciabatta first. Target order: ${[...this].join(", ")}.`
   }
+  // endregion: classlist
 
+  // region: spread
+  // focus: [...this]
   render() {
     this.pullOrderTarget.textContent = `Pull order: ${[...this].join(", ")}.`
   }
+  // endregion: spread
 
   // Walks loafTargets on every spread, so [...this] is always the
   // current pull order.
+  // region: symbol-iterator
+  // focus: Symbol.iterator
   *[Symbol.iterator]() {
     for (const { dataset } of this.loafTargets) yield dataset.loafName
   }
+  // endregion: symbol-iterator
 }

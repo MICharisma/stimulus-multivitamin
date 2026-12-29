@@ -19,17 +19,26 @@ export default class extends Controller {
   }
 
   flagFirst() {
+    // region: urgentclass
+    // focus: urgentClass
     this.flagTarget.classList.add(this.urgentClass)
+    // endregion: urgentclass
     this.render()
   }
 
   flagStack() {
+    // region: urgentclasses
+    // focus: ...this.urgentClasses
     this.flagTarget.classList.add(...this.urgentClasses)
+    // endregion: urgentclasses
     this.render()
   }
 
   clearStack() {
+    // region: classlist-remove
+    // focus: classList.remove
     this.flagTarget.classList.remove(...this.urgentClasses)
+    // endregion: classlist-remove
     this.render()
   }
 

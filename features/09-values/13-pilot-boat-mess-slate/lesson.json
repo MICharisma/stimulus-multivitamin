@@ -1,0 +1,82 @@
+{
+  "title": "Pilot boat mess slate",
+  "source": "mess_slate_controller.js",
+  "steps": [
+    {
+      "label": "Give a numeric batch and a string lot distinct types",
+      "api": "static values",
+      "regions": [
+        {
+          "name": "static-values",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Put the same padded code on both attributes",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "index.html#data-value",
+          "role": "primary"
+        },
+        {
+          "name": "static-values",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Rewrite only the numeric code",
+      "api": "batchCodeValue",
+      "regions": [
+        {
+          "name": "batchcodevalue",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add chowder without mutating a temporary list",
+      "api": "menuValue",
+      "regions": [
+        {
+          "name": "menuvalue",
+          "role": "primary"
+        },
+        {
+          "name": "static-values",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Close the galley with an explicit false",
+      "api": "galleyOpenValue",
+      "regions": [
+        {
+          "name": "galleyopenvalue",
+          "role": "primary"
+        },
+        {
+          "name": "menuvalue",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the radio’s separate menu declaration",
+      "api": "Array",
+      "regions": [
+        {
+          "name": "radio_order_controller.js#array",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

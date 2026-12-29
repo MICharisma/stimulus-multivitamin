@@ -14,14 +14,20 @@ export default class extends Controller {
     this.readingTarget.textContent = "Horn wire is quiet."
   }
 
+  // region: throw
+  // focus: throw
   sound() {
     this.readingTarget.textContent = "Horn started."
     throw new Error("horn cable parted")
   }
+  // endregion: throw
 
+  // region: async
+  // focus: async
   async fetchTide() {
     this.readingTarget.textContent = "Tide fetch started."
     await Promise.resolve()
     throw new Error("range lost")
   }
+  // endregion: async
 }

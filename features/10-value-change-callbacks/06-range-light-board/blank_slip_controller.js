@@ -23,7 +23,10 @@ export default class extends Controller {
   }
 
   eraseName() {
+    // region: namevalue
+    // focus: undefined
     this.nameValue = undefined
+    // endregion: namevalue
     this.record("Erased the name.")
   }
 

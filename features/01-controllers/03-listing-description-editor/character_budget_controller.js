@@ -18,8 +18,11 @@ export default class extends Controller {
     this.update()
   }
 
+  // region: value
+  // focus: this.limitValue
   update() {
     const charactersRemaining = this.limitValue - this.fieldTarget.value.length
+  // endregion: value
 
     if (charactersRemaining >= 0) {
       this.remainingTarget.textContent = `${charactersRemaining} of ${this.limitValue} characters left`

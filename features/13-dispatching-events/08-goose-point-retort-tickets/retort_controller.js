@@ -12,9 +12,15 @@ export default class extends Controller {
   static targets = ["reading"]
 
   cookBatch() {
+    // region: dispatch
+    // focus: dispatch
     const detail = { batch: 14, psi: 15 }
     const event = this.dispatch("cooked", { detail })
+    // endregion: dispatch
+    // region: event-params
+    // focus: event.params
     const lot = event.params.lotCode
     this.readingTarget.textContent = `type ${event.type}. psi ${event.detail.psi}. returned belt ${event.params.belt}. returned hold ${String(event.params.hold)}. returned lot ${lot} ${typeof lot}.`
+    // endregion: event-params
   }
 }

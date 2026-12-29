@@ -1,0 +1,58 @@
+{
+  "title": "Bakery preorder window",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Supply the rye quantity and a false slicing flag",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Use an explicit null for the chocolate gift note",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-param",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish a null gift note from a missing one",
+      "api": "Object.hasOwn",
+      "regions": [
+        {
+          "name": "bakery_order_controller.js#object-hasown",
+          "role": "primary"
+        },
+        {
+          "name": "data-param-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Choose the nut-free or slicing line by key presence",
+      "api": "Object.hasOwn",
+      "regions": [
+        {
+          "name": "bakery_order_controller.js#object-hasown-4",
+          "role": "primary"
+        },
+        {
+          "name": "bakery_order_controller.js#object-hasown",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

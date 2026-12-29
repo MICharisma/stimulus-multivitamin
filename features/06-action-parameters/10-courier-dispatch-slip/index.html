@@ -69,12 +69,15 @@
             <dt>Stops</dt><dd>4</dd>
             <dt>Radio</dt><dd>North dock, priority</dd>
           </dl>
+          <!-- region: data-param -->
+          <!-- focus: route-code-param -->
           <button type="button"
                   data-action="dispatch-slip#send courier-radio#announce"
                   data-dispatch-slip-route-code-param="NORTH"
                   data-dispatch-slip-stop-count-param="4"
                   data-courier-radio-channel-name-param="North dock"
                   data-courier-radio-priority-param="true">
+          <!-- endregion: data-param -->
             Send the slip
           </button>
           <p class="log-line" data-dispatch-slip-target="slipLog" aria-live="polite">The slip has not been sent.</p>

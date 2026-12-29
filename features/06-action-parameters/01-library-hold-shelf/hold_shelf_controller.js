@@ -12,17 +12,26 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["slip", "summary"]
 
+  // region: event-params
+  // focus: patronName
   pullHold(event) {
     const { patronName, callNumber, pickupBy, title } = event.params
     const keys = Object.keys(event.params).sort().join(", ")
     const patron = patronName === undefined ? "patronName is missing" : patronName
     this.summaryTarget.textContent = `Pulled ${title} for ${patron}, call number ${callNumber}, pickup by ${pickupBy}. Params: ${this.describeParams(event.params)}. Keys: ${keys}.`
+  // endregion: event-params
     this.slipTarget.hidden = false
   }
 
+  // region: object-entries
+  // focus: Object.entries
   describeParams(params) {
-    return Object.keys(params).sort().map((key) => `${key} (${kindOf(params[key])}) ${show(params[key])}`).join("; ")
+    return Object.entries(params)
+      .sort(([left], [right]) => left.localeCompare(right))
+      .map(([key, value]) => `${key} (${kindOf(value)}) ${show(value)}`)
+      .join("; ")
   }
+  // endregion: object-entries
 }
 
 function kindOf(value) {

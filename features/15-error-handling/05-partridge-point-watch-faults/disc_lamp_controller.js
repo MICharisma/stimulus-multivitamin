@@ -15,7 +15,10 @@ export default class extends Controller {
   }
 
   disconnect() {
+    // region: throw-4
+    // focus: throw
     throw new Error("disconnect wick failed")
+    // endregion: throw-4
   }
 
   trim() {

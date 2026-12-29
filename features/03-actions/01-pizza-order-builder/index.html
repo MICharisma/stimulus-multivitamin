@@ -77,10 +77,13 @@
     </header>
 
     <main>
+      <!-- region: data-action -->
+      <!-- focus: pizza-order#placeOrder -->
       <form class="scenario" data-controller="pizza-order" data-action="pizza-order#placeOrder"
             data-pizza-order-topping-limit-value="5" data-pizza-order-topping-price-cents-value="175"
             data-pizza-order-note-limit-value="140"
             data-pizza-order-last-order-value='{"size":"large","crust":"thin","toppings":["soppressata","hot-honey","basil"],"quantity":2,"kitchenNote":"Well done, please. Cut in squares."}'>
+      <!-- endregion: data-action -->
         <h2>Forno Rosa · Build your pie</h2>
 
         <div class="order-layout">
@@ -94,7 +97,10 @@
               </div>
               <div class="field-row">
                 <label for="crust">Crust</label>
+                <!-- region: data-action-2 -->
+                <!-- focus: pizza-order#chooseCrust -->
                 <select id="crust" name="crust" data-pizza-order-target="crust" data-action="pizza-order#chooseCrust">
+                <!-- endregion: data-action-2 -->
                   <option value="hand-tossed" data-surcharge-cents="0">Hand-tossed</option>
                   <option value="thin" data-surcharge-cents="0">Thin and crisp</option>
                   <option value="sourdough" data-surcharge-cents="150">Sourdough (+$1.50)</option>
@@ -109,7 +115,10 @@
             <fieldset>
               <legend>Toppings · $1.75 each</legend>
               <div class="topping-choices">
+                <!-- region: data-action-3 -->
+                <!-- focus: pizza-order#toggleTopping -->
                 <label><input type="checkbox" name="toppings" value="soppressata" data-pizza-order-target="topping" data-action="pizza-order#toggleTopping"> Spicy soppressata</label>
+                <!-- endregion: data-action-3 -->
                 <label><input type="checkbox" name="toppings" value="mushrooms" data-pizza-order-target="topping" data-action="pizza-order#toggleTopping"> Roasted mushrooms</label>
                 <label><input type="checkbox" name="toppings" value="fennel-sausage" data-pizza-order-target="topping" data-action="pizza-order#toggleTopping"> Fennel sausage</label>
                 <label><input type="checkbox" name="toppings" value="olives" data-pizza-order-target="topping" data-action="pizza-order#toggleTopping"> Castelvetrano olives</label>

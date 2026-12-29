@@ -14,6 +14,8 @@ import { report, rawAttribute, textOf } from "../../../assets/readout.js"
 
 export default class extends Controller {
   static targets = ["slipName", "reading"]
+  // region: pennyweightsvalue
+  // focus: pennyweightsValue
   static values = { pennyweights: Number }
 
   connect() {
@@ -22,6 +24,7 @@ export default class extends Controller {
       `${textOf(this.slipNameTarget)} pennyweights ${this.pennyweightsValue}.`,
       `Attribute ${rawAttribute(this, "pennyweights", "value", { quoted: true })}.`,
       `hasPennyweightsValue ${this.hasPennyweightsValue}.`
+  // endregion: pennyweightsvalue
     )
   }
 }

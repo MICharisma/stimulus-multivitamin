@@ -7,9 +7,12 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  // region: shouldload
+  // focus: shouldLoad
   static get shouldLoad() {
     return false
   }
+  // endregion: shouldload
 
   static targets = ["reading"]
 

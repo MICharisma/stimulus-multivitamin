@@ -96,7 +96,10 @@
           <span class="rate-key">Weeknights $189 · Friday and Saturday $249 · Two-night minimum · <span style="color: #b3261e; text-decoration: line-through">Sold out</span></span>
           <button type="button" class="quiet" data-stay-dates-target="nextMonthButton" data-action="stay-dates#showNextMonth">Later ›</button>
         </div>
+        <!-- region: pointerleave -->
+        <!-- focus: pointerleave->stay-dates#endPreview -->
         <div class="calendar-months" data-stay-dates-target="calendar" data-action="pointerleave->stay-dates#endPreview"></div>
+        <!-- endregion: pointerleave -->
 
         <div class="stay-fields">
           <label>Check-in <input type="date" name="check_in" data-stay-dates-target="checkInField" data-action="change->stay-dates#typeDates"></label>

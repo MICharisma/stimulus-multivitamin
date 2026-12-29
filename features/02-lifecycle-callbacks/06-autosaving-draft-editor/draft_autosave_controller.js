@@ -21,25 +21,37 @@ export default class extends Controller {
     debounceMilliseconds: { type: Number, default: 1500 },
   }
 
+  // region: initialize
+  // focus: restoreDraft()
   initialize() {
     this.pendingSave = null
     this.submitted = false
     this.restoreDraft()
     this.sessionStartWordCount = this.wordCount
   }
+  // endregion: initialize
 
+  // region: connect
+  // focus: renderWordProgress()
   connect() {
     this.renderWordProgress()
   }
+  // endregion: connect
 
+  // region: disconnect
+  // focus: flushPendingSave()
   disconnect() {
     this.flushPendingSave()
   }
+  // endregion: disconnect
 
+  // region: settimeout
+  // focus: setTimeout
   fieldChanged() {
     clearTimeout(this.pendingSave)
     this.pendingSave = setTimeout(() => this.saveNow(), this.debounceMillisecondsValue)
     this.saveStatusTarget.textContent = "Unsaved changes…"
+  // endregion: settimeout
     this.renderWordProgress()
   }
 

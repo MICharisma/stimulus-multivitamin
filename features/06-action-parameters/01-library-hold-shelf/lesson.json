@@ -1,0 +1,44 @@
+{
+  "title": "Library hold shelf",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Put Marisol’s pickup details on the hold button",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Destructure camel-cased names from the event",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "hold_shelf_controller.js#event-params",
+          "role": "primary"
+        },
+        {
+          "name": "data-param",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pair each slip field with its decoded type",
+      "api": "Object.entries",
+      "regions": [
+        {
+          "name": "hold_shelf_controller.js#object-entries",
+          "role": "primary"
+        },
+        {
+          "name": "hold_shelf_controller.js#event-params",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

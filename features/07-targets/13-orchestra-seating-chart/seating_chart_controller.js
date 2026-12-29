@@ -21,18 +21,26 @@ export default class extends Controller {
   }
 
   readChart() {
+    // region: hasprincipaltarget
+    // focus: hasPrincipalTarget
     const players = this.chairTargets.map((chair) => chair.dataset.playerName)
     const principals = this.principalTargets.map((chair) => chair.dataset.playerName)
     const firstPrincipal = this.hasPrincipalTarget ? this.principalTarget.dataset.playerName : "none"
     const intermission = this.hasIntermissionTarget ? this.intermissionTarget.textContent.trim() : "No intermission"
     const piece = this.hasPieceTitleTarget ? this.pieceTitleTarget.textContent.trim() : "No piece title on this chart"
+    // endregion: hasprincipaltarget
+    // region: hasbenchblueprinttarget
+    // focus: hasBenchBlueprintTarget
     const blueprintChairs = this.hasBenchBlueprintTarget
       ? this.benchBlueprintTarget.content.querySelectorAll("[data-seating-chart-target~='chair']").length
       : 0
+    // endregion: hasbenchblueprinttarget
     this.statusTarget.textContent = `${this.element.dataset.chartName}: ${piece}. Players: ${players.join(", ")}. Principals: ${principals.join(", ")}. First principal: ${firstPrincipal}. ${intermission}. Blueprint chairs not seated: ${blueprintChairs}.`
   }
 
   showSection(event) {
+    // region: chairtargets
+    // focus: chairTargets
     const section = event.currentTarget.dataset.section
     this.chairTargets.forEach((chair) => {
       chair.hidden = chair.dataset.section !== section
@@ -41,6 +49,7 @@ export default class extends Controller {
       .filter((chair) => chair.dataset.section === section)
       .map((chair) => chair.dataset.playerName)
     this.statusTarget.textContent = `${this.element.dataset.chartName} ${section}: ${names.join(", ")}.`
+    // endregion: chairtargets
   }
 
   moveEarlier(event) {

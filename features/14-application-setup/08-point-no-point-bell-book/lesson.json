@@ -1,0 +1,58 @@
+{
+  "title": "Point No Point bell book",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Limit the application to the bell book",
+      "api": "Application.start",
+      "regions": [
+        {
+          "name": "application-start",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Find bells inside and outside the book",
+      "api": "getElementById",
+      "regions": [
+        {
+          "name": "bell_book_controller.js#getelementbyid",
+          "role": "primary"
+        },
+        {
+          "name": "application-start",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Ask for the inner bell and a second controller on the outer one",
+      "api": "getControllerForElementAndIdentifier",
+      "regions": [
+        {
+          "name": "bell_book_controller.js#getcontrollerforelementandidentifier",
+          "role": "primary"
+        },
+        {
+          "name": "bell_book_controller.js#getelementbyid",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare a wrong identifier with the unobserved shore",
+      "api": "getControllerForElementAndIdentifier",
+      "regions": [
+        {
+          "name": "bell_book_controller.js#getcontrollerforelementandidentifier-4",
+          "role": "primary"
+        },
+        {
+          "name": "bell_book_controller.js#getcontrollerforelementandidentifier",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

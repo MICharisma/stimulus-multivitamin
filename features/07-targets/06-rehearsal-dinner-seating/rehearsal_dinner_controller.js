@@ -21,15 +21,24 @@ export default class extends Controller {
     const guestName = this.guestNameTarget.value.trim()
     const tableNumber = this.tableNumberTarget.value.trim()
     if (!guestName || !tableNumber) return
+    // region: htmltemplateelement-content
+    // focus: content.cloneNode
     const fragment = this.cardBlueprintTarget.content.cloneNode(true)
     const card = fragment.querySelector("[data-rehearsal-dinner-target~='guest']")
+    // endregion: htmltemplateelement-content
+    // region: dataset
+    // focus: dataset.tableNumber
     card.dataset.guestName = guestName
     card.dataset.tableNumber = tableNumber
     card.querySelector("[data-guest-label]").textContent = `${guestName} at table ${tableNumber}`
     const excuse = card.querySelector("button")
     excuse.textContent = `Excuse ${guestName}`
+    // endregion: dataset
+    // region: tablelisttarget
+    // focus: tableListTarget
     this.tableListTarget.append(card)
     this.render()
+    // endregion: tablelisttarget
   }
 
   excuseGuest(event) {
@@ -37,10 +46,13 @@ export default class extends Controller {
     this.render()
   }
 
+  // region: guesttargets
+  // focus: guestTargets
   render() {
     const seated = this.guestTargets.map((guest) => `${guest.dataset.guestName} at table ${guest.dataset.tableNumber}`)
     const blueprintGuests = this.cardBlueprintTarget.content.querySelectorAll("[data-rehearsal-dinner-target~='guest']").length
     const seatedText = seated.length ? seated.join(", ") : "no one"
     this.statusTarget.textContent = `Seated: ${seatedText}. Guests inside the blueprint: ${blueprintGuests}, and guestTargets does not include them.`
   }
+  // endregion: guesttargets
 }

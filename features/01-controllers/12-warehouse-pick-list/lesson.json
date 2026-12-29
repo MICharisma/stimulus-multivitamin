@@ -1,0 +1,72 @@
+{
+  "title": "Warehouse pick list",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Put the list and scanner on the same element",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Find the sibling list before sending a scan",
+      "api": "getControllerForElementAndIdentifier",
+      "regions": [
+        {
+          "name": "barcode_scanner_controller.js#getcontrollerforelementandidentifier",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Ask each pick line for its own state",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "pick_list_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "barcode_scanner_controller.js#getcontrollerforelementandidentifier",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check that the active bin holds this barcode",
+      "api": "Array.includes",
+      "regions": [
+        {
+          "name": "pick_list_controller.js#array-includes",
+          "role": "primary"
+        },
+        {
+          "name": "pick_list_controller.js#target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Update both quantity and tote weight",
+      "api": "Optional chaining",
+      "regions": [
+        {
+          "name": "pick_list_controller.js#optional-chaining",
+          "role": "primary"
+        },
+        {
+          "name": "pick_list_controller.js#array-includes",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

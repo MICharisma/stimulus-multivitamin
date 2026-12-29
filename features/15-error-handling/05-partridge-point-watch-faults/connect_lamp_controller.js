@@ -11,7 +11,10 @@ export default class extends Controller {
 
   connect() {
     this.readingTarget.textContent = "Connect lamp entered connect."
+    // region: throw
+    // focus: throw
     throw new Error("connect wick failed")
+    // endregion: throw
   }
 
   trim() {

@@ -24,22 +24,31 @@ export default class extends Controller {
     this.show(this.frameTargets.indexOf(frameButton))
   }
 
+  // region: preventdefault
+  // focus: preventDefault
   showPrevious(event) {
     event.preventDefault()
     this.show(this.selectedIndex - 1)
   }
+  // endregion: preventdefault
 
+  // region: keydown-right
+  // focus: selectedIndex
   showNext(event) {
     event.preventDefault()
     this.show(this.selectedIndex + 1)
   }
+  // endregion: keydown-right
 
+  // region: remainder
+  // focus: % count
   show(index) {
     const count = this.frameTargets.length
     this.selectedIndex = (index + count) % count
     const frameButton = this.frameTargets[this.selectedIndex]
     this.viewerTarget.src = frameButton.querySelector("img").src
     this.viewerTarget.alt = frameButton.dataset.frameAlt
+  // endregion: remainder
     this.frameNumberTarget.textContent = `Frame ${frameButton.dataset.frameNumber}`
     this.captionTarget.textContent = frameButton.dataset.frameCaption
     this.statusTarget.textContent = `${frameButton.dataset.frameCaption} · ${frameButton.dataset.frameExposure}`

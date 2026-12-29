@@ -65,8 +65,11 @@
         <h2>Oakridge Pharmacy · 7-day blister pack</h2>
         <p class="patient-meta">Harold Quimby · DOB 14 Mar 1948 · Pack starting Monday 13 Oct</p>
 
+        <!-- region: keydown-home -->
+        <!-- focus: keydown.home -->
         <div class="pack-tabs" role="tablist" aria-label="Times of day"
              data-action="keydown.left->medication-pack#movePrevious keydown.right->medication-pack#moveNext keydown.home->medication-pack#moveFirst keydown.end->medication-pack#moveLast keydown.space->medication-pack#activateFocused keydown.enter->medication-pack#activateFocused">
+        <!-- endregion: keydown-home -->
           <button type="button" role="tab" id="pack-tab-morning" data-medication-pack-target="tab" data-action="medication-pack#selectTab" aria-controls="pack-panel-morning" aria-selected="true" tabindex="0">Morning</button>
           <button type="button" role="tab" id="pack-tab-noon" data-medication-pack-target="tab" data-action="medication-pack#selectTab" aria-controls="pack-panel-noon" aria-selected="false" tabindex="-1">Noon</button>
           <button type="button" role="tab" id="pack-tab-evening" data-medication-pack-target="tab" data-action="medication-pack#selectTab" aria-controls="pack-panel-evening" aria-selected="false" tabindex="-1">Evening</button>

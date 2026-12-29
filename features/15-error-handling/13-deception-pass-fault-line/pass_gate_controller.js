@@ -40,6 +40,9 @@ export default class extends Controller {
 
   partRope() {
     this.ropeTarget.textContent = "Rope let go."
+    // region: throw
+    // focus: "rope parted"
     throw "rope parted"
+    // endregion: throw
   }
 }

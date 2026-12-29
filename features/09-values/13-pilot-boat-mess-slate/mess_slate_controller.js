@@ -18,6 +18,8 @@ import { report, rawAttribute, listOr } from "../../../assets/readout.js"
 
 export default class extends Controller {
   static targets = ["reading"]
+  // region: static-values
+  // focus: batchCode: Number
   static values = {
     watchName: String,
     boatName: { type: String, default: "Mary Jane" },
@@ -29,18 +31,25 @@ export default class extends Controller {
     tideNote: Object,
     allergenNote: String
   }
+  // endregion: static-values
 
   connect() {
     this.render()
   }
 
   addChowder() {
+    // region: menuvalue
+    // focus: ...this.menuValue
     this.menuValue = [...this.menuValue, "chowder"]
+    // endregion: menuvalue
     this.render()
   }
 
   closeGalley() {
+    // region: galleyopenvalue
+    // focus: galleyOpenValue
     this.galleyOpenValue = false
+    // endregion: galleyopenvalue
     this.render()
   }
 
@@ -50,7 +59,10 @@ export default class extends Controller {
   }
 
   rewriteBatch() {
+    // region: batchcodevalue
+    // focus: batchCodeValue
     this.batchCodeValue = this.batchCodeValue
+    // endregion: batchcodevalue
     this.render()
   }
 

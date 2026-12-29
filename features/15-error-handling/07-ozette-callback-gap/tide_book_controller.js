@@ -15,6 +15,8 @@ export default class extends Controller {
     this.serial = 0
   }
 
+  // region: sliptargetconnected
+  // focus: slipTargetConnected
   slipTargetConnected(slip) {
     this.serial += 1
     slip.textContent = `Slip ${this.serial} numbered.`
@@ -22,6 +24,7 @@ export default class extends Controller {
       throw new Error("slip card tore")
     }
   }
+  // endregion: sliptargetconnected
 
   addSlip(event) {
     const slip = document.createElement("p")

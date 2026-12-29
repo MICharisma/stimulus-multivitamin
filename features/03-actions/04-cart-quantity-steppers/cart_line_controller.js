@@ -20,9 +20,12 @@ export default class extends Controller {
     this.quantityValue = Math.max(1, this.quantityValue - 1)
   }
 
+  // region: value
+  // focus: Math.min
   increment() {
     this.quantityValue = Math.min(this.stockValue, this.quantityValue + 1)
   }
+  // endregion: value
 
   // While the shopper types, an empty or out-of-range field keeps the last
   // good quantity. Leaving the field (change) puts that quantity back in it.

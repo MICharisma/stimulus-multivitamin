@@ -9,7 +9,10 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  // region: static-outlets-2
+  // focus: static outlets
   static outlets = ["lamp"]
+  // endregion: static-outlets-2
   static targets = ["reading"]
 
   connect() {

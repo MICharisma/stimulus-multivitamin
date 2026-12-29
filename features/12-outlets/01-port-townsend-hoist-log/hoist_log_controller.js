@@ -12,7 +12,10 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  // region: static-outlets
+  // focus: static outlets
   static outlets = ["winch"]
+  // endregion: static-outlets
   static targets = ["reading"]
 
   connect() {
@@ -20,7 +23,10 @@ export default class extends Controller {
   }
 
   easeWinch() {
+    // region: winchoutlet
+    // focus: winchOutlet
     const strain = this.winchOutlet.ease()
+    // endregion: winchoutlet
     this.render(`eased to ${strain}.`)
   }
 
@@ -29,9 +35,12 @@ export default class extends Controller {
     const label = winch.labelTarget.textContent.trim()
     this.readingTarget.textContent = [
       `${label} strain ${winch.strainValue}.`,
+      // region: winchoutletelement
+      // focus: winchOutletElement
       `hasWinchOutlet ${this.hasWinchOutlet}.`,
       `Outlet ${this.winchOutletElement.id}.`,
       `Outlets ${this.winchOutlets.length}.`,
+      // endregion: winchoutletelement
       `Elements ${this.winchOutletElements.length}.`,
       reason
     ].join(" ")

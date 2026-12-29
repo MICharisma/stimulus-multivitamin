@@ -112,12 +112,17 @@ export default class extends Controller {
     )
   }
 
+  // region: instanceof
+  // focus: instanceof sectionClass
   sumOver(sections, sectionClass, readAmount) {
     return sections
       .filter((section) => section instanceof sectionClass)
       .reduce((runningTotal, section) => runningTotal + readAmount(section), 0)
   }
+  // endregion: instanceof
 
+  // region: application-controllers
+  // focus: instanceof SectionController
   get sections() {
     return this.application.controllers
       .filter((controller) => controller instanceof SectionController && this.element.contains(controller.element))
@@ -125,4 +130,5 @@ export default class extends Controller {
         first.element.compareDocumentPosition(second.element) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1
       )
   }
+  // endregion: application-controllers
 }

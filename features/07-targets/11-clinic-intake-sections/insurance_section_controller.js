@@ -9,13 +9,19 @@
  */
 import IntakeSectionController from "./intake_section_controller.js"
 
+// region: extends
+// focus: extends IntakeSectionController
 export default class extends IntakeSectionController {
   static targets = ["memberId"]
 
+// endregion: extends
+  // region: super
+  // focus: super.summarize()
   summarize() {
     const inherited = this.hasHeadingTarget && this.fieldTargets.length > 0
     const stray = this.element.querySelector("[data-intake-section-target='heading']")
     super.summarize()
     this.summaryTarget.textContent += ` Member id ${this.memberIdTarget.value}. Inherited heading and fields: ${inherited ? "yes" : "no"}. Stray parent heading ignored: ${stray.textContent.trim()}.`
+  // endregion: super
   }
 }

@@ -28,9 +28,12 @@ export default class extends Controller {
     this.scan()
   }
 
+  // region: target
+  // focus: this.fieldTarget
   scan() {
     const lowercaseCopy = this.fieldTarget.value.toLowerCase()
     const matches = FLAGGED_PHRASES.filter(({ phrase }) => lowercaseCopy.includes(phrase))
+  // endregion: target
 
     this.findingsTarget.replaceChildren(
       ...matches.map(({ phrase, suggestion }) => {

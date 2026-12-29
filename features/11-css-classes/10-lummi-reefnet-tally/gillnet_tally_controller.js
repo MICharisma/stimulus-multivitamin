@@ -10,7 +10,10 @@ import { Controller } from "@hotwired/stimulus"
 import { report, textOf } from "../../../assets/readout.js"
 
 export default class extends Controller {
+  // region: static-classes
+  // focus: static classes
   static classes = ["overLimit"]
+  // endregion: static-classes
   static targets = ["boatName", "reading"]
 
   connect() {
@@ -18,7 +21,10 @@ export default class extends Controller {
   }
 
   markOverLimit() {
+    // region: overlimitclass
+    // focus: overLimitClass
     this.element.classList.add(this.overLimitClass)
+    // endregion: overlimitclass
     this.render()
   }
 

@@ -36,6 +36,8 @@
         }
       }
     </script>
+    <!-- region: application-handleerror -->
+    <!-- focus: detail.controller -->
     <script type="module">
       import { Application } from "@hotwired/stimulus"
       import BayTileController from "./bay_tile_controller.js"
@@ -58,6 +60,7 @@
       application.register("bay-tile", BayTileController)
       application.register("tile-clerk", ClerkController)
     </script>
+    <!-- endregion: application-handleerror -->
   </head>
   <body>
     <header class="masthead">

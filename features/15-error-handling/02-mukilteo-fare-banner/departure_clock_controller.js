@@ -13,7 +13,10 @@ export default class extends Controller {
     this.readingTarget.textContent = "Clock reads 14:10."
   }
 
+  // region: target
+  // focus: readingTarget
   advance() {
     this.readingTarget.textContent = "Clock reads 14:40."
   }
+  // endregion: target
 }

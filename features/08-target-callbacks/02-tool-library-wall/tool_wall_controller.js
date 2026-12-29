@@ -18,6 +18,8 @@ export default class extends Controller {
     this.callbackNames = []
   }
 
+  // region: connect
+  // focus: connect
   connect() {
     this.opened = true
     this.openings += 1
@@ -25,27 +27,37 @@ export default class extends Controller {
     this.openingsTarget.textContent = `Opens: ${this.openings}.`
     this.statusTarget.textContent = `The wall opened with ${names}.`
   }
+  // endregion: connect
 
+  // region: tooltargetconnected
+  // focus: toolTargetConnected
   toolTargetConnected(tool) {
     const when = this.opened ? "checked in after the wall opened" : "on the wall at open"
     tool.querySelector("[data-tool-stamp]").textContent = when
     this.callbackNames.push(tool.dataset.toolName)
     this.callbackLogTarget.textContent = `Callbacks: ${this.callbackNames.join(", ")}.`
   }
+  // endregion: tooltargetconnected
 
   checkIn() {
     const toolName = this.toolNameTarget.value.trim()
     if (!toolName) return
     const tool = document.createElement("li")
     tool.dataset.toolName = toolName
+    // region: setattribute
+    // focus: setAttribute
     tool.setAttribute("data-tool-wall-target", "tool")
+    // endregion: setattribute
     const name = document.createElement("span")
     name.textContent = toolName
     const stamp = document.createElement("span")
     stamp.setAttribute("data-tool-stamp", "")
     stamp.textContent = "waiting for the callback"
     tool.append(name, " ", stamp)
+    // region: element-append
+    // focus: wallTarget.append
     this.wallTarget.append(tool)
     this.statusTarget.textContent = `Hanging ${toolName}. Callback has run: no. Opens: ${this.openings}.`
+    // endregion: element-append
   }
 }

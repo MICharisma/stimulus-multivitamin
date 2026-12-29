@@ -38,6 +38,8 @@ export default class extends Controller {
     this.element.focus()
   }
 
+  // region: keyboardevent-key
+  // focus: event.key
   bumpQuantity(event) {
     event.preventDefault()
     const delta = event.key === "+" || event.key === "=" ? 25 : -25
@@ -46,16 +48,23 @@ export default class extends Controller {
     this.renderScale()
     this.statusTarget.textContent = `${this.catalogItem.name} is ${this.quantityLabel}.`
   }
+  // endregion: keyboardevent-key
 
+  // region: keydown-0
+  // focus: typingBuffer
   typeDigit(event) {
     event.preventDefault()
     this.typingBuffer += event.key
     this.applyBuffer()
   }
+  // endregion: keydown-0
 
+  // region: keydown-dot
+  // focus: typingBuffer.includes
   typeDot(event) {
     event.preventDefault()
     if (this.typingBuffer.includes(".")) return
+  // endregion: keydown-dot
     this.typingBuffer = this.typingBuffer === "" ? "0." : `${this.typingBuffer}.`
     this.applyBuffer()
   }

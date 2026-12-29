@@ -15,25 +15,37 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["slip", "comparison"]
 
+  // region: queryselectorall
+  // focus: querySelectorAll
   connect() {
     this.tokenListAtConnect = this.element.querySelectorAll("[data-request-desk-target~='slip']")
   }
+  // endregion: queryselectorall
 
   compare() {
+    // region: sliptargets
+    // focus: slipTargets
     const targets = labels(this.slipTargets)
     const exact = labels(this.element.querySelectorAll('[data-request-desk-target="slip"]'))
     const token = labels(this.element.querySelectorAll("[data-request-desk-target~='slip']"))
     this.comparisonTarget.textContent = `Targets: ${targets}. Exact query: ${exact}. Token query: ${token}.`
+    // endregion: sliptargets
   }
 
   fileTaxLien() {
+    // region: insertbefore
+    // focus: insertBefore
     const slip = document.createElement("article")
     slip.dataset.slipLabel = "Tax lien"
     slip.textContent = "Tax lien"
     slip.setAttribute("data-request-desk-target", "slip")
     this.element.insertBefore(slip, this.comparisonTarget)
+    // endregion: insertbefore
+    // region: sliptargets-5
+    // focus: slipTargets
     const targets = labels(this.slipTargets)
     const cached = labels(this.tokenListAtConnect)
+    // endregion: sliptargets-5
     this.comparisonTarget.textContent = `Targets: ${targets}. Token list saved at connect: ${cached}.`
   }
 }

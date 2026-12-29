@@ -1,0 +1,64 @@
+{
+  "title": "Canal lock queue",
+  "source": "lock_queue_controller.js",
+  "steps": [
+    {
+      "label": "Move a boat earlier within the queue",
+      "api": "insertBefore",
+      "regions": [
+        {
+          "name": "insertbefore",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Ask whether the boat is still in the lock",
+      "api": "boatTargetDisconnected",
+      "regions": [
+        {
+          "name": "boattargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "insertbefore",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Count another passage on reentry",
+      "api": "boatTargetConnected",
+      "regions": [
+        {
+          "name": "boattargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "boattargetdisconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send the grain boat outside the lock",
+      "api": "Element.append",
+      "regions": [
+        {
+          "name": "element-append",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare moving the entire queue",
+      "api": "Element.append",
+      "regions": [
+        {
+          "name": "element-append-5",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

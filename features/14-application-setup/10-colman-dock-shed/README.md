@@ -24,7 +24,8 @@ controller attribute, and it sits inside the dock.
 
 | File | Role |
 | --- | --- |
-| [`index.html`](index.html) | Page, dock, and shed applications |
+| [`index.html`](index.html) | Import map, controls and controller elements |
+| [`application.js`](application.js) | Page, dock, and shed applications |
 | [`pier_lamp_controller.js`](pier_lamp_controller.js) | Shared by the page and the dock |
 | [`street_clock_controller.js`](street_clock_controller.js) | Page only |
 | [`shed_lamp_controller.js`](shed_lamp_controller.js) | Shed schema |

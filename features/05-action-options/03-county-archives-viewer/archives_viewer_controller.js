@@ -20,14 +20,20 @@ export default class extends Controller {
     this.statusTarget.textContent = "Opened Ordinance 1974-12, Harbor Street paving."
   }
 
+  // region: target
+  // focus: target === currentTarget
   dismiss({ target, currentTarget }) {
     this.overlayTarget.hidden = true
     this.statusTarget.textContent = target === currentTarget
       ? "Closed from the overlay itself. :self saw event.target === the overlay."
       : "Closed from Close. That control omits :self, so a child click is allowed."
   }
+  // endregion: target
 
+  // region: currenttarget
+  // focus: child.dataset
   noteChildClick({ currentTarget: child }) {
     this.statusTarget.textContent = `Clicked ${child.dataset.childLabel} (a child of the overlay). :self skipped dismiss(), so the viewer stayed open.`
   }
+  // endregion: currenttarget
 }

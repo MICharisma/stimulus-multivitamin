@@ -79,8 +79,11 @@
     </header>
 
     <main>
+      <!-- region: customevent -->
+      <!-- focus: star-rating:rated -->
       <form class="scenario review-form" data-controller="product-review"
             data-action="star-rating:rated->product-review#updateSummary focusin->product-review#highlightAspect focusout->product-review#clearHighlight submit->product-review#submitReview">
+      <!-- endregion: customevent -->
         <h2>Bramble &amp; Birch · Review your purchase</h2>
         <div class="product-summary">
           <div class="product-swatch" aria-hidden="true"></div>
@@ -89,9 +92,12 @@
 
         <div class="review-aspect" data-product-review-target="aspect" data-controller="star-rating" data-star-rating-aspect-value="overall">
           <label id="overall-label">Overall</label>
+          <!-- region: pointermove -->
+          <!-- focus: pointermove->star-rating#showPreview -->
           <span class="star-row" tabindex="0" role="slider" aria-labelledby="overall-label" aria-valuemin="0" aria-valuemax="5"
                 data-star-rating-target="stars"
                 data-action="pointermove->star-rating#showPreview pointerleave->star-rating#endPreview click->star-rating#chooseRating keydown->star-rating#adjustWithKeys focus->star-rating#showKeyboardHint blur->star-rating#hideKeyboardHint"></span>
+          <!-- endregion: pointermove -->
           <span class="rating-readout" data-star-rating-target="readout"></span>
           <p class="keyboard-hint" data-star-rating-target="keyboardHint" hidden>Arrow keys change the rating by half a star.</p>
           <input type="hidden" name="rating_overall" data-aspect-label="Overall" value="0" data-star-rating-target="valueField" data-product-review-target="ratingField">

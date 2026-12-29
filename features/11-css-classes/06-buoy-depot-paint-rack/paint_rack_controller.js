@@ -18,15 +18,21 @@ export default class extends Controller {
   }
 
   markNunLow() {
+    // region: lowclass
+    // focus: lowClass
     this.nunTarget.classList.remove(this.freshClass)
     this.nunTarget.classList.add(this.lowClass)
+    // endregion: lowclass
     this.render("nun")
   }
 
   markAllFresh() {
     for (const can of this.canTargets) {
+      // region: freshclass
+      // focus: freshClass
       can.classList.remove(this.lowClass)
       can.classList.add(this.freshClass)
+      // endregion: freshclass
     }
     this.render("fresh")
   }

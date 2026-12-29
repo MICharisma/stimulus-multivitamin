@@ -1,0 +1,58 @@
+{
+  "title": "Resizable dashboard tiles",
+  "source": "dashboard_tile_controller.js",
+  "steps": [
+    {
+      "label": "Remember the selected series alongside one observer",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Measure this tile each time it returns",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Choose the layout by width",
+      "api": "Value",
+      "regions": [
+        {
+          "name": "value",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Stop measuring detached tiles",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "value",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

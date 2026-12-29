@@ -19,17 +19,26 @@ export default class extends Controller {
   }
 
   putOnWatch() {
+    // region: litclasses
+    // focus: litClasses
     this.#wear(this.litClasses, { over: this.darkClasses })
+    // endregion: litclasses
   }
 
   secure() {
+    // region: darkclasses
+    // focus: darkClasses
     this.#wear(this.darkClasses, { over: this.litClasses })
+    // endregion: darkclasses
   }
 
+  // region: classlist-remove
+  // focus: classList.remove
   #wear(stack, { over: previous }) {
     this.element.classList.remove(...previous)
     this.element.classList.add(...stack)
     this.render()
+  // endregion: classlist-remove
   }
 
   render() {

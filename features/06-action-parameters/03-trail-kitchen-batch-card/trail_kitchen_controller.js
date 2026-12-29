@@ -11,11 +11,16 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["card", "heading", "ingredients", "nutrition", "allergens"]
 
+  // region: event-params
+  // focus: event.params
   loadBatch(event) {
     const { mealName, ingredients, nutrition, allergens } = event.params
     this.cardTarget.hidden = false
     this.headingTarget.textContent = mealName
+  // endregion: event-params
     this.ingredientsTarget.replaceChildren()
+    // region: array-isarray
+    // focus: Array.isArray
     if (Array.isArray(ingredients)) {
       for (const ingredient of ingredients) {
         const item = document.createElement("li")
@@ -27,12 +32,16 @@ export default class extends Controller {
       item.textContent = `Ingredients stayed a ${kindOf(ingredients)}.`
       this.ingredientsTarget.append(item)
     }
+    // endregion: array-isarray
+    // region: object-hasown
+    // focus: Object.hasOwn
     if (nutrition && typeof nutrition === "object" && !Array.isArray(nutrition)) {
-      const serves = Object.prototype.hasOwnProperty.call(nutrition, "serve_count") ? nutrition.serve_count : "missing"
+      const serves = Object.hasOwn(nutrition, "serve_count") ? nutrition.serve_count : "missing"
       this.nutritionTarget.textContent = `${nutrition.calories} calories for ${serves}. The object key serve_count was not camelized.`
     } else {
       this.nutritionTarget.textContent = `Nutrition stayed a ${kindOf(nutrition)} (${show(nutrition)}), so there is no calorie count.`
     }
+    // endregion: object-hasown
     if (Array.isArray(allergens)) {
       this.allergensTarget.textContent = allergens.length ? `Allergens: ${allergens.join(", ")}.` : "No allergens listed."
     } else {

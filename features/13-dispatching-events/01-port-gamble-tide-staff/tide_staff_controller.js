@@ -12,16 +12,22 @@ export default class extends Controller {
   static targets = ["note"]
 
   postReading() {
+    // region: dispatch
+    // focus: "posted"
     const event = this.dispatch("posted", {
       detail: { station: "Port Gamble", feet: "8.4" }
     })
     this.noteTarget.textContent = `Dispatched ${event.type}.`
+    // endregion: dispatch
   }
 
   changeLine() {
+    // region: dispatch-3
+    // focus: "line-changed"
     const event = this.dispatch("line-changed", {
       detail: { line: "south" }
     })
     this.noteTarget.textContent = `Dispatched ${event.type}.`
+    // endregion: dispatch-3
   }
 }

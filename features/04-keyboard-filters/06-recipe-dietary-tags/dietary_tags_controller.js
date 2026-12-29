@@ -18,12 +18,15 @@ export default class extends Controller {
     this.addDraftAsTag()
   }
 
+  // region: preventdefault
+  // focus: preventDefault
   commitTagAndAdvance(event) {
     if (this.draftTarget.value.trim() === "") return
     event.preventDefault()
     this.addDraftAsTag()
     this.cardTarget.querySelector("button[type='submit']").focus()
   }
+  // endregion: preventdefault
 
   clearDraft(event) {
     event.preventDefault()
@@ -31,15 +34,21 @@ export default class extends Controller {
     this.statusTarget.textContent = "Draft cleared."
   }
 
+  // region: keyboardevent-key
+  // focus: event.key
   commitIfCommaOrBackspace(event) {
     if (event.key === ",") {
       event.preventDefault()
       this.addDraftAsTag()
       return
     }
+  // endregion: keyboardevent-key
+    // region: keyboardevent-key-4
+    // focus: "Backspace"
     if (event.key === "Backspace" && this.draftTarget.value === "" && this.chipTargets.length > 0) {
       this.removeChip(this.chipTargets[this.chipTargets.length - 1])
     }
+    // endregion: keyboardevent-key-4
   }
 
   removeFromButton({ currentTarget: removeButton }) {

@@ -1,0 +1,72 @@
+{
+  "title": "Anacortes pilot importmap",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Assign the pilot application to the window explicitly",
+      "api": "Application.start",
+      "regions": [
+        {
+          "name": "application-start",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read available controller names from the import map",
+      "api": "importmap",
+      "regions": [
+        {
+          "name": "station_loader.js#importmap",
+          "role": "primary"
+        },
+        {
+          "name": "application-start",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Turn nested file paths into identifiers",
+      "api": "replace",
+      "regions": [
+        {
+          "name": "station_loader.js#replace",
+          "role": "primary"
+        },
+        {
+          "name": "station_loader.js#importmap",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Skip pending or already registered controllers",
+      "api": "Set",
+      "regions": [
+        {
+          "name": "station_loader.js#set",
+          "role": "primary"
+        },
+        {
+          "name": "station_loader.js#replace",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Register the module only after its import finishes",
+      "api": "import()",
+      "regions": [
+        {
+          "name": "station_loader.js#import",
+          "role": "primary"
+        },
+        {
+          "name": "station_loader.js#set",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

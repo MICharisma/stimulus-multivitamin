@@ -14,9 +14,12 @@
 import { Controller } from "@hotwired/stimulus"
 import CurrencyFieldController from "../shared/currency_field_controller.js"
 
+// region: controller
+// focus: static targets
 export default class SectionController extends Controller {
   static targets = ["requiredField", "status"]
   static values = { title: String }
+// endregion: controller
 
   connect() {
     const applicationElement = this.element.closest('[data-controller~="mortgage--application"]')
