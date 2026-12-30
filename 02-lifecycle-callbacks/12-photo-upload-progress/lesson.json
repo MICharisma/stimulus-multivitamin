@@ -1,0 +1,58 @@
+{
+  "title": "Photo upload progress",
+  "source": "photo_upload_controller.js",
+  "steps": [
+    {
+      "label": "Recover the upload behind a replacement row",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Make a thumbnail for this rendering",
+      "api": "URL.createObjectURL",
+      "regions": [
+        {
+          "name": "url-createobjecturl",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Subscribe to progress only for this row",
+      "api": "AbortController",
+      "regions": [
+        {
+          "name": "abortcontroller",
+          "role": "primary"
+        },
+        {
+          "name": "url-createobjecturl",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Drop the subscription and free the thumbnail",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "abortcontroller",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

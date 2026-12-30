@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "files": {
+    "mess_slate_controller.js": {
+      "regions": [
+        {
+          "name": "static-values",
+          "startLine": 21,
+          "endLine": 31,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 4,
+            "endLine": 25,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "menuvalue",
+          "startLine": 38,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 22,
+            "endLine": 38,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "galleyopenvalue",
+          "startLine": 43,
+          "endLine": 43,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 9,
+            "endLine": 43,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "batchcodevalue",
+          "startLine": 53,
+          "endLine": 53,
+          "focus": {
+            "startLine": 53,
+            "startColumn": 9,
+            "endLine": 53,
+            "endColumn": 23
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-value",
+          "startLine": 70,
+          "endLine": 80,
+          "focus": {
+            "startLine": 75,
+            "startColumn": 26,
+            "endLine": 75,
+            "endColumn": 42
+          }
+        }
+      ]
+    },
+    "radio_order_controller.js": {
+      "regions": [
+        {
+          "name": "array",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 26,
+            "endLine": 12,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

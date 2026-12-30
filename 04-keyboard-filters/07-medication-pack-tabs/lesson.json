@@ -1,0 +1,58 @@
+{
+  "title": "Medication pack tabs",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Combine arrow navigation with jumps to either end",
+      "api": "keydown.home",
+      "regions": [
+        {
+          "name": "keydown-home",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Move to the first pack tab",
+      "api": "keydown.home",
+      "regions": [
+        {
+          "name": "medication_pack_controller.js#keydown-home-2",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-home",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Wrap arrow movement at the edges",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "medication_pack_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "medication_pack_controller.js#keydown-home-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep only the selected tab in the focus order",
+      "api": "tabIndex",
+      "regions": [
+        {
+          "name": "medication_pack_controller.js#tabindex",
+          "role": "primary"
+        },
+        {
+          "name": "medication_pack_controller.js#target",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

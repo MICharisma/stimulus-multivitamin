@@ -1,0 +1,58 @@
+{
+  "title": "Cattle Point fog logger",
+  "source": "application.js",
+  "steps": [
+    {
+      "label": "Write controller identities into the fog log",
+      "api": "Logger",
+      "regions": [
+        {
+          "name": "logger",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Enable debug output unless the query says zero",
+      "api": "Application.debug",
+      "regions": [
+        {
+          "name": "application-debug",
+          "role": "primary"
+        },
+        {
+          "name": "logger",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Turn off tracing in the same turn",
+      "api": "Application.debug",
+      "regions": [
+        {
+          "name": "application-debug-3",
+          "role": "primary"
+        },
+        {
+          "name": "application-debug",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try the deliberately failing logger",
+      "api": "Application.logger",
+      "regions": [
+        {
+          "name": "application-logger",
+          "role": "primary"
+        },
+        {
+          "name": "application-debug-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

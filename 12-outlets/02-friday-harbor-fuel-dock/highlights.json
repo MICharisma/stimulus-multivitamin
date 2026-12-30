@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-outlet",
+          "startLine": 66,
+          "endLine": 70,
+          "focus": {
+            "startLine": 69,
+            "startColumn": 41,
+            "endLine": 69,
+            "endColumn": 51
+          }
+        }
+      ]
+    },
+    "fuel_dock_controller.js": {
+      "regions": [
+        {
+          "name": "fuelpumpoutletelements",
+          "startLine": 26,
+          "endLine": 27,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 28,
+            "endLine": 26,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "fuelpumpoutlets",
+          "startLine": 30,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 28,
+            "endLine": 30,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "fuelpumpoutletelement",
+          "startLine": 32,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 23,
+            "endLine": 32,
+            "endColumn": 44
+          }
+        }
+      ]
+    }
+  }
+}

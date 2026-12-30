@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "listening_post_controller.js": {
+      "regions": [
+        {
+          "name": "stationtargetconnected",
+          "startLine": 27,
+          "endLine": 31,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 2,
+            "endLine": 27,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "beacontargetconnected",
+          "startLine": 39,
+          "endLine": 43,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 2,
+            "endLine": 39,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "setattribute",
+          "startLine": 51,
+          "endLine": 56,
+          "focus": {
+            "startLine": 55,
+            "startColumn": 14,
+            "endLine": 55,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "array-at",
+          "startLine": 58,
+          "endLine": 63,
+          "focus": {
+            "startLine": 61,
+            "startColumn": 8,
+            "endLine": 61,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "array-reverse",
+          "startLine": 65,
+          "endLine": 69,
+          "focus": {
+            "startLine": 68,
+            "startColumn": 57,
+            "endLine": 68,
+            "endColumn": 71
+          }
+        }
+      ]
+    }
+  }
+}

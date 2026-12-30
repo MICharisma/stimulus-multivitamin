@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "files": {
+    "kite_log_controller.js": {
+      "regions": [
+        {
+          "name": "static-values",
+          "startLine": 12,
+          "endLine": 15,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 2,
+            "endLine": 12,
+            "endColumn": 15
+          }
+        }
+      ]
+    },
+    "ridge_log_controller.js": {
+      "regions": [
+        {
+          "name": "extends",
+          "startLine": 13,
+          "endLine": 15,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 21,
+            "endLine": 13,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "launchedvalue",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 9,
+            "endLine": 22,
+            "endColumn": 22
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-value",
+          "startLine": 62,
+          "endLine": 68,
+          "focus": {
+            "startLine": 65,
+            "startColumn": 13,
+            "endLine": 65,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

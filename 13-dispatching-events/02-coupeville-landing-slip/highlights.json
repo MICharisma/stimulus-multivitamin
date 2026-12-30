@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "slip_caller_controller.js": {
+      "regions": [
+        {
+          "name": "map",
+          "startLine": 11,
+          "endLine": 16,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 2,
+            "endLine": 13,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "prefix",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 20,
+            "endLine": 23,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "dispatch",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 24,
+            "endLine": 24,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "prefix-4",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 18,
+            "endLine": 29,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}

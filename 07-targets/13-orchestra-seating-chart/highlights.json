@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-target",
+          "startLine": 68,
+          "endLine": 68,
+          "focus": {
+            "startLine": 68,
+            "startColumn": 56,
+            "endLine": 68,
+            "endColumn": 78
+          }
+        },
+        {
+          "name": "data-target-3",
+          "startLine": 74,
+          "endLine": 74,
+          "focus": {
+            "startLine": 74,
+            "startColumn": 41,
+            "endLine": 74,
+            "endColumn": 56
+          }
+        }
+      ]
+    },
+    "concert_program_controller.js": {
+      "regions": [
+        {
+          "name": "piecetitletarget",
+          "startLine": 15,
+          "endLine": 18,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 9,
+            "endLine": 16,
+            "endColumn": 25
+          }
+        }
+      ]
+    },
+    "seating_chart_controller.js": {
+      "regions": [
+        {
+          "name": "hasprincipaltarget",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 32,
+            "endLine": 26,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "hasbenchblueprinttarget",
+          "startLine": 29,
+          "endLine": 31,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 33,
+            "endLine": 29,
+            "endColumn": 56
+          }
+        },
+        {
+          "name": "chairtargets",
+          "startLine": 36,
+          "endLine": 43,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 9,
+            "endLine": 37,
+            "endColumn": 21
+          }
+        }
+      ]
+    }
+  }
+}

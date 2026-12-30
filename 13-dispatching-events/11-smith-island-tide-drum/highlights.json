@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "tide_drum_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 9,
+            "endLine": 19,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "target-5",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 28,
+            "endLine": 24,
+            "endColumn": 42
+          }
+        }
+      ]
+    },
+    "tide_striker_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch-2",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 18,
+            "endLine": 21,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 18,
+            "endLine": 27,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "target",
+          "startLine": 28,
+          "endLine": 34,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 8,
+            "endLine": 30,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

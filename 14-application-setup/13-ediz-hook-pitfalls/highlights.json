@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "files": {
+    "application.js": {
+      "regions": [
+        {
+          "name": "application-register",
+          "startLine": 12,
+          "endLine": 15,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 0,
+            "endLine": 13,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "application-register-2",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 14,
+            "endLine": 26,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "instanceof",
+          "startLine": 29,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 34,
+            "endLine": 34,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "application-start",
+          "startLine": 38,
+          "endLine": 39,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 17,
+            "endLine": 38,
+            "endColumn": 46
+          }
+        },
+        {
+          "name": "application-start-6",
+          "startLine": 47,
+          "endLine": 48,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 8,
+            "endLine": 47,
+            "endColumn": 23
+          }
+        }
+      ]
+    },
+    "dark_watch_controller.js": {
+      "regions": [
+        {
+          "name": "shouldload",
+          "startLine": 10,
+          "endLine": 12,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 13,
+            "endLine": 10,
+            "endColumn": 23
+          }
+        }
+      ]
+    }
+  }
+}

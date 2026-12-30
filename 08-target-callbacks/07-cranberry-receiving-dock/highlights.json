@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "receiving_dock_controller.js": {
+      "regions": [
+        {
+          "name": "berrytargetconnected",
+          "startLine": 28,
+          "endLine": 34,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 2,
+            "endLine": 28,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "documentfragment",
+          "startLine": 48,
+          "endLine": 51,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 30,
+            "endLine": 48,
+            "endColumn": 52
+          }
+        },
+        {
+          "name": "innerhtml",
+          "startLine": 55,
+          "endLine": 59,
+          "focus": {
+            "startLine": 55,
+            "startColumn": 20,
+            "endLine": 55,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "insertadjacenthtml",
+          "startLine": 62,
+          "endLine": 65,
+          "focus": {
+            "startLine": 63,
+            "startColumn": 20,
+            "endLine": 63,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "clonenode",
+          "startLine": 67,
+          "endLine": 70,
+          "focus": {
+            "startLine": 68,
+            "startColumn": 59,
+            "endLine": 68,
+            "endColumn": 68
+          }
+        }
+      ]
+    }
+  }
+}

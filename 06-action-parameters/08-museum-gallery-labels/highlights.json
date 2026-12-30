@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 67,
+          "endLine": 69,
+          "focus": {
+            "startLine": 68,
+            "startColumn": 36,
+            "endLine": 68,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "data-param-3",
+          "startLine": 79,
+          "endLine": 79,
+          "focus": {
+            "startLine": 79,
+            "startColumn": 52,
+            "endLine": 79,
+            "endColumn": 74
+          }
+        }
+      ]
+    },
+    "gallery_wall_controller.js": {
+      "regions": [
+        {
+          "name": "event-params",
+          "startLine": 15,
+          "endLine": 19,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 35,
+            "endLine": 16,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "target",
+          "startLine": 21,
+          "endLine": 26,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 21,
+            "endLine": 22,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

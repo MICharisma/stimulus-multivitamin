@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keydown-left",
+          "startLine": 80,
+          "endLine": 80,
+          "focus": {
+            "startLine": 80,
+            "startColumn": 93,
+            "endLine": 80,
+            "endColumn": 105
+          }
+        }
+      ]
+    },
+    "contact_sheet_controller.js": {
+      "regions": [
+        {
+          "name": "preventdefault",
+          "startLine": 27,
+          "endLine": 30,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 10,
+            "endLine": 28,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "keydown-right",
+          "startLine": 32,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 19,
+            "endLine": 34,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "remainder",
+          "startLine": 37,
+          "endLine": 42,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 41,
+            "endLine": 39,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

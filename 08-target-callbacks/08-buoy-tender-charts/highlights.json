@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "buoy_chart_controller.js": {
+      "regions": [
+        {
+          "name": "weakmap",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 26,
+            "endLine": 18,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "buoytargetconnected",
+          "startLine": 27,
+          "endLine": 33,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 2,
+            "endLine": 27,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "weakmap-set",
+          "startLine": 40,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 9,
+            "endLine": 41,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "buoytargetdisconnected",
+          "startLine": 46,
+          "endLine": 52,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 2,
+            "endLine": 46,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

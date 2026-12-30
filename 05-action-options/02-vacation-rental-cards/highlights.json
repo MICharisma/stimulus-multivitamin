@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "stop",
+          "startLine": 73,
+          "endLine": 73,
+          "focus": {
+            "startLine": 73,
+            "startColumn": 112,
+            "endLine": 73,
+            "endColumn": 117
+          }
+        }
+      ]
+    },
+    "rental_search_controller.js": {
+      "regions": [
+        {
+          "name": "currenttarget-3",
+          "startLine": 21,
+          "endLine": 27,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 39,
+            "endLine": 22,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "currenttarget",
+          "startLine": 29,
+          "endLine": 34,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 31,
+            "endLine": 29,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Cap Sante net loft",
+  "source": "mending_card_controller.js",
+  "steps": [
+    {
+      "label": "Read the mesh target during the first needle count",
+      "api": "needleCountValueChanged",
+      "regions": [
+        {
+          "name": "needlecountvaluechanged",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Note when the mesh itself announces arrival",
+      "api": "meshTargetConnected",
+      "regions": [
+        {
+          "name": "meshtargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "needlecountvaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Assign another needle during connection",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "meshtargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the mesh and twine callbacks",
+      "api": "meshSizeValueChanged",
+      "regions": [
+        {
+          "name": "meshsizevaluechanged",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

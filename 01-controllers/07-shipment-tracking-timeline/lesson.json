@@ -1,0 +1,72 @@
+{
+  "title": "Shipment tracking timeline",
+  "source": "tracking_timeline_controller.js",
+  "steps": [
+    {
+      "label": "Put scan history on the common timeline",
+      "api": "Controller",
+      "regions": [
+        {
+          "name": "controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add the parcel delivery window",
+      "api": "extends",
+      "regions": [
+        {
+          "name": "parcel_tracking_controller.js#extends",
+          "role": "primary"
+        },
+        {
+          "name": "controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give overseas parcels a customs balance",
+      "api": "extends",
+      "regions": [
+        {
+          "name": "international_tracking_controller.js#extends-3",
+          "role": "primary"
+        },
+        {
+          "name": "parcel_tracking_controller.js#extends",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep the parcel on hold while duties remain",
+      "api": "super",
+      "regions": [
+        {
+          "name": "international_tracking_controller.js#super",
+          "role": "primary"
+        },
+        {
+          "name": "international_tracking_controller.js#extends-3",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add the pallet count to freight scans",
+      "api": "super",
+      "regions": [
+        {
+          "name": "freight_tracking_controller.js#super-5",
+          "role": "primary"
+        },
+        {
+          "name": "controller",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

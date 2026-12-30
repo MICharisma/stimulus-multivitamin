@@ -1,0 +1,72 @@
+{
+  "title": "Fresnel lens cabinets",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Pair white light with a wide beam",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Configure a red lens independently",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Bring the current cabinet’s lit stack forward",
+      "api": "litClasses",
+      "regions": [
+        {
+          "name": "lens_cabinet_controller.js#litclasses",
+          "role": "primary"
+        },
+        {
+          "name": "data-class-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Reverse the roles after dark",
+      "api": "darkClasses",
+      "regions": [
+        {
+          "name": "lens_cabinet_controller.js#darkclasses",
+          "role": "primary"
+        },
+        {
+          "name": "lens_cabinet_controller.js#litclasses",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Exchange both sets of tokens",
+      "api": "classList.remove",
+      "regions": [
+        {
+          "name": "lens_cabinet_controller.js#classlist-remove",
+          "role": "primary"
+        },
+        {
+          "name": "lens_cabinet_controller.js#darkclasses",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

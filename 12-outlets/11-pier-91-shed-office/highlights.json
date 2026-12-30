@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "pier_controller.js": {
+      "regions": [
+        {
+          "name": "static-outlets",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 2,
+            "endLine": 12,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "setattribute",
+          "startLine": 28,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 17,
+            "endLine": 28,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "pilelampoutletelement",
+          "startLine": 37,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 29,
+            "endLine": 38,
+            "endColumn": 50
+          }
+        }
+      ]
+    },
+    "pier_shed_controller.js": {
+      "regions": [
+        {
+          "name": "static-outlets-2",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 2,
+            "endLine": 12,
+            "endColumn": 16
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-outlet",
+          "startLine": 83,
+          "endLine": 88,
+          "focus": {
+            "startLine": 86,
+            "startColumn": 15,
+            "endLine": 86,
+            "endColumn": 36
+          }
+        }
+      ]
+    }
+  }
+}

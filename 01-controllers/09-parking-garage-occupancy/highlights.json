@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-controller",
+          "startLine": 104,
+          "endLine": 104,
+          "focus": {
+            "startLine": 104,
+            "startColumn": 26,
+            "endLine": 104,
+            "endColumn": 39
+          }
+        }
+      ]
+    },
+    "sensor_feed.js": {
+      "regions": [
+        {
+          "name": "getcontrollerforelementandidentifier",
+          "startLine": 19,
+          "endLine": 23,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 20,
+            "endLine": 21,
+            "endColumn": 56
+          }
+        },
+        {
+          "name": "recordsensorreading",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 17,
+            "endLine": 26,
+            "endColumn": 36
+          }
+        }
+      ]
+    },
+    "parking_level_controller.js": {
+      "regions": [
+        {
+          "name": "dataset",
+          "startLine": 42,
+          "endLine": 42,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 17,
+            "endLine": 42,
+            "endColumn": 36
+          }
+        }
+      ]
+    },
+    "garage_overview_controller.js": {
+      "regions": [
+        {
+          "name": "controller-application",
+          "startLine": 42,
+          "endLine": 46,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 16,
+            "endLine": 43,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

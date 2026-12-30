@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "staff_gate_controller.js": {
+      "regions": [
+        {
+          "name": "baystaffoutletconnected",
+          "startLine": 20,
+          "endLine": 24,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 2,
+            "endLine": 20,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "baystaffoutlets",
+          "startLine": 30,
+          "endLine": 36,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 27,
+            "endLine": 33,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "baystaffoutletelements",
+          "startLine": 37,
+          "endLine": 38,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 25,
+            "endLine": 37,
+            "endColumn": 47
+          }
+        },
+        {
+          "name": "baystaffoutletelement",
+          "startLine": 41,
+          "endLine": 43,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 26,
+            "endLine": 42,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

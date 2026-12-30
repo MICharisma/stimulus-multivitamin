@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "prevent-once",
+          "startLine": 105,
+          "endLine": 105,
+          "focus": {
+            "startLine": 105,
+            "startColumn": 90,
+            "endLine": 105,
+            "endColumn": 103
+          }
+        }
+      ]
+    },
+    "box_office_controller.js": {
+      "regions": [
+        {
+          "name": "charge",
+          "startLine": 32,
+          "endLine": 38,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 9,
+            "endLine": 33,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "defaultprevented",
+          "startLine": 39,
+          "endLine": 41,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 70,
+            "endLine": 41,
+            "endColumn": 92
+          }
+        },
+        {
+          "name": "currenttarget",
+          "startLine": 42,
+          "endLine": 43,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 10,
+            "endLine": 42,
+            "endColumn": 23
+          }
+        }
+      ]
+    }
+  }
+}

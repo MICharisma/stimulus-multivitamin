@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "files": {
+    "night_gate_controller.js": {
+      "regions": [
+        {
+          "name": "shouldload",
+          "startLine": 13,
+          "endLine": 15,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 9,
+            "endLine": 13,
+            "endColumn": 23
+          }
+        }
+      ]
+    },
+    "method_retort_controller.js": {
+      "regions": [
+        {
+          "name": "shouldload-2",
+          "startLine": 13,
+          "endLine": 15,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 2,
+            "endLine": 13,
+            "endColumn": 19
+          }
+        }
+      ]
+    },
+    "field_retort_controller.js": {
+      "regions": [
+        {
+          "name": "shouldload-3",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 9,
+            "endLine": 12,
+            "endColumn": 27
+          }
+        }
+      ]
+    },
+    "string_retort_controller.js": {
+      "regions": [
+        {
+          "name": "shouldload-4",
+          "startLine": 11,
+          "endLine": 13,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 11,
+            "endLine": 12,
+            "endColumn": 18
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-register",
+          "startLine": 40,
+          "endLine": 68,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 18,
+            "endLine": 51,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

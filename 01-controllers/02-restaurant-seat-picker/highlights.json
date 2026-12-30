@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-controller",
+          "startLine": 71,
+          "endLine": 71,
+          "focus": {
+            "startLine": 71,
+            "startColumn": 26,
+            "endLine": 71,
+            "endColumn": 38
+          }
+        }
+      ]
+    },
+    "dining_table_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 26,
+            "endLine": 19,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "set-has",
+          "startLine": 30,
+          "endLine": 37,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 27,
+            "endLine": 30,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "bookheldseats",
+          "startLine": 41,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 2,
+            "endLine": 41,
+            "endColumn": 15
+          }
+        }
+      ]
+    }
+  }
+}

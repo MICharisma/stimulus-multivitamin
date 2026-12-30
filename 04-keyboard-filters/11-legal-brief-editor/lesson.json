@@ -1,0 +1,58 @@
+{
+  "title": "Legal brief editor",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Offer both Command and Control shortcuts",
+      "api": "keydown.meta+s@window",
+      "regions": [
+        {
+          "name": "keydown-meta-s-window",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Let the same save routine handle clicks and keys",
+      "api": "KeyboardEvent",
+      "regions": [
+        {
+          "name": "legal_brief_controller.js#keyboardevent",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-meta-s-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Reserve the shifted chord for stamping exhibits",
+      "api": "keydown.meta+shift+s",
+      "regions": [
+        {
+          "name": "legal_brief_controller.js#keydown-meta-shift-s",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-meta-s-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Limit bold formatting to selected affidavit text",
+      "api": "Selection",
+      "regions": [
+        {
+          "name": "legal_brief_controller.js#selection",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-meta-s-window",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "signal_mast_controller.js": {
+      "regions": [
+        {
+          "name": "composed",
+          "startLine": 25,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 6,
+            "endLine": 27,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "bubbles",
+          "startLine": 34,
+          "endLine": 38,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 6,
+            "endLine": 35,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "cancelable",
+          "startLine": 43,
+          "endLine": 47,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 6,
+            "endLine": 44,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "cancelable-5",
+          "startLine": 52,
+          "endLine": 57,
+          "focus": {
+            "startLine": 54,
+            "startColumn": 6,
+            "endLine": 54,
+            "endColumn": 25
+          }
+        }
+      ]
+    },
+    "flag_log_controller.js": {
+      "regions": [
+        {
+          "name": "preventdefault",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 10,
+            "endLine": 18,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

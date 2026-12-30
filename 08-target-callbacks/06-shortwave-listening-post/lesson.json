@@ -1,0 +1,72 @@
+{
+  "title": "Shortwave listening post",
+  "source": "listening_post_controller.js",
+  "steps": [
+    {
+      "label": "Give a station an extra beacon name",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "setattribute",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Record the new beacon",
+      "api": "beaconTargetConnected",
+      "regions": [
+        {
+          "name": "beacontargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "setattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remove only a trailing beacon",
+      "api": "Array.at",
+      "regions": [
+        {
+          "name": "array-at",
+          "role": "primary"
+        },
+        {
+          "name": "beacontargetconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Reverse the full name list instead",
+      "api": "Array.reverse",
+      "regions": [
+        {
+          "name": "array-reverse",
+          "role": "primary"
+        },
+        {
+          "name": "array-at",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Watch for a fresh station callback",
+      "api": "stationTargetConnected",
+      "regions": [
+        {
+          "name": "stationtargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "array-reverse",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

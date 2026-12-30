@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "tide_board_controller.js": {
+      "regions": [
+        {
+          "name": "static-targets",
+          "startLine": 16,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 2,
+            "endLine": 16,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "sliptargets",
+          "startLine": 27,
+          "endLine": 30,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 23,
+            "endLine": 28,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "sliptarget",
+          "startLine": 32,
+          "endLine": 38,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 20,
+            "endLine": 34,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "readingtargets",
+          "startLine": 41,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 37,
+            "endLine": 41,
+            "endColumn": 51
+          }
+        }
+      ]
+    }
+  }
+}

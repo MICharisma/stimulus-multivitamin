@@ -1,0 +1,58 @@
+{
+  "title": "Alder damper board",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Name three damper states on one board",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Associate each state with its configured token",
+      "api": "Map",
+      "regions": [
+        {
+          "name": "damper_board_controller.js#map",
+          "role": "primary"
+        },
+        {
+          "name": "data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Force only the chosen state on",
+      "api": "classList.toggle",
+      "regions": [
+        {
+          "name": "damper_board_controller.js#classlist-toggle",
+          "role": "primary"
+        },
+        {
+          "name": "damper_board_controller.js#map",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Identify the current state by reading the element",
+      "api": "classList.contains",
+      "regions": [
+        {
+          "name": "damper_board_controller.js#classlist-contains",
+          "role": "primary"
+        },
+        {
+          "name": "damper_board_controller.js#classlist-toggle",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

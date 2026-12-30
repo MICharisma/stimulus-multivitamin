@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keydown-esc-document",
+          "startLine": 75,
+          "endLine": 75,
+          "focus": {
+            "startLine": 75,
+            "startColumn": 60,
+            "endLine": 75,
+            "endColumn": 80
+          }
+        }
+      ]
+    },
+    "refill_dialog_controller.js": {
+      "regions": [
+        {
+          "name": "currenttarget",
+          "startLine": 25,
+          "endLine": 30,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 9,
+            "endLine": 26,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "dismiss",
+          "startLine": 32,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 9,
+            "endLine": 36,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

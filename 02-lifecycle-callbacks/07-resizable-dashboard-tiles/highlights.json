@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "dashboard_tile_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 24,
+          "endLine": 29,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 28,
+            "endLine": 25,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "connect",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 22,
+            "endLine": 32,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 35,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 9,
+            "endLine": 36,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "value",
+          "startLine": 39,
+          "endLine": 40,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 36,
+            "endLine": 40,
+            "endColumn": 53
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Harbor tide board",
+  "source": "tide_board_controller.js",
+  "steps": [
+    {
+      "label": "Declare the tide board’s optional and repeated parts",
+      "api": "static targets",
+      "regions": [
+        {
+          "name": "static-targets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Gather readings and guard the advisory",
+      "api": "readingTargets",
+      "regions": [
+        {
+          "name": "readingtargets",
+          "role": "primary"
+        },
+        {
+          "name": "static-targets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Count matches for a missing slip",
+      "api": "slipTargets",
+      "regions": [
+        {
+          "name": "sliptargets",
+          "role": "primary"
+        },
+        {
+          "name": "readingtargets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Catch the missing singular getter at the point of use",
+      "api": "slipTarget",
+      "regions": [
+        {
+          "name": "sliptarget",
+          "role": "primary"
+        },
+        {
+          "name": "sliptargets",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

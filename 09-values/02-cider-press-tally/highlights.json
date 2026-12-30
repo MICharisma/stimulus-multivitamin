@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-value",
+          "startLine": 62,
+          "endLine": 62,
+          "focus": {
+            "startLine": 62,
+            "startColumn": 101,
+            "endLine": 62,
+            "endColumn": 105
+          }
+        }
+      ]
+    },
+    "press_tally_controller.js": {
+      "regions": [
+        {
+          "name": "number",
+          "startLine": 15,
+          "endLine": 18,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 13,
+            "endLine": 16,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "bushelsvalue",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 9,
+            "endLine": 25,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "gallonsvalue",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 9,
+            "endLine": 30,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

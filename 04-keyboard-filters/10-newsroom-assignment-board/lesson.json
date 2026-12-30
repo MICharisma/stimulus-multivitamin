@@ -1,0 +1,72 @@
+{
+  "title": "Newsroom assignment board",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Distinguish moving a story from jumping to an endpoint",
+      "api": "keydown.alt+right",
+      "regions": [
+        {
+          "name": "keydown-alt-right",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Move the active story over one column",
+      "api": "KeyboardEvent.key",
+      "regions": [
+        {
+          "name": "assignment_board_controller.js#keyboardevent-key",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-alt-right",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Exchange a story with its neighbor on the desk",
+      "api": "keydown.alt+up",
+      "regions": [
+        {
+          "name": "assignment_board_controller.js#keydown-alt-up",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-alt-right",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Jump straight to the pitch or publication column",
+      "api": "keydown.shift+alt+left",
+      "regions": [
+        {
+          "name": "assignment_board_controller.js#keydown-shift-alt-left",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-alt-right",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Open the selected headline and lede",
+      "api": "keydown.ctrl+enter",
+      "regions": [
+        {
+          "name": "assignment_board_controller.js#keydown-ctrl-enter",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-alt-right",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

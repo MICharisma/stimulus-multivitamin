@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 67,
+          "endLine": 71,
+          "focus": {
+            "startLine": 69,
+            "startColumn": 35,
+            "endLine": 69,
+            "endColumn": 51
+          }
+        }
+      ]
+    },
+    "mail_tray_controller.js": {
+      "regions": [
+        {
+          "name": "event-params",
+          "startLine": 15,
+          "endLine": 19,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 17,
+            "endLine": 16,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "event-params-3",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 32,
+            "endLine": 22,
+            "endColumn": 45
+          }
+        }
+      ]
+    }
+  }
+}

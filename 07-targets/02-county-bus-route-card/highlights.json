@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-target",
+          "startLine": 66,
+          "endLine": 66,
+          "focus": {
+            "startLine": 66,
+            "startColumn": 38,
+            "endLine": 66,
+            "endColumn": 51
+          }
+        }
+      ]
+    },
+    "route_card_controller.js": {
+      "regions": [
+        {
+          "name": "stoptargets",
+          "startLine": 34,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 23,
+            "endLine": 34,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "terminustarget",
+          "startLine": 36,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 36,
+            "endLine": 36,
+            "endColumn": 65
+          }
+        }
+      ]
+    }
+  }
+}

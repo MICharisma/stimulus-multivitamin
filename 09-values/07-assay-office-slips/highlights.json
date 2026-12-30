@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "number",
+          "startLine": 70,
+          "endLine": 70,
+          "focus": {
+            "startLine": 70,
+            "startColumn": 106,
+            "endLine": 70,
+            "endColumn": 111
+          }
+        },
+        {
+          "name": "number-2",
+          "startLine": 74,
+          "endLine": 74,
+          "focus": {
+            "startLine": 74,
+            "startColumn": 106,
+            "endLine": 74,
+            "endColumn": 111
+          }
+        }
+      ]
+    },
+    "weight_slip_controller.js": {
+      "regions": [
+        {
+          "name": "pennyweightsvalue",
+          "startLine": 17,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 58,
+            "endLine": 22,
+            "endColumn": 75
+          }
+        }
+      ]
+    },
+    "mark_list_controller.js": {
+      "regions": [
+        {
+          "name": "marksvalue",
+          "startLine": 17,
+          "endLine": 23,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 25,
+            "endLine": 18,
+            "endColumn": 35
+          }
+        }
+      ]
+    },
+    "finding_card_controller.js": {
+      "regions": [
+        {
+          "name": "findingvalue",
+          "startLine": 18,
+          "endLine": 24,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 27,
+            "endLine": 19,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

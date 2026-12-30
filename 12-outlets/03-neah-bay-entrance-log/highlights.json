@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-outlet",
+          "startLine": 65,
+          "endLine": 69,
+          "focus": {
+            "startLine": 68,
+            "startColumn": 45,
+            "endLine": 68,
+            "endColumn": 60
+          }
+        }
+      ]
+    },
+    "entrance_log_controller.js": {
+      "regions": [
+        {
+          "name": "tidestaffoutletconnected",
+          "startLine": 28,
+          "endLine": 31,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 2,
+            "endLine": 28,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "tidestaffoutletdisconnected",
+          "startLine": 33,
+          "endLine": 35,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "removeattribute",
+          "startLine": 41,
+          "endLine": 41,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 12,
+            "endLine": 41,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "setattribute",
+          "startLine": 50,
+          "endLine": 50,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 10,
+            "endLine": 50,
+            "endColumn": 22
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "coverage_option_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 20,
+          "endLine": 30,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 23,
+            "endLine": 21,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 32,
+          "endLine": 37,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 16,
+            "endLine": 35,
+            "endColumn": 32
+          }
+        }
+      ]
+    },
+    "insurance_quote_controller.js": {
+      "regions": [
+        {
+          "name": "connect-2",
+          "startLine": 28,
+          "endLine": 33,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 10,
+            "endLine": 30,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "set-clear",
+          "startLine": 39,
+          "endLine": 43,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 9,
+            "endLine": 42,
+            "endColumn": 26
+          }
+        }
+      ]
+    }
+  }
+}

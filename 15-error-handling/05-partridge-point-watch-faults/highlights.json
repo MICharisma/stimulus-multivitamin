@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "files": {
+    "init_lamp_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 12,
+          "endLine": 15,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 2,
+            "endLine": 12,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "connect",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 2,
+            "endLine": 17,
+            "endColumn": 9
+          }
+        }
+      ]
+    },
+    "connect_lamp_controller.js": {
+      "regions": [
+        {
+          "name": "throw",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 4,
+            "endLine": 14,
+            "endColumn": 9
+          }
+        }
+      ]
+    },
+    "disc_lamp_controller.js": {
+      "regions": [
+        {
+          "name": "throw-4",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 4,
+            "endLine": 18,
+            "endColumn": 9
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-handleerror",
+          "startLine": 37,
+          "endLine": 62,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 6,
+            "endLine": 47,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Cooperage hoop log",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Start with six hoops, red oak and a flag",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "data-value",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Write an explicit zero",
+      "api": "hoopCountValue",
+      "regions": [
+        {
+          "name": "hoop_log_controller.js#hoopcountvalue",
+          "role": "primary"
+        },
+        {
+          "name": "data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Delete the hoop count",
+      "api": "undefined",
+      "regions": [
+        {
+          "name": "hoop_log_controller.js#undefined",
+          "role": "primary"
+        },
+        {
+          "name": "hoop_log_controller.js#hoopcountvalue",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Delete the wood name too",
+      "api": "woodNameValue",
+      "regions": [
+        {
+          "name": "hoop_log_controller.js#woodnamevalue",
+          "role": "primary"
+        },
+        {
+          "name": "hoop_log_controller.js#undefined",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Write null through the string setter",
+      "api": "null",
+      "regions": [
+        {
+          "name": "hoop_log_controller.js#null",
+          "role": "primary"
+        },
+        {
+          "name": "hoop_log_controller.js#woodnamevalue",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Record a false flag without deleting it",
+      "api": "flaggedValue",
+      "regions": [
+        {
+          "name": "hoop_log_controller.js#flaggedvalue",
+          "role": "primary"
+        },
+        {
+          "name": "hoop_log_controller.js#null",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

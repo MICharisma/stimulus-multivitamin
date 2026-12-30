@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "files": {
+    "pilot_boat_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch",
+          "startLine": 22,
+          "endLine": 25,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 9,
+            "endLine": 22,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "stoppropagation",
+          "startLine": 29,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 46,
+            "endLine": 30,
+            "endColumn": 61
+          }
+        }
+      ]
+    },
+    "pilot_station_controller.js": {
+      "regions": [
+        {
+          "name": "customevent-detail",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 17,
+            "endLine": 17,
+            "endColumn": 26
+          }
+        }
+      ]
+    },
+    "order_book_controller.js": {
+      "regions": [
+        {
+          "name": "document",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 17,
+            "endLine": 17,
+            "endColumn": 26
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "window",
+          "startLine": 94,
+          "endLine": 94,
+          "focus": {
+            "startLine": 94,
+            "startColumn": 125,
+            "endLine": 94,
+            "endColumn": 138
+          }
+        }
+      ]
+    }
+  }
+}

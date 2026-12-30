@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "files": {
+    "tide_staff_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch",
+          "startLine": 15,
+          "endLine": 18,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 32,
+            "endLine": 15,
+            "endColumn": 40
+          }
+        },
+        {
+          "name": "dispatch-3",
+          "startLine": 22,
+          "endLine": 25,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 32,
+            "endLine": 22,
+            "endColumn": 46
+          }
+        }
+      ]
+    },
+    "tide_log_controller.js": {
+      "regions": [
+        {
+          "name": "customevent-detail",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 39,
+            "endLine": 19,
+            "endColumn": 59
+          }
+        }
+      ]
+    },
+    "gauge_card_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch-4",
+          "startLine": 15,
+          "endLine": 18,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 32,
+            "endLine": 15,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

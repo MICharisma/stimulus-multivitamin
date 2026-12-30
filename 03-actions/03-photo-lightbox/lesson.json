@@ -1,0 +1,72 @@
+{
+  "title": "Photo lightbox",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Bind the button around a thumbnail",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Remember which button should regain focus",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "photo_lightbox_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "data-action",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Ignore clicks that began inside the photo",
+      "api": "target",
+      "regions": [
+        {
+          "name": "photo_lightbox_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "photo_lightbox_controller.js#currenttarget",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give the lightbox a document keyboard action",
+      "api": "keydown@document",
+      "regions": [
+        {
+          "name": "keydown-document",
+          "role": "primary"
+        },
+        {
+          "name": "photo_lightbox_controller.js#target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Handle only keys meant for an open lightbox",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "photo_lightbox_controller.js#defaultprevented",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-document",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

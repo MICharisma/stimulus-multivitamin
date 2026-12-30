@@ -1,0 +1,58 @@
+{
+  "title": "Classroom attendance roster",
+  "source": "attendance_roster_controller.js",
+  "steps": [
+    {
+      "label": "Keep marks outside the disposable student rows",
+      "api": "Map",
+      "regions": [
+        {
+          "name": "map",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Replace the class list when the period changes",
+      "api": "innerHTML",
+      "regions": [
+        {
+          "name": "innerhtml",
+          "role": "primary"
+        },
+        {
+          "name": "map",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Find the same roster from each new row",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "student_attendance_controller.js#connect",
+          "role": "primary"
+        },
+        {
+          "name": "innerhtml",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Restore each mark and lock submitted periods",
+      "api": "Value",
+      "regions": [
+        {
+          "name": "student_attendance_controller.js#value",
+          "role": "primary"
+        },
+        {
+          "name": "student_attendance_controller.js#connect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

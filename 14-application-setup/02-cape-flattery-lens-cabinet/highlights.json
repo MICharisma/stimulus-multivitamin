@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-register",
+          "startLine": 37,
+          "endLine": 58,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 18,
+            "endLine": 43,
+            "endColumn": 42
+          }
+        }
+      ]
+    },
+    "lens_drawer_controller.js": {
+      "regions": [
+        {
+          "name": "this-identifier",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 40,
+            "endLine": 19,
+            "endColumn": 55
+          }
+        },
+        {
+          "name": "this-identifier-4",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 40,
+            "endLine": 23,
+            "endColumn": 55
+          }
+        },
+        {
+          "name": "afterload",
+          "startLine": 26,
+          "endLine": 33,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 9,
+            "endLine": 26,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

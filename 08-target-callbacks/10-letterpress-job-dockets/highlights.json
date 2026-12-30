@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "job_docket_controller.js": {
+      "regions": [
+        {
+          "name": "dockettargetconnected",
+          "startLine": 23,
+          "endLine": 28,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 2,
+            "endLine": 23,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "queuemicrotask",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 6,
+            "endLine": 31,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "stamp",
+          "startLine": 33,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 4,
+            "endLine": 33,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "chaseform",
+          "startLine": 40,
+          "endLine": 43,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 2,
+            "endLine": 40,
+            "endColumn": 11
+          }
+        }
+      ]
+    }
+  }
+}

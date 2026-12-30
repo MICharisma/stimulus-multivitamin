@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "passive-prevent",
+          "startLine": 74,
+          "endLine": 74,
+          "focus": {
+            "startLine": 74,
+            "startColumn": 76,
+            "endLine": 74,
+            "endColumn": 93
+          }
+        },
+        {
+          "name": "passive",
+          "startLine": 85,
+          "endLine": 85,
+          "focus": {
+            "startLine": 85,
+            "startColumn": 84,
+            "endLine": 85,
+            "endColumn": 92
+          }
+        }
+      ]
+    },
+    "garden_map_controller.js": {
+      "regions": [
+        {
+          "name": "wheelevent-deltay",
+          "startLine": 18,
+          "endLine": 25,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 22,
+            "endLine": 19,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "defaultprevented",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 64,
+            "endLine": 28,
+            "endColumn": 80
+          }
+        }
+      ]
+    }
+  }
+}

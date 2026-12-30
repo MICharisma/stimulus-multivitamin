@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "passive",
+          "startLine": 75,
+          "endLine": 75,
+          "focus": {
+            "startLine": 75,
+            "startColumn": 125,
+            "endLine": 75,
+            "endColumn": 133
+          }
+        }
+      ]
+    },
+    "essay_progress_controller.js": {
+      "regions": [
+        {
+          "name": "element-scrolltop",
+          "startLine": 19,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 57,
+            "endLine": 21,
+            "endColumn": 74
+          }
+        },
+        {
+          "name": "setattribute",
+          "startLine": 23,
+          "endLine": 26,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 42,
+            "endLine": 24,
+            "endColumn": 55
+          }
+        }
+      ]
+    }
+  }
+}

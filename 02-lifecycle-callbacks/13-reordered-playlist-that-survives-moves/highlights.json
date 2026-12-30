@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "playlist_track_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 21,
+          "endLine": 26,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 9,
+            "endLine": 23,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "onairvaluechanged",
+          "startLine": 32,
+          "endLine": 38,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 2,
+            "endLine": 32,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "connect",
+          "startLine": 40,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 31,
+            "endLine": 41,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 45,
+          "endLine": 49,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 21,
+            "endLine": 46,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "abortcontroller-abort",
+          "startLine": 81,
+          "endLine": 85,
+          "focus": {
+            "startLine": 82,
+            "startColumn": 9,
+            "endLine": 82,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

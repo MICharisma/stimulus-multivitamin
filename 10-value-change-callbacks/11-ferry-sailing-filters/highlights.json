@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "sailing_filter_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 22,
+          "endLine": 28,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 2,
+            "endLine": 22,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "routevaluechanged",
+          "startLine": 30,
+          "endLine": 34,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 2,
+            "endLine": 30,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "nightvaluechanged",
+          "startLine": 42,
+          "endLine": 46,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 2,
+            "endLine": 42,
+            "endColumn": 19
+          }
+        }
+      ]
+    },
+    "late_filter_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 33,
+          "endLine": 41,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 9
+          }
+        }
+      ]
+    }
+  }
+}

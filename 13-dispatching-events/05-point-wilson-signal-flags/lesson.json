@@ -1,0 +1,68 @@
+{
+  "title": "Point Wilson signal flags",
+  "source": "signal_mast_controller.js",
+  "steps": [
+    {
+      "label": "Try to set the boundary-crossing flag",
+      "api": "composed",
+      "regions": [
+        {
+          "name": "composed",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Ask the flag log to cancel the hoist",
+      "api": "preventDefault",
+      "regions": [
+        {
+          "name": "flag_log_controller.js#preventdefault",
+          "role": "primary"
+        },
+        {
+          "name": "composed",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Stop a flag from bubbling",
+      "api": "bubbles",
+      "regions": [
+        {
+          "name": "bubbles",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Leave the flag visible but refuse a veto",
+      "api": "cancelable",
+      "regions": [
+        {
+          "name": "cancelable",
+          "role": "primary"
+        },
+        {
+          "name": "bubbles",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Test why the string false behaves differently",
+      "api": "cancelable",
+      "regions": [
+        {
+          "name": "cancelable-5",
+          "role": "primary"
+        },
+        {
+          "name": "cancelable",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

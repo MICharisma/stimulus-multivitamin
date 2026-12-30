@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-start",
+          "startLine": 37,
+          "endLine": 48,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 38,
+            "endLine": 44,
+            "endColumn": 49
+          }
+        }
+      ]
+    },
+    "bell_book_controller.js": {
+      "regions": [
+        {
+          "name": "getelementbyid",
+          "startLine": 15,
+          "endLine": 17,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 27,
+            "endLine": 15,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "getcontrollerforelementandidentifier",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 39,
+            "endLine": 18,
+            "endColumn": 75
+          }
+        },
+        {
+          "name": "getcontrollerforelementandidentifier-4",
+          "startLine": 21,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 10,
+            "endLine": 22,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

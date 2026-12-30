@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "self",
+          "startLine": 76,
+          "endLine": 76,
+          "focus": {
+            "startLine": 76,
+            "startColumn": 117,
+            "endLine": 76,
+            "endColumn": 122
+          }
+        }
+      ]
+    },
+    "archives_viewer_controller.js": {
+      "regions": [
+        {
+          "name": "target",
+          "startLine": 23,
+          "endLine": 28,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 36,
+            "endLine": 25,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "currenttarget",
+          "startLine": 30,
+          "endLine": 32,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 47,
+            "endLine": 31,
+            "endColumn": 60
+          }
+        }
+      ]
+    }
+  }
+}

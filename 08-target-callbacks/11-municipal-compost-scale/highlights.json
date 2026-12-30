@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "compost_scale_controller.js": {
+      "regions": [
+        {
+          "name": "weakmap-set",
+          "startLine": 40,
+          "endLine": 44,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 9,
+            "endLine": 41,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "trucktargetdisconnected",
+          "startLine": 47,
+          "endLine": 54,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 2,
+            "endLine": 47,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "domstringmap",
+          "startLine": 55,
+          "endLine": 57,
+          "focus": {
+            "startLine": 55,
+            "startColumn": 24,
+            "endLine": 55,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "element-remove",
+          "startLine": 59,
+          "endLine": 62,
+          "focus": {
+            "startLine": 61,
+            "startColumn": 15,
+            "endLine": 61,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

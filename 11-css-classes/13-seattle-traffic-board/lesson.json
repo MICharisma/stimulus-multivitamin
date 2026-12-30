@@ -1,0 +1,68 @@
+{
+  "title": "Seattle traffic board",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give Seattle a stack for priority traffic",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Swap quiet and crowded board styles",
+      "api": "crowdedValueChanged",
+      "regions": [
+        {
+          "name": "traffic_board_controller.js#crowdedvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Force each priority token on each vessel",
+      "api": "priorityClasses",
+      "regions": [
+        {
+          "name": "traffic_board_controller.js#priorityclasses",
+          "role": "primary"
+        },
+        {
+          "name": "traffic_board_controller.js#crowdedvaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Toggle a single vessel’s calling signal",
+      "api": "classList.toggle",
+      "regions": [
+        {
+          "name": "traffic_board_controller.js#classlist-toggle",
+          "role": "primary"
+        },
+        {
+          "name": "traffic_board_controller.js#priorityclasses",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Trigger the missing alarm lookup on the lane slip",
+      "api": "alarmClass",
+      "regions": [
+        {
+          "name": "lane_slip_controller.js#alarmclass",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

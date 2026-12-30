@@ -1,0 +1,72 @@
+{
+  "title": "Smith Island tide drum",
+  "source": "tide_drum_controller.js",
+  "steps": [
+    {
+      "label": "Send the drum setting as the parent connects",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Announce a newly connected striker",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "tide_striker_controller.js#dispatch-2",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try to bubble a farewell from a detached striker",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "tide_striker_controller.js#disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "tide_striker_controller.js#dispatch-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send the farewell straight to the retained drum",
+      "api": "target",
+      "regions": [
+        {
+          "name": "tide_striker_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "tide_striker_controller.js#disconnect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send a final signal to the window",
+      "api": "target",
+      "regions": [
+        {
+          "name": "target-5",
+          "role": "primary"
+        },
+        {
+          "name": "tide_striker_controller.js#target",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

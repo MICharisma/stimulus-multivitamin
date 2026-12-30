@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "registeractionoption",
+          "startLine": 39,
+          "endLine": 58,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 18,
+            "endLine": 45,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "confirmed",
+          "startLine": 91,
+          "endLine": 91,
+          "focus": {
+            "startLine": 91,
+            "startColumn": 77,
+            "endLine": 91,
+            "endColumn": 87
+          }
+        },
+        {
+          "name": "confirmed-5",
+          "startLine": 92,
+          "endLine": 92,
+          "focus": {
+            "startLine": 92,
+            "startColumn": 89,
+            "endLine": 92,
+            "endColumn": 100
+          }
+        }
+      ]
+    },
+    "solar_share_controller.js": {
+      "regions": [
+        {
+          "name": "confirmed-4",
+          "startLine": 28,
+          "endLine": 30,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 8,
+            "endLine": 28,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "target",
+          "startLine": 33,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 16,
+            "endLine": 34,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

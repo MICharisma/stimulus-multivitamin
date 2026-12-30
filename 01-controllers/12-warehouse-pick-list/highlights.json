@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-controller",
+          "startLine": 96,
+          "endLine": 97,
+          "focus": {
+            "startLine": 96,
+            "startColumn": 49,
+            "endLine": 96,
+            "endColumn": 74
+          }
+        }
+      ]
+    },
+    "barcode_scanner_controller.js": {
+      "regions": [
+        {
+          "name": "getcontrollerforelementandidentifier",
+          "startLine": 34,
+          "endLine": 40,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 75,
+            "endLine": 36,
+            "endColumn": 87
+          }
+        }
+      ]
+    },
+    "pick_list_controller.js": {
+      "regions": [
+        {
+          "name": "array-includes",
+          "startLine": 31,
+          "endLine": 36,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 24,
+            "endLine": 32,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "optional-chaining",
+          "startLine": 39,
+          "endLine": 40,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 9,
+            "endLine": 40,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "target",
+          "startLine": 84,
+          "endLine": 88,
+          "focus": {
+            "startLine": 85,
+            "startColumn": 11,
+            "endLine": 85,
+            "endColumn": 27
+          }
+        }
+      ]
+    }
+  }
+}

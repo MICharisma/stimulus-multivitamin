@@ -1,0 +1,12 @@
+﻿<pre class="shiki css-variables" style="background-color:var(--shiki-background);color:var(--shiki-foreground)" tabindex="0"><code><span class="line" data-line="1" data-region=""><span style="color:var(--shiki-token-comment)">/*</span></span>
+<span class="line" data-line="2" data-region=""><span style="color:var(--shiki-token-comment)"> * noaa_correction.js</span></span>
+<span class="line" data-line="3" data-region=""><span style="color:var(--shiki-token-comment)"> *</span></span>
+<span class="line" data-line="4" data-region=""><span style="color:var(--shiki-token-comment)"> * Not a Stimulus controller. A correction from the tide office writes</span></span>
+<span class="line" data-line="5" data-region=""><span style="color:var(--shiki-token-comment)"> * the height attribute directly, the way another script or the elements</span></span>
+<span class="line" data-line="6" data-region=""><span style="color:var(--shiki-token-comment)"> * panel would.</span></span>
+<span class="line" data-line="7" data-region=""><span style="color:var(--shiki-token-comment)"> */</span></span>
+<span class="line" data-line="8" data-region=""></span>
+<span class="line" data-line="9" data-region=""><span style="color:var(--shiki-token-keyword)">export</span><span style="color:var(--shiki-token-keyword)"> function</span><span style="color:var(--shiki-token-function)"> correctHeight</span><span style="color:var(--shiki-foreground)">(board</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-foreground)"> feet) {</span></span>
+<span class="line" data-line="10" data-region="setattribute"><span style="color:var(--shiki-token-constant)">  board</span><span style="color:var(--shiki-token-function)">.</span><span class="mv-focus" data-region="setattribute"><span style="color:var(--shiki-token-function)">setAttribute</span></span><span style="color:var(--shiki-foreground)">(</span><span style="color:var(--shiki-token-string-expression)">"data-inlet-board-height-value"</span><span style="color:var(--shiki-token-punctuation)">,</span><span style="color:var(--shiki-token-function)"> String</span><span style="color:var(--shiki-foreground)">(feet))</span></span>
+<span class="line" data-line="11" data-region=""><span style="color:var(--shiki-foreground)">}</span></span>
+<span class="line" data-line="12" data-region=""></span></code></pre>

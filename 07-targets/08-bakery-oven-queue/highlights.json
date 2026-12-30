@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "oven_queue_controller.js": {
+      "regions": [
+        {
+          "name": "element-before",
+          "startLine": 17,
+          "endLine": 21,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 33,
+            "endLine": 19,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "classlist",
+          "startLine": 23,
+          "endLine": 27,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 31,
+            "endLine": 24,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "spread",
+          "startLine": 29,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 54,
+            "endLine": 30,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "symbol-iterator",
+          "startLine": 35,
+          "endLine": 37,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 4,
+            "endLine": 35,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

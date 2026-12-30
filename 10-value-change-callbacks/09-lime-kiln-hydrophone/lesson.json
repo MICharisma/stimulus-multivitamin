@@ -1,0 +1,58 @@
+{
+  "title": "Lime Kiln hydrophone",
+  "source": "hydrophone_controller.js",
+  "steps": [
+    {
+      "label": "Send three rapid bearing changes",
+      "api": "bearingValue",
+      "regions": [
+        {
+          "name": "bearingvalue",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Update the angle immediately",
+      "api": "bearingValueChanged",
+      "regions": [
+        {
+          "name": "bearingvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "bearingvalue",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Restart the delay before plotting frequency bands",
+      "api": "clearTimeout",
+      "regions": [
+        {
+          "name": "cleartimeout",
+          "role": "primary"
+        },
+        {
+          "name": "bearingvaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Prevent a late plot after the hydrophone leaves",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "cleartimeout",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

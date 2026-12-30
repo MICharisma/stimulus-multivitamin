@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "bell_relay_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch",
+          "startLine": 27,
+          "endLine": 30,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 23,
+            "endLine": 27,
+            "endColumn": 31
+          }
+        }
+      ]
+    },
+    "relay_log_controller.js": {
+      "regions": [
+        {
+          "name": "prefix",
+          "startLine": 17,
+          "endLine": 26,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 18,
+            "endLine": 19,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "defaultprevented",
+          "startLine": 27,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 27,
+            "endLine": 27,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "dispatch-4",
+          "startLine": 28,
+          "endLine": 39,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 10,
+            "endLine": 33,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

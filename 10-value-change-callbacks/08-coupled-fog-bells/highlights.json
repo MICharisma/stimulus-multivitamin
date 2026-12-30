@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "unguarded_bells_controller.js": {
+      "regions": [
+        {
+          "name": "slipintervalvaluechanged",
+          "startLine": 19,
+          "endLine": 23,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 2,
+            "endLine": 19,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "waadahintervalvaluechanged",
+          "startLine": 25,
+          "endLine": 29,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 2,
+            "endLine": 25,
+            "endColumn": 28
+          }
+        }
+      ]
+    },
+    "guarded_bells_controller.js": {
+      "regions": [
+        {
+          "name": "slipintervalvaluechanged-3",
+          "startLine": 14,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 33,
+            "endLine": 16,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "waadahintervalvaluechanged-4",
+          "startLine": 19,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 31,
+            "endLine": 21,
+            "endColumn": 34
+          }
+        }
+      ]
+    }
+  }
+}

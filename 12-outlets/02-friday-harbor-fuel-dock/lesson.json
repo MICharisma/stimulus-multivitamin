@@ -1,0 +1,58 @@
+{
+  "title": "Friday Harbor fuel dock",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Let one selector cover the fuel dock",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "data-outlet",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Collect element IDs and controller IDs side by side",
+      "api": "fuelPumpOutletElements",
+      "regions": [
+        {
+          "name": "fuel_dock_controller.js#fuelpumpoutletelements",
+          "role": "primary"
+        },
+        {
+          "name": "data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the connected pumps’ grades",
+      "api": "fuelPumpOutlets",
+      "regions": [
+        {
+          "name": "fuel_dock_controller.js#fuelpumpoutlets",
+          "role": "primary"
+        },
+        {
+          "name": "fuel_dock_controller.js#fuelpumpoutletelements",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check which pump comes first",
+      "api": "fuelPumpOutletElement",
+      "regions": [
+        {
+          "name": "fuel_dock_controller.js#fuelpumpoutletelement",
+          "role": "primary"
+        },
+        {
+          "name": "fuel_dock_controller.js#fuelpumpoutlets",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

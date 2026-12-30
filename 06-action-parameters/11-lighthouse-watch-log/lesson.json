@@ -1,0 +1,54 @@
+{
+  "title": "Lighthouse watch log",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Attach the watch and station to the section",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add a visitor parameter to the focused field",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-param",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the section’s own keys when the shortcut fires",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "watch_log_controller.js#event-params",
+          "role": "primary"
+        },
+        {
+          "name": "data-param-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check a buoy button for the station name",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "watch_log_controller.js#event-params-4",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

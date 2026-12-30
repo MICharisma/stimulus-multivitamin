@@ -1,0 +1,72 @@
+{
+  "title": "Port Townsend hoist log",
+  "source": "hoist_log_controller.js",
+  "steps": [
+    {
+      "label": "Give the hoist log a winch outlet",
+      "api": "static outlets",
+      "regions": [
+        {
+          "name": "static-outlets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Select Quincy’s winch by ID",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "index.html#data-outlet",
+          "role": "primary"
+        },
+        {
+          "name": "static-outlets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Call the neighboring controller directly",
+      "api": "winchOutlet",
+      "regions": [
+        {
+          "name": "winchoutlet",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Return the reduced strain",
+      "api": "ease",
+      "regions": [
+        {
+          "name": "winch_controller.js#ease",
+          "role": "primary"
+        },
+        {
+          "name": "winchoutlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the controller, element and match count",
+      "api": "winchOutletElement",
+      "regions": [
+        {
+          "name": "winchoutletelement",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-outlet",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

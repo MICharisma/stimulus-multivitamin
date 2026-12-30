@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "keeper_slate_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch",
+          "startLine": 16,
+          "endLine": 19,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 32,
+            "endLine": 16,
+            "endColumn": 40
+          }
+        },
+        {
+          "name": "dispatch-5",
+          "startLine": 23,
+          "endLine": 26,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 32,
+            "endLine": 23,
+            "endColumn": 48
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "document",
+          "startLine": 68,
+          "endLine": 73,
+          "focus": {
+            "startLine": 72,
+            "startColumn": 78,
+            "endLine": 72,
+            "endColumn": 93
+          }
+        }
+      ]
+    },
+    "watch_book_controller.js": {
+      "regions": [
+        {
+          "name": "event-params",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 81,
+            "endLine": 22,
+            "endColumn": 101
+          }
+        },
+        {
+          "name": "event-type",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 32,
+            "endLine": 27,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

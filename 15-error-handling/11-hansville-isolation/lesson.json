@@ -1,0 +1,68 @@
+{
+  "title": "Hansville isolation",
+  "source": "mid_lamp_controller.js",
+  "steps": [
+    {
+      "label": "Break the middle lamp while connecting",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "throw",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Record the isolated connection failure",
+      "api": "Application.handleError",
+      "regions": [
+        {
+          "name": "index.html#application-handleerror",
+          "role": "primary"
+        },
+        {
+          "name": "throw",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Supply a malformed fax for the next scan",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "index.html#data-value",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "See why the bad object fails before the callback",
+      "api": "menuValueChanged",
+      "regions": [
+        {
+          "name": "bad_fax_controller.js#menuvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Identify the opening message the scan skips",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "bad_fax_controller.js#connect",
+          "role": "primary"
+        },
+        {
+          "name": "bad_fax_controller.js#menuvaluechanged",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

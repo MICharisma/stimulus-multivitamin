@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "files": {
+    "retort_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch",
+          "startLine": 15,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 23,
+            "endLine": 16,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "event-params",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 16,
+            "endLine": 17,
+            "endColumn": 28
+          }
+        }
+      ]
+    },
+    "cook_floor_controller.js": {
+      "regions": [
+        {
+          "name": "customevent-detail",
+          "startLine": 23,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 52,
+            "endLine": 23,
+            "endColumn": 64
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "window",
+          "startLine": 90,
+          "endLine": 97,
+          "focus": {
+            "startLine": 93,
+            "startColumn": 30,
+            "endLine": 93,
+            "endColumn": 43
+          }
+        }
+      ]
+    },
+    "belt_clerk_controller.js": {
+      "regions": [
+        {
+          "name": "customevent-detail-4",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 52,
+            "endLine": 22,
+            "endColumn": 64
+          }
+        }
+      ]
+    }
+  }
+}

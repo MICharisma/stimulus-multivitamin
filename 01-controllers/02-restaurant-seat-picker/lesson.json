@@ -1,0 +1,58 @@
+{
+  "title": "Restaurant seat picker",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give the first table its own host",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep held seats on this instance",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "dining_table_controller.js#initialize",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Release a held seat or take a free seat below the limit",
+      "api": "Set.has",
+      "regions": [
+        {
+          "name": "dining_table_controller.js#set-has",
+          "role": "primary"
+        },
+        {
+          "name": "dining_table_controller.js#initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Confirm just this table’s holds",
+      "api": "bookHeldSeats",
+      "regions": [
+        {
+          "name": "dining_table_controller.js#bookheldseats",
+          "role": "primary"
+        },
+        {
+          "name": "dining_table_controller.js#set-has",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

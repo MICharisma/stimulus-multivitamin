@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "application.js": {
+      "regions": [
+        {
+          "name": "application-start",
+          "startLine": 6,
+          "endLine": 8,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 31,
+            "endLine": 7,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "application-register",
+          "startLine": 10,
+          "endLine": 13,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 0,
+            "endLine": 11,
+            "endColumn": 13
+          }
+        },
+        {
+          "name": "getcontrollerforelementandidentifier",
+          "startLine": 15,
+          "endLine": 21,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 25,
+            "endLine": 17,
+            "endColumn": 61
+          }
+        }
+      ]
+    }
+  }
+}

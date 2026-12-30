@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "smoke_rack_controller.js": {
+      "regions": [
+        {
+          "name": "sidetargetconnected",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 2,
+            "endLine": 24,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "sidetargetdisconnected",
+          "startLine": 30,
+          "endLine": 34,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 2,
+            "endLine": 30,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "sidetargets",
+          "startLine": 36,
+          "endLine": 40,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 24,
+            "endLine": 37,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

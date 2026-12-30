@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "registeractionoption",
+          "startLine": 41,
+          "endLine": 59,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 18,
+            "endLine": 47,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "open",
+          "startLine": 83,
+          "endLine": 84,
+          "focus": {
+            "startLine": 84,
+            "startColumn": 65,
+            "endLine": 84,
+            "endColumn": 70
+          }
+        }
+      ]
+    },
+    "fare_guide_controller.js": {
+      "regions": [
+        {
+          "name": "event",
+          "startLine": 20,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 55,
+            "endLine": 22,
+            "endColumn": 68
+          }
+        },
+        {
+          "name": "open-4",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 2,
+            "endLine": 26,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "open-5",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 2,
+            "endLine": 31,
+            "endColumn": 16
+          }
+        }
+      ]
+    }
+  }
+}

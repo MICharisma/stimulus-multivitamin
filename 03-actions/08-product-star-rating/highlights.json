@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "customevent",
+          "startLine": 82,
+          "endLine": 83,
+          "focus": {
+            "startLine": 83,
+            "startColumn": 25,
+            "endLine": 83,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "pointermove",
+          "startLine": 92,
+          "endLine": 94,
+          "focus": {
+            "startLine": 94,
+            "startColumn": 29,
+            "endLine": 94,
+            "endColumn": 65
+          }
+        }
+      ]
+    },
+    "star_rating_controller.js": {
+      "regions": [
+        {
+          "name": "click",
+          "startLine": 41,
+          "endLine": 45,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 30,
+            "endLine": 42,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "dispatch",
+          "startLine": 75,
+          "endLine": 81,
+          "focus": {
+            "startLine": 80,
+            "startColumn": 4,
+            "endLine": 80,
+            "endColumn": 17
+          }
+        }
+      ]
+    }
+  }
+}

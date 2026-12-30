@@ -1,0 +1,58 @@
+{
+  "title": "Insurance quote connect order",
+  "source": "coverage_option_controller.js",
+  "steps": [
+    {
+      "label": "Let an option join a quote that arrived first",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Collect options that arrived before the quote",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "insurance_quote_controller.js#connect-2",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Unregister one coverage safely",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "insurance_quote_controller.js#connect-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Close enrollment when the quote goes away",
+      "api": "Set.clear",
+      "regions": [
+        {
+          "name": "insurance_quote_controller.js#set-clear",
+          "role": "primary"
+        },
+        {
+          "name": "disconnect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

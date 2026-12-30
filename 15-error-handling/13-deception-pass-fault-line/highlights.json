@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "files": {
+    "application.js": {
+      "regions": [
+        {
+          "name": "logger-error",
+          "startLine": 33,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 6,
+            "endLine": 36,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "application-handleerror",
+          "startLine": 41,
+          "endLine": 45,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 25,
+            "endLine": 42,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "application-handleerror-3",
+          "startLine": 46,
+          "endLine": 49,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 15,
+            "endLine": 46,
+            "endColumn": 25
+          }
+        }
+      ]
+    },
+    "async_init_controller.js": {
+      "regions": [
+        {
+          "name": "async",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 4,
+            "endLine": 13,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "async-5",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 4,
+            "endLine": 29,
+            "endColumn": 9
+          }
+        }
+      ]
+    },
+    "pass_gate_controller.js": {
+      "regions": [
+        {
+          "name": "throw",
+          "startLine": 43,
+          "endLine": 43,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 10,
+            "endLine": 43,
+            "endColumn": 23
+          }
+        }
+      ]
+    }
+  }
+}

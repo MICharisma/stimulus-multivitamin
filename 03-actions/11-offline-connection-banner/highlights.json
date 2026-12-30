@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "offline-window",
+          "startLine": 80,
+          "endLine": 82,
+          "focus": {
+            "startLine": 82,
+            "startColumn": 24,
+            "endLine": 82,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "online-window",
+          "startLine": 87,
+          "endLine": 88,
+          "focus": {
+            "startLine": 88,
+            "startColumn": 28,
+            "endLine": 88,
+            "endColumn": 41
+          }
+        }
+      ]
+    },
+    "connection_banner_controller.js": {
+      "regions": [
+        {
+          "name": "showoffline",
+          "startLine": 27,
+          "endLine": 32,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 2,
+            "endLine": 27,
+            "endColumn": 13
+          }
+        }
+      ]
+    },
+    "job_notes_controller.js": {
+      "regions": [
+        {
+          "name": "for-of",
+          "startLine": 48,
+          "endLine": 50,
+          "focus": {
+            "startLine": 49,
+            "startColumn": 47,
+            "endLine": 49,
+            "endColumn": 65
+          }
+        },
+        {
+          "name": "visibilitychange-document",
+          "startLine": 52,
+          "endLine": 54,
+          "focus": {
+            "startLine": 53,
+            "startColumn": 8,
+            "endLine": 53,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

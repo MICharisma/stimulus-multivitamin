@@ -1,0 +1,58 @@
+{
+  "title": "Menu that closes on outside click",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Listen for clicks beyond the issue menu",
+      "api": "click@document",
+      "regions": [
+        {
+          "name": "click-document",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep clicks inside the current menu",
+      "api": "target",
+      "regions": [
+        {
+          "name": "dropdown_menu_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "click-document",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Treat the submenu opener as part of its menu",
+      "api": "contains",
+      "regions": [
+        {
+          "name": "dropdown_menu_controller.js#contains",
+          "role": "primary"
+        },
+        {
+          "name": "dropdown_menu_controller.js#target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Sort issues before closing the menu",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action",
+          "role": "primary"
+        },
+        {
+          "name": "click-document",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

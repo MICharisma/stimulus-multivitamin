@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-value",
+          "startLine": 63,
+          "endLine": 68,
+          "focus": {
+            "startLine": 66,
+            "startColumn": 38,
+            "endLine": 66,
+            "endColumn": 49
+          }
+        }
+      ]
+    },
+    "wick_log_controller.js": {
+      "regions": [
+        {
+          "name": "object",
+          "startLine": 16,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 10,
+            "endLine": 17,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "lampvalue",
+          "startLine": 25,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 23,
+            "endLine": 27,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "sparelampvalue",
+          "startLine": 31,
+          "endLine": 38,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 25,
+            "endLine": 33,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

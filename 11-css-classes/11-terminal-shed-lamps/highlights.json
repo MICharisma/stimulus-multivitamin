@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "wharf_controller.js": {
+      "regions": [
+        {
+          "name": "static-classes",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 2,
+            "endLine": 14,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "setattribute",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 17,
+            "endLine": 34,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "setattribute-5",
+          "startLine": 41,
+          "endLine": 42,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 17,
+            "endLine": 41,
+            "endColumn": 29
+          }
+        }
+      ]
+    },
+    "wharf_shed_controller.js": {
+      "regions": [
+        {
+          "name": "static-classes-2",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 2,
+            "endLine": 13,
+            "endColumn": 16
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 71,
+          "endLine": 80,
+          "focus": {
+            "startLine": 74,
+            "startColumn": 13,
+            "endLine": 74,
+            "endColumn": 34
+          }
+        }
+      ]
+    }
+  }
+}

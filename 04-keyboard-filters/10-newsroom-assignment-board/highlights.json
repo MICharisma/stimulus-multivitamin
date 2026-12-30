@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keydown-alt-right",
+          "startLine": 66,
+          "endLine": 67,
+          "focus": {
+            "startLine": 67,
+            "startColumn": 74,
+            "endLine": 67,
+            "endColumn": 91
+          }
+        }
+      ]
+    },
+    "assignment_board_controller.js": {
+      "regions": [
+        {
+          "name": "keyboardevent-key",
+          "startLine": 43,
+          "endLine": 47,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 32,
+            "endLine": 43,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "keydown-alt-up",
+          "startLine": 54,
+          "endLine": 62,
+          "focus": {
+            "startLine": 56,
+            "startColumn": 35,
+            "endLine": 56,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "keydown-shift-alt-left",
+          "startLine": 71,
+          "endLine": 73,
+          "focus": {
+            "startLine": 71,
+            "startColumn": 51,
+            "endLine": 71,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "keydown-ctrl-enter",
+          "startLine": 76,
+          "endLine": 84,
+          "focus": {
+            "startLine": 76,
+            "startColumn": 2,
+            "endLine": 76,
+            "endColumn": 11
+          }
+        }
+      ]
+    }
+  }
+}

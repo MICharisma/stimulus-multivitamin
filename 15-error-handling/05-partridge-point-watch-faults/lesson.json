@@ -1,0 +1,64 @@
+{
+  "title": "Partridge Point watch faults",
+  "source": "init_lamp_controller.js",
+  "steps": [
+    {
+      "label": "Throw while preparing the first wick",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check whether the lamp still connects",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare a failure in connection",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "connect_lamp_controller.js#throw",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare a failure when leaving",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "disc_lamp_controller.js#throw-4",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Route the three lifecycle reports to one tape",
+      "api": "Application.handleError",
+      "regions": [
+        {
+          "name": "index.html#application-handleerror",
+          "role": "primary"
+        },
+        {
+          "name": "disc_lamp_controller.js#throw-4",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

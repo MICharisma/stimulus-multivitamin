@@ -1,0 +1,54 @@
+{
+  "title": "Hotel key encoder",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Let a document keydown consume the one-shot listener",
+      "api": ":once:prevent",
+      "regions": [
+        {
+          "name": "once-prevent",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Trace the first key even when it was not Enter",
+      "api": "KeyboardEvent.key",
+      "regions": [
+        {
+          "name": "key_encoder_controller.js#keyboardevent-key",
+          "role": "primary"
+        },
+        {
+          "name": "once-prevent",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Count only an Enter that reached encoding",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "key_encoder_controller.js#defaultprevented",
+          "role": "primary"
+        },
+        {
+          "name": "once-prevent",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Offer an independent one-shot button",
+      "api": ":once",
+      "regions": [
+        {
+          "name": "once",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

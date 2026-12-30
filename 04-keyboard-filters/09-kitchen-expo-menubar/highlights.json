@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keydown-alt-r-window",
+          "startLine": 70,
+          "endLine": 71,
+          "focus": {
+            "startLine": 71,
+            "startColumn": 28,
+            "endLine": 71,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "keydown-right",
+          "startLine": 74,
+          "endLine": 75,
+          "focus": {
+            "startLine": 75,
+            "startColumn": 69,
+            "endLine": 75,
+            "endColumn": 82
+          }
+        }
+      ]
+    },
+    "kitchen_menubar_controller.js": {
+      "regions": [
+        {
+          "name": "stoppropagation",
+          "startLine": 39,
+          "endLine": 47,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 10,
+            "endLine": 41,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "keydown-down",
+          "startLine": 49,
+          "endLine": 55,
+          "focus": {
+            "startLine": 54,
+            "startColumn": 9,
+            "endLine": 54,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "keydown-up",
+          "startLine": 57,
+          "endLine": 64,
+          "focus": {
+            "startLine": 63,
+            "startColumn": 10,
+            "endLine": 63,
+            "endColumn": 22
+          }
+        }
+      ]
+    }
+  }
+}

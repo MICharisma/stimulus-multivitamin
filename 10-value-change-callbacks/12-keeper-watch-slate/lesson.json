@@ -1,0 +1,54 @@
+{
+  "title": "Keeper watch slate",
+  "source": "watch_slate_controller.js",
+  "steps": [
+    {
+      "label": "Load and type-check saved watch settings",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Paint and persist the restored station",
+      "api": "stationValueChanged",
+      "regions": [
+        {
+          "name": "stationvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "See the late slate write its opening settings",
+      "api": "stationValueChanged",
+      "regions": [
+        {
+          "name": "late_slate_controller.js#stationvaluechanged-3",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check what is left by the time it reads storage",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "late_slate_controller.js#connect",
+          "role": "primary"
+        },
+        {
+          "name": "late_slate_controller.js#stationvaluechanged-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

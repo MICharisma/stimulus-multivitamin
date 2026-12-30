@@ -1,0 +1,58 @@
+{
+  "title": "Cart quantity steppers",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Pair a line action with a cart action",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Enforce the stock ceiling before totaling",
+      "api": "Value",
+      "regions": [
+        {
+          "name": "cart_line_controller.js#value",
+          "role": "primary"
+        },
+        {
+          "name": "data-action",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the updated quantities from every line",
+      "api": "dataset",
+      "regions": [
+        {
+          "name": "shopping_cart_controller.js#dataset",
+          "role": "primary"
+        },
+        {
+          "name": "cart_line_controller.js#value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep the same action order when the shopper types",
+      "api": "input",
+      "regions": [
+        {
+          "name": "input",
+          "role": "primary"
+        },
+        {
+          "name": "data-action",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

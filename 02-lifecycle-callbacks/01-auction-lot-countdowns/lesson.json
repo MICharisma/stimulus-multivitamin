@@ -1,0 +1,58 @@
+{
+  "title": "Auction lot countdowns",
+  "source": "lot_countdown_controller.js",
+  "steps": [
+    {
+      "label": "Set the lot deadline once",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resume the original clock when a lot returns",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Stop ticking while the lot is off the page",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Release the interval",
+      "api": "clearInterval",
+      "regions": [
+        {
+          "name": "clearinterval",
+          "role": "primary"
+        },
+        {
+          "name": "disconnect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

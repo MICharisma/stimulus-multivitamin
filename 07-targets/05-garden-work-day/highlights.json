@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "work_day_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 9,
+            "endLine": 25,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "plottargets",
+          "startLine": 29,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 16,
+            "endLine": 30,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "plottargetconnected",
+          "startLine": 33,
+          "endLine": 36,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "dataset",
+          "startLine": 41,
+          "endLine": 44,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 17,
+            "endLine": 43,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "array-includes",
+          "startLine": 45,
+          "endLine": 46,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 34,
+            "endLine": 45,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

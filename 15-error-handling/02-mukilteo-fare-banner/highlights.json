@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "files": {
+    "fare_window_controller.js": {
+      "regions": [
+        {
+          "name": "throw",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 4,
+            "endLine": 21,
+            "endColumn": 9
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-handleerror",
+          "startLine": 38,
+          "endLine": 63,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 35,
+            "endLine": 50,
+            "endColumn": 52
+          }
+        }
+      ]
+    },
+    "departure_clock_controller.js": {
+      "regions": [
+        {
+          "name": "target",
+          "startLine": 16,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 9,
+            "endLine": 17,
+            "endColumn": 22
+          }
+        }
+      ]
+    }
+  }
+}

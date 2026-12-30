@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "sugar_shack_controller.js": {
+      "regions": [
+        {
+          "name": "static-values",
+          "startLine": 15,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 4,
+            "endLine": 17,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "evaporatornamevalue",
+          "startLine": 27,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 9,
+            "endLine": 27,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "hasevaporatornamevalue",
+          "startLine": 33,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 16,
+            "endLine": 34,
+            "endColumn": 38
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-value",
+          "startLine": 62,
+          "endLine": 68,
+          "focus": {
+            "startLine": 66,
+            "startColumn": 27,
+            "endLine": 66,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "night_watch_controller.js": {
+      "regions": [
+        {
+          "name": "vesseltargetconnected",
+          "startLine": 45,
+          "endLine": 50,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 2,
+            "endLine": 45,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "vesseltargetdisconnected",
+          "startLine": 52,
+          "endLine": 58,
+          "focus": {
+            "startLine": 52,
+            "startColumn": 2,
+            "endLine": 52,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "overduetargetconnected",
+          "startLine": 60,
+          "endLine": 64,
+          "focus": {
+            "startLine": 60,
+            "startColumn": 2,
+            "endLine": 60,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "overduetargetdisconnected",
+          "startLine": 66,
+          "endLine": 73,
+          "focus": {
+            "startLine": 66,
+            "startColumn": 2,
+            "endLine": 66,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 81,
+          "endLine": 83,
+          "focus": {
+            "startLine": 81,
+            "startColumn": 2,
+            "endLine": 81,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "element-append",
+          "startLine": 85,
+          "endLine": 89,
+          "focus": {
+            "startLine": 87,
+            "startColumn": 54,
+            "endLine": 87,
+            "endColumn": 74
+          }
+        }
+      ]
+    }
+  }
+}

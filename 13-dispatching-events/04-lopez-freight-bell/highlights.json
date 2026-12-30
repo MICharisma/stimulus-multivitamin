@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "freight_desk_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch",
+          "startLine": 16,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 23,
+            "endLine": 16,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "target",
+          "startLine": 22,
+          "endLine": 25,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 6,
+            "endLine": 23,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "bubbles",
+          "startLine": 31,
+          "endLine": 35,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 6,
+            "endLine": 33,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "target-4",
+          "startLine": 41,
+          "endLine": 44,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 6,
+            "endLine": 42,
+            "endColumn": 22
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "window",
+          "startLine": 110,
+          "endLine": 114,
+          "focus": {
+            "startLine": 113,
+            "startColumn": 36,
+            "endLine": 113,
+            "endColumn": 49
+          }
+        }
+      ]
+    }
+  }
+}

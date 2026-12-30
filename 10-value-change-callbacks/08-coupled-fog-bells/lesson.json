@@ -1,0 +1,54 @@
+{
+  "title": "Coupled fog bells",
+  "source": "unguarded_bells_controller.js",
+  "steps": [
+    {
+      "label": "Pass a longer wait to Waadah Island",
+      "api": "slipIntervalValueChanged",
+      "regions": [
+        {
+          "name": "slipintervalvaluechanged",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "See why Slip Point keeps answering",
+      "api": "waadahIntervalValueChanged",
+      "regions": [
+        {
+          "name": "waadahintervalvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "slipintervalvaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Forward only a new interval",
+      "api": "slipIntervalValueChanged",
+      "regions": [
+        {
+          "name": "guarded_bells_controller.js#slipintervalvaluechanged-3",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Let matching bell schedules settle",
+      "api": "waadahIntervalValueChanged",
+      "regions": [
+        {
+          "name": "guarded_bells_controller.js#waadahintervalvaluechanged-4",
+          "role": "primary"
+        },
+        {
+          "name": "guarded_bells_controller.js#slipintervalvaluechanged-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

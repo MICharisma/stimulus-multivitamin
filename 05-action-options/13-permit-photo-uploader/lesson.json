@@ -1,0 +1,72 @@
+{
+  "title": "Permit photo uploader",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Register the file check alongside the online test",
+      "api": "registerActionOption",
+      "regions": [
+        {
+          "name": "registeractionoption",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Require both checks before reading a file",
+      "api": ":online:accepted",
+      "regions": [
+        {
+          "name": "online-accepted",
+          "role": "primary"
+        },
+        {
+          "name": "registeractionoption",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Queue an accepted photo and clear the picker",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "permit_upload_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "online-accepted",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Handle drops inside the highlighted zone",
+      "api": ":prevent:stop",
+      "regions": [
+        {
+          "name": "prevent-stop",
+          "role": "primary"
+        },
+        {
+          "name": "registeractionoption",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send a dropped photo through the same queue",
+      "api": "DataTransfer.files",
+      "regions": [
+        {
+          "name": "permit_upload_controller.js#datatransfer-files",
+          "role": "primary"
+        },
+        {
+          "name": "prevent-stop",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

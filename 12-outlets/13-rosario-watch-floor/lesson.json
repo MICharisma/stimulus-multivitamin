@@ -1,0 +1,68 @@
+{
+  "title": "Rosario watch floor",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Select the night order alongside a sector bell",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "data-outlet",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Log its arrival before the desk opens",
+      "api": "nightOrderOutletConnected",
+      "regions": [
+        {
+          "name": "rosario_desk_controller.js#nightorderoutletconnected",
+          "role": "primary"
+        },
+        {
+          "name": "data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Inspect the tag hosting the night order",
+      "api": "nightOrderOutletElement",
+      "regions": [
+        {
+          "name": "rosario_desk_controller.js#nightorderoutletelement",
+          "role": "primary"
+        },
+        {
+          "name": "rosario_desk_controller.js#nightorderoutletconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Throw while the lane slip attaches",
+      "api": "laneBellOutletConnected",
+      "regions": [
+        {
+          "name": "lane_slip_controller.js#lanebelloutletconnected",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Locate the opening message the throw prevented",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "lane_slip_controller.js#connect",
+          "role": "primary"
+        },
+        {
+          "name": "lane_slip_controller.js#lanebelloutletconnected",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

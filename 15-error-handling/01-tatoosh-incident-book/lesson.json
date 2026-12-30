@@ -1,0 +1,44 @@
+{
+  "title": "Tatoosh incident book",
+  "source": "tide_staff_controller.js",
+  "steps": [
+    {
+      "label": "Fail a tide reading",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "throw",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Route the report to the incident book",
+      "api": "Application.handleError",
+      "regions": [
+        {
+          "name": "index.html#application-handleerror",
+          "role": "primary"
+        },
+        {
+          "name": "throw",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Ring a neighboring bell after the failure",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "bell_watch_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#application-handleerror",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

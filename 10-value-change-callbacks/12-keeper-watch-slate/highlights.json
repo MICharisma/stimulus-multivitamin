@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "watch_slate_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 17,
+          "endLine": 24,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 2,
+            "endLine": 17,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "stationvaluechanged",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 2,
+            "endLine": 26,
+            "endColumn": 21
+          }
+        }
+      ]
+    },
+    "late_slate_controller.js": {
+      "regions": [
+        {
+          "name": "stationvaluechanged-3",
+          "startLine": 16,
+          "endLine": 18,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 2,
+            "endLine": 16,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "connect",
+          "startLine": 28,
+          "endLine": 36,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 2,
+            "endLine": 28,
+            "endColumn": 9
+          }
+        }
+      ]
+    }
+  }
+}

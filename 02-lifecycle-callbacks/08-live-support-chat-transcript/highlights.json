@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "chat_transcript_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 18,
+          "endLine": 23,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 31,
+            "endLine": 19,
+            "endColumn": 47
+          }
+        },
+        {
+          "name": "connect",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 59,
+            "endLine": 27,
+            "endColumn": 68
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 36,
+          "endLine": 39,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 4,
+            "endLine": 38,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "mutationrecord",
+          "startLine": 41,
+          "endLine": 43,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 38,
+            "endLine": 43,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

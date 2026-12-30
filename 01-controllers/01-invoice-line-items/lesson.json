@@ -1,0 +1,72 @@
+{
+  "title": "Invoice line-item editor",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Register the bakery’s row controller",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Bind a separate instance to each invoice row",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Let a new row find its invoice",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "line_item_controller.js#connect",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Skip any rows still waiting to connect",
+      "api": "getControllerForElementAndIdentifier",
+      "regions": [
+        {
+          "name": "invoice_controller.js#getcontrollerforelementandidentifier",
+          "role": "primary"
+        },
+        {
+          "name": "line_item_controller.js#connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add the connected subtotals in cents",
+      "api": "Array.reduce",
+      "regions": [
+        {
+          "name": "invoice_controller.js#array-reduce",
+          "role": "primary"
+        },
+        {
+          "name": "invoice_controller.js#getcontrollerforelementandidentifier",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

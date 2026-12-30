@@ -1,0 +1,58 @@
+{
+  "title": "Kelp dryer trays",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give the first dryer a scorching alarm",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Leave the comparison tray with only a steady style",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try an unguarded singular read",
+      "api": "scorchingClass",
+      "regions": [
+        {
+          "name": "dryer_tray_controller.js#scorchingclass",
+          "role": "primary"
+        },
+        {
+          "name": "data-class-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Choose the fallback before looking up the alarm",
+      "api": "hasScorchingClass",
+      "regions": [
+        {
+          "name": "dryer_tray_controller.js#hasscorchingclass",
+          "role": "primary"
+        },
+        {
+          "name": "data-class-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

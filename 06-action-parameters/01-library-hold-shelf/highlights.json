@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 70,
+          "endLine": 75,
+          "focus": {
+            "startLine": 73,
+            "startColumn": 36,
+            "endLine": 73,
+            "endColumn": 53
+          }
+        }
+      ]
+    },
+    "hold_shelf_controller.js": {
+      "regions": [
+        {
+          "name": "event-params",
+          "startLine": 15,
+          "endLine": 19,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 12,
+            "endLine": 16,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "object-entries",
+          "startLine": 23,
+          "endLine": 28,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 11,
+            "endLine": 24,
+            "endColumn": 25
+          }
+        }
+      ]
+    }
+  }
+}

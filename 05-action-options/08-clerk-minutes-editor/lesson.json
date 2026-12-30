@@ -1,0 +1,54 @@
+{
+  "title": "Clerk minutes editor",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Suppress the browser shortcut at the window",
+      "api": ":prevent",
+      "regions": [
+        {
+          "name": "prevent",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Record the cancellation with the saved minutes",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "minutes_editor_controller.js#defaultprevented",
+          "role": "primary"
+        },
+        {
+          "name": "prevent",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Limit Enter to the search field",
+      "api": "keydown.enter:prevent",
+      "regions": [
+        {
+          "name": "keydown-enter-prevent",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Explain what happened on an empty search",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "minutes_editor_controller.js#defaultprevented-4",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-enter-prevent",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

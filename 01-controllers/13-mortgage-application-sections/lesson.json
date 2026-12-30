@@ -1,0 +1,72 @@
+{
+  "title": "Mortgage application sections",
+  "source": "mortgage/section_controller.js",
+  "steps": [
+    {
+      "label": "Give every section its own required fields",
+      "api": "Controller",
+      "regions": [
+        {
+          "name": "controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Specialize one section for income",
+      "api": "extends",
+      "regions": [
+        {
+          "name": "mortgage/income_section_controller.js#extends",
+          "role": "primary"
+        },
+        {
+          "name": "controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Specialize another for debts",
+      "api": "extends",
+      "regions": [
+        {
+          "name": "mortgage/debts_section_controller.js#extends-3",
+          "role": "primary"
+        },
+        {
+          "name": "controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Collect only sections inside this application in form order",
+      "api": "application.controllers",
+      "regions": [
+        {
+          "name": "mortgage/application_controller.js#application-controllers",
+          "role": "primary"
+        },
+        {
+          "name": "mortgage/debts_section_controller.js#extends-3",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Total each kind of section separately",
+      "api": "instanceof",
+      "regions": [
+        {
+          "name": "mortgage/application_controller.js#instanceof",
+          "role": "primary"
+        },
+        {
+          "name": "mortgage/application_controller.js#application-controllers",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

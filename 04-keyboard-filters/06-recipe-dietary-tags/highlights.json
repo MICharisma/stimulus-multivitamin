@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keydown-tab",
+          "startLine": 82,
+          "endLine": 84,
+          "focus": {
+            "startLine": 83,
+            "startColumn": 72,
+            "endLine": 83,
+            "endColumn": 83
+          }
+        }
+      ]
+    },
+    "dietary_tags_controller.js": {
+      "regions": [
+        {
+          "name": "preventdefault",
+          "startLine": 21,
+          "endLine": 26,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 10,
+            "endLine": 23,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "keyboardevent-key",
+          "startLine": 34,
+          "endLine": 39,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 8,
+            "endLine": 35,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "keyboardevent-key-4",
+          "startLine": 40,
+          "endLine": 42,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 22,
+            "endLine": 40,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

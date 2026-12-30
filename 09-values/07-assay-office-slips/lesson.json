@@ -1,0 +1,64 @@
+{
+  "title": "Assay office slips",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Use an underscore between groups of digits",
+      "api": "Number",
+      "regions": [
+        {
+          "name": "number",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare a comma on the next assay slip",
+      "api": "Number",
+      "regions": [
+        {
+          "name": "number-2",
+          "role": "primary"
+        },
+        {
+          "name": "number",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read each weight through the numeric getter",
+      "api": "pennyweightsValue",
+      "regions": [
+        {
+          "name": "weight_slip_controller.js#pennyweightsvalue",
+          "role": "primary"
+        },
+        {
+          "name": "number-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Surface an invalid marks list",
+      "api": "marksValue",
+      "regions": [
+        {
+          "name": "mark_list_controller.js#marksvalue",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check the object on a separate finding card",
+      "api": "findingValue",
+      "regions": [
+        {
+          "name": "finding_card_controller.js#findingvalue",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

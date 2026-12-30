@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "submit",
+          "startLine": 79,
+          "endLine": 80,
+          "focus": {
+            "startLine": 80,
+            "startColumn": 27,
+            "endLine": 80,
+            "endColumn": 67
+          }
+        },
+        {
+          "name": "data-action",
+          "startLine": 82,
+          "endLine": 84,
+          "focus": {
+            "startLine": 84,
+            "startColumn": 30,
+            "endLine": 84,
+            "endColumn": 69
+          }
+        }
+      ]
+    },
+    "newsletter_signup_controller.js": {
+      "regions": [
+        {
+          "name": "array-destructuring",
+          "startLine": 32,
+          "endLine": 37,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 30,
+            "endLine": 34,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "stopimmediatepropagation",
+          "startLine": 66,
+          "endLine": 72,
+          "focus": {
+            "startLine": 68,
+            "startColumn": 12,
+            "endLine": 68,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "preventdefault",
+          "startLine": 75,
+          "endLine": 79,
+          "focus": {
+            "startLine": 76,
+            "startColumn": 10,
+            "endLine": 76,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

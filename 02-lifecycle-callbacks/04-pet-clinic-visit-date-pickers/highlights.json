@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "visit_date_picker_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 25,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 77,
+            "endLine": 28,
+            "endColumn": 92
+          }
+        },
+        {
+          "name": "flatpickr",
+          "startLine": 29,
+          "endLine": 33,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 18,
+            "endLine": 29,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "value",
+          "startLine": 34,
+          "endLine": 38,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 31,
+            "endLine": 36,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 42,
+          "endLine": 45,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 9,
+            "endLine": 43,
+            "endColumn": 25
+          }
+        }
+      ]
+    }
+  }
+}

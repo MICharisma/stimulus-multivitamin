@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "files": {
+    "intake_section_controller.js": {
+      "regions": [
+        {
+          "name": "static-targets",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 2,
+            "endLine": 12,
+            "endColumn": 16
+          }
+        }
+      ]
+    },
+    "insurance_section_controller.js": {
+      "regions": [
+        {
+          "name": "extends",
+          "startLine": 12,
+          "endLine": 14,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 21,
+            "endLine": 12,
+            "endColumn": 52
+          }
+        },
+        {
+          "name": "super",
+          "startLine": 15,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 4,
+            "endLine": 18,
+            "endColumn": 21
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-target",
+          "startLine": 66,
+          "endLine": 66,
+          "focus": {
+            "startLine": 66,
+            "startColumn": 19,
+            "endLine": 66,
+            "endColumn": 43
+          }
+        }
+      ]
+    }
+  }
+}

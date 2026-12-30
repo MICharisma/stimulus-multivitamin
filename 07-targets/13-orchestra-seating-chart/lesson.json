@@ -1,0 +1,82 @@
+{
+  "title": "Orchestra seating chart",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Share the work’s title with the concert program",
+      "api": "data-*-target",
+      "regions": [
+        {
+          "name": "data-target",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Revise the program’s title",
+      "api": "pieceTitleTarget",
+      "regions": [
+        {
+          "name": "concert_program_controller.js#piecetitletarget",
+          "role": "primary"
+        },
+        {
+          "name": "data-target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Assign the principal chair both names",
+      "api": "data-*-target",
+      "regions": [
+        {
+          "name": "data-target-3",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare all players with the first principal",
+      "api": "hasPrincipalTarget",
+      "regions": [
+        {
+          "name": "seating_chart_controller.js#hasprincipaltarget",
+          "role": "primary"
+        },
+        {
+          "name": "data-target-3",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Count chairs still in the template separately",
+      "api": "hasBenchBlueprintTarget",
+      "regions": [
+        {
+          "name": "seating_chart_controller.js#hasbenchblueprinttarget",
+          "role": "primary"
+        },
+        {
+          "name": "seating_chart_controller.js#hasprincipaltarget",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Narrow the display to one section",
+      "api": "chairTargets",
+      "regions": [
+        {
+          "name": "seating_chart_controller.js#chairtargets",
+          "role": "primary"
+        },
+        {
+          "name": "seating_chart_controller.js#hasprincipaltarget",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

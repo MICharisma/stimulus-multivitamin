@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 69,
+          "endLine": 72,
+          "focus": {
+            "startLine": 70,
+            "startColumn": 33,
+            "endLine": 70,
+            "endColumn": 51
+          }
+        }
+      ]
+    },
+    "seat_hold_controller.js": {
+      "regions": [
+        {
+          "name": "event-params",
+          "startLine": 21,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 4,
+            "endLine": 22,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "await",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 4,
+            "endLine": 24,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "event-params-4",
+          "startLine": 25,
+          "endLine": 29,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 21,
+            "endLine": 25,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

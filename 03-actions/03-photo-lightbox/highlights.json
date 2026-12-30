@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keydown-document",
+          "startLine": 77,
+          "endLine": 78,
+          "focus": {
+            "startLine": 78,
+            "startColumn": 28,
+            "endLine": 78,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "data-action",
+          "startLine": 82,
+          "endLine": 84,
+          "focus": {
+            "startLine": 82,
+            "startColumn": 111,
+            "endLine": 82,
+            "endColumn": 130
+          }
+        }
+      ]
+    },
+    "photo_lightbox_controller.js": {
+      "regions": [
+        {
+          "name": "currenttarget",
+          "startLine": 28,
+          "endLine": 34,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 24,
+            "endLine": 28,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "target",
+          "startLine": 45,
+          "endLine": 47,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 8,
+            "endLine": 46,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "defaultprevented",
+          "startLine": 57,
+          "endLine": 64,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 30,
+            "endLine": 58,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

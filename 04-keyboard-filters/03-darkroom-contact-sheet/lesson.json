@@ -1,0 +1,58 @@
+{
+  "title": "Darkroom contact sheet",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Attach the arrow filters to the contact sheet",
+      "api": "keydown.left",
+      "regions": [
+        {
+          "name": "keydown-left",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Override scrolling to select the previous frame",
+      "api": "preventDefault",
+      "regions": [
+        {
+          "name": "contact_sheet_controller.js#preventdefault",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-left",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use the right arrow for its neighbor",
+      "api": "keydown.right",
+      "regions": [
+        {
+          "name": "contact_sheet_controller.js#keydown-right",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-left",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Wrap the frame index and refresh the viewer",
+      "api": "Remainder",
+      "regions": [
+        {
+          "name": "contact_sheet_controller.js#remainder",
+          "role": "primary"
+        },
+        {
+          "name": "contact_sheet_controller.js#keydown-right",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "rehearsal_dinner_controller.js": {
+      "regions": [
+        {
+          "name": "htmltemplateelement-content",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 46,
+            "endLine": 24,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "dataset",
+          "startLine": 26,
+          "endLine": 30,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 9,
+            "endLine": 27,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "tablelisttarget",
+          "startLine": 31,
+          "endLine": 32,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 9,
+            "endLine": 31,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "guesttargets",
+          "startLine": 40,
+          "endLine": 45,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 24,
+            "endLine": 41,
+            "endColumn": 36
+          }
+        }
+      ]
+    }
+  }
+}

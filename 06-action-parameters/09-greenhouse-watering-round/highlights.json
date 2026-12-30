@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 77,
+          "endLine": 80,
+          "focus": {
+            "startLine": 78,
+            "startColumn": 36,
+            "endLine": 78,
+            "endColumn": 48
+          }
+        }
+      ]
+    },
+    "greenhouse_bed_controller.js": {
+      "regions": [
+        {
+          "name": "value",
+          "startLine": 25,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 31,
+            "endLine": 27,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "event-params",
+          "startLine": 29,
+          "endLine": 31,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 27,
+            "endLine": 29,
+            "endColumn": 46
+          }
+        },
+        {
+          "name": "domstringmap",
+          "startLine": 32,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 42,
+            "endLine": 33,
+            "endColumn": 56
+          }
+        }
+      ]
+    }
+  }
+}

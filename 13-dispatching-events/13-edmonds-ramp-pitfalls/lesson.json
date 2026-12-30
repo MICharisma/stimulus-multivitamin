@@ -1,0 +1,78 @@
+{
+  "title": "Edmonds ramp pitfalls",
+  "source": "ramp_bell_controller.js",
+  "steps": [
+    {
+      "label": "Share the sounding object with the ramp deck",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Watch the deck change the original depth",
+      "api": "CustomEvent.detail",
+      "regions": [
+        {
+          "name": "ramp_deck_controller.js#customevent-detail",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use click without a controller prefix",
+      "api": "prefix",
+      "regions": [
+        {
+          "name": "prefix",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish a synthetic horn from a real click",
+      "api": "MouseEvent",
+      "regions": [
+        {
+          "name": "mouseevent",
+          "role": "primary"
+        },
+        {
+          "name": "prefix",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send a custom change from the gauge",
+      "api": "target",
+      "regions": [
+        {
+          "name": "target",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep a supplied zero separate from a missing reading",
+      "api": "CustomEvent",
+      "regions": [
+        {
+          "name": "customevent",
+          "role": "primary"
+        },
+        {
+          "name": "target",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

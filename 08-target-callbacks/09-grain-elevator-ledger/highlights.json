@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "elevator_ledger_controller.js": {
+      "regions": [
+        {
+          "name": "loadtargetconnected",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 2,
+            "endLine": 24,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "loadtargetdisconnected",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 2,
+            "endLine": 29,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "innerhtml",
+          "startLine": 44,
+          "endLine": 47,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 19,
+            "endLine": 44,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "boardbushels",
+          "startLine": 50,
+          "endLine": 52,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 2,
+            "endLine": 50,
+            "endColumn": 14
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 72,
+          "endLine": 77,
+          "focus": {
+            "startLine": 74,
+            "startColumn": 37,
+            "endLine": 74,
+            "endColumn": 53
+          }
+        }
+      ]
+    },
+    "dispatch_slip_controller.js": {
+      "regions": [
+        {
+          "name": "event-params",
+          "startLine": 14,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 78,
+            "endLine": 16,
+            "endColumn": 87
+          }
+        }
+      ]
+    },
+    "courier_radio_controller.js": {
+      "regions": [
+        {
+          "name": "event-params-3",
+          "startLine": 15,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 82,
+            "endLine": 17,
+            "endColumn": 93
+          }
+        }
+      ]
+    }
+  }
+}

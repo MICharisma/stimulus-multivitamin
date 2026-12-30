@@ -1,0 +1,58 @@
+{
+  "title": "Destruction Island foghorn",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Register the horn after the entrance log is running",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Identify the horn already waiting on the page",
+      "api": "hasReadingTarget",
+      "regions": [
+        {
+          "name": "fog_horn_controller.js#hasreadingtarget",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give a spare horn the same identifier",
+      "api": "afterLoad",
+      "regions": [
+        {
+          "name": "fog_horn_controller.js#afterload",
+          "role": "primary"
+        },
+        {
+          "name": "fog_horn_controller.js#hasreadingtarget",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add it before the loading hook finishes",
+      "api": "Element.append",
+      "regions": [
+        {
+          "name": "fog_horn_controller.js#element-append",
+          "role": "primary"
+        },
+        {
+          "name": "fog_horn_controller.js#afterload",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

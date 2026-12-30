@@ -1,0 +1,72 @@
+{
+  "title": "Sail loft bolt ticket",
+  "source": "bolt_ticket_controller.js",
+  "steps": [
+    {
+      "label": "Declare a two-word field for each bolt",
+      "api": "static values",
+      "regions": [
+        {
+          "name": "static-values",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Match the exact hyphenated attribute",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "index.html#data-value",
+          "role": "primary"
+        },
+        {
+          "name": "static-values",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try camel case in HTML",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "index.html#data-value-3",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try an underscore instead",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "index.html#data-value-4",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-value-3",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the value with its presence flag",
+      "api": "hasMeshSizeValue",
+      "regions": [
+        {
+          "name": "hasmeshsizevalue",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-value-4",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

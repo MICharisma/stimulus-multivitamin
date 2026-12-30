@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "attendance_roster_controller.js": {
+      "regions": [
+        {
+          "name": "map",
+          "startLine": 17,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 25,
+            "endLine": 17,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "innerhtml",
+          "startLine": 38,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 28,
+            "endLine": 38,
+            "endColumn": 37
+          }
+        }
+      ]
+    },
+    "student_attendance_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 16,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 25,
+            "endLine": 19,
+            "endColumn": 61
+          }
+        },
+        {
+          "name": "value",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 48,
+            "endLine": 22,
+            "endColumn": 62
+          }
+        }
+      ]
+    }
+  }
+}

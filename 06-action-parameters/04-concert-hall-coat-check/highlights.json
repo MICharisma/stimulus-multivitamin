@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 77,
+          "endLine": 79,
+          "focus": {
+            "startLine": 78,
+            "startColumn": 35,
+            "endLine": 78,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "data-param-2",
+          "startLine": 87,
+          "endLine": 89,
+          "focus": {
+            "startLine": 89,
+            "startColumn": 34,
+            "endLine": 89,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "data-param-3",
+          "startLine": 92,
+          "endLine": 94,
+          "focus": {
+            "startLine": 93,
+            "startColumn": 36,
+            "endLine": 93,
+            "endColumn": 52
+          }
+        }
+      ]
+    },
+    "coat_check_controller.js": {
+      "regions": [
+        {
+          "name": "event-params",
+          "startLine": 19,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 20,
+            "endLine": 22,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Literary essay progress",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Observe scrolling without trying to cancel it",
+      "api": ":passive",
+      "regions": [
+        {
+          "name": "passive",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Convert the scrollable distance to a percentage",
+      "api": "Element.scrollTop",
+      "regions": [
+        {
+          "name": "essay_progress_controller.js#element-scrolltop",
+          "role": "primary"
+        },
+        {
+          "name": "passive",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep the progress indicator and passage label in sync",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "essay_progress_controller.js#setattribute",
+          "role": "primary"
+        },
+        {
+          "name": "essay_progress_controller.js#element-scrolltop",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

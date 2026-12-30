@@ -1,0 +1,58 @@
+{
+  "title": "Ridge kite log",
+  "source": "kite_log_controller.js",
+  "steps": [
+    {
+      "label": "Declare the kite station on the base class",
+      "api": "static values",
+      "regions": [
+        {
+          "name": "static-values",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add gusts on the ridge subclass",
+      "api": "extends",
+      "regions": [
+        {
+          "name": "ridge_log_controller.js#extends",
+          "role": "primary"
+        },
+        {
+          "name": "static-values",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read inherited fields under the ridge identifier",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "index.html#data-value",
+          "role": "primary"
+        },
+        {
+          "name": "ridge_log_controller.js#extends",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Write a launch through the inherited setter",
+      "api": "launchedValue",
+      "regions": [
+        {
+          "name": "ridge_log_controller.js#launchedvalue",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-value",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-target",
+          "startLine": 66,
+          "endLine": 67,
+          "focus": {
+            "startLine": 67,
+            "startColumn": 52,
+            "endLine": 67,
+            "endColumn": 83
+          }
+        }
+      ]
+    },
+    "moorage_bill_controller.js": {
+      "regions": [
+        {
+          "name": "slipfeetarget",
+          "startLine": 16,
+          "endLine": 20,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 28,
+            "endLine": 17,
+            "endColumn": 41
+          }
+        }
+      ]
+    },
+    "moorage_bill_ledger_controller.js": {
+      "regions": [
+        {
+          "name": "chargetarget",
+          "startLine": 15,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 75,
+            "endLine": 16,
+            "endColumn": 87
+          }
+        }
+      ]
+    },
+    "usd.js": {
+      "regions": [
+        {
+          "name": "intl-numberformat",
+          "startLine": 2,
+          "endLine": 3,
+          "focus": {
+            "startLine": 2,
+            "startColumn": 20,
+            "endLine": 2,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-register",
+          "startLine": 38,
+          "endLine": 51,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 18,
+            "endLine": 45,
+            "endColumn": 33
+          }
+        }
+      ]
+    },
+    "belt_controller.js": {
+      "regions": [
+        {
+          "name": "afterload",
+          "startLine": 16,
+          "endLine": 18,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 9,
+            "endLine": 16,
+            "endColumn": 18
+          }
+        }
+      ]
+    },
+    "annex_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 17,
+          "endLine": 24,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 2,
+            "endLine": 17,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "afterload-4",
+          "startLine": 26,
+          "endLine": 34,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 9,
+            "endLine": 26,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

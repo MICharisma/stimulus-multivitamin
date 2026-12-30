@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "files": {
+    "inlet_board_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 36,
+          "endLine": 44,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 2,
+            "endLine": 36,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "heightvaluechanged",
+          "startLine": 56,
+          "endLine": 62,
+          "focus": {
+            "startLine": 56,
+            "startColumn": 2,
+            "endLine": 56,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "streamvaluechanged",
+          "startLine": 65,
+          "endLine": 67,
+          "focus": {
+            "startLine": 65,
+            "startColumn": 2,
+            "endLine": 65,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "watchesvalue",
+          "startLine": 114,
+          "endLine": 116,
+          "focus": {
+            "startLine": 115,
+            "startColumn": 29,
+            "endLine": 115,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "settimeout",
+          "startLine": 122,
+          "endLine": 129,
+          "focus": {
+            "startLine": 124,
+            "startColumn": 22,
+            "endLine": 124,
+            "endColumn": 32
+          }
+        }
+      ]
+    },
+    "noaa_correction.js": {
+      "regions": [
+        {
+          "name": "setattribute",
+          "startLine": 10,
+          "endLine": 10,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 8,
+            "endLine": 10,
+            "endColumn": 20
+          }
+        }
+      ]
+    }
+  }
+}

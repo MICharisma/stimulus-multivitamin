@@ -1,0 +1,72 @@
+{
+  "title": "Phone plan comparison table",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Map nested modules to namespaced identifiers",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Put the usage estimator inside the plan table",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send the estimate to the enclosing comparison",
+      "api": "getControllerForElementAndIdentifier",
+      "regions": [
+        {
+          "name": "plans/usage_estimator_controller.js#getcontrollerforelementandidentifier",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add the billing controller’s enrollment choice",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "billing/autopay_discount_controller.js#connect",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Reprice the matching monthly cells",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "plans/comparison_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "billing/autopay_discount_controller.js#connect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

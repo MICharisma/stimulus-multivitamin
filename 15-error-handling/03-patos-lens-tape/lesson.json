@@ -1,0 +1,68 @@
+{
+  "title": "Patos lens tape",
+  "source": "wick_lamp_controller.js",
+  "steps": [
+    {
+      "label": "Fail the wick during connection",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "throw",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Try a cracked prism from an action",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "lens_cabinet_controller.js#throw-2",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check which error supplied an action index",
+      "api": "Logger.error",
+      "regions": [
+        {
+          "name": "application.js#logger-error",
+          "role": "primary"
+        },
+        {
+          "name": "lens_cabinet_controller.js#throw-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Inspect the callback made by the default reporter",
+      "api": "window.onerror",
+      "regions": [
+        {
+          "name": "application.js#window-onerror",
+          "role": "primary"
+        },
+        {
+          "name": "application.js#logger-error",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the ordinary error listener",
+      "api": "addEventListener",
+      "regions": [
+        {
+          "name": "application.js#addeventlistener",
+          "role": "primary"
+        },
+        {
+          "name": "application.js#window-onerror",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

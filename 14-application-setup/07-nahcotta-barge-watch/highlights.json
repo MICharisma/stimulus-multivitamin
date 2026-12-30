@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "application.js": {
+      "regions": [
+        {
+          "name": "application-start",
+          "startLine": 7,
+          "endLine": 10,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 20,
+            "endLine": 7,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "application-unload",
+          "startLine": 13,
+          "endLine": 17,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 2,
+            "endLine": 14,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "application-register",
+          "startLine": 20,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 2,
+            "endLine": 21,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "application-stop",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 2,
+            "endLine": 25,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "element-remove",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 40,
+            "endLine": 30,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "application-start-6",
+          "startLine": 45,
+          "endLine": 46,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 2,
+            "endLine": 45,
+            "endColumn": 25
+          }
+        }
+      ]
+    }
+  }
+}

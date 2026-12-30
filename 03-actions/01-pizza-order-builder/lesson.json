@@ -1,0 +1,58 @@
+{
+  "title": "Pizza order builder",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Leave the submit event implicit on the order form",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Let the crust selector use its own default event",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-action",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use the checkbox shorthand for a topping",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action-3",
+          "role": "primary"
+        },
+        {
+          "name": "data-action-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Announce which topping changed",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "pizza_order_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "data-action-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

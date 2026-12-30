@@ -1,0 +1,54 @@
+{
+  "title": "Ferry sailing filters",
+  "source": "sailing_filter_controller.js",
+  "steps": [
+    {
+      "label": "Restore the sailing filters before callbacks run",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Repaint and update the query for a route",
+      "api": "routeValueChanged",
+      "regions": [
+        {
+          "name": "routevaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Repeat the round trip for night crossings",
+      "api": "nightValueChanged",
+      "regions": [
+        {
+          "name": "nightvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "routevaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the comparison filter after its early callbacks",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "late_filter_controller.js#connect",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

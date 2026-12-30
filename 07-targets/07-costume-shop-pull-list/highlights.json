@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "pull_list_controller.js": {
+      "regions": [
+        {
+          "name": "piecetargets",
+          "startLine": 20,
+          "endLine": 24,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 9,
+            "endLine": 21,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "piecetargets-3",
+          "startLine": 28,
+          "endLine": 33,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 46,
+            "endLine": 30,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "array-filter",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 24,
+            "endLine": 36,
+            "endColumn": 43
+          }
+        }
+      ]
+    }
+  }
+}

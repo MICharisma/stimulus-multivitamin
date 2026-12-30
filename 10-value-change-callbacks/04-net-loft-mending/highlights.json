@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "mending_card_controller.js": {
+      "regions": [
+        {
+          "name": "needlecountvaluechanged",
+          "startLine": 20,
+          "endLine": 23,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 2,
+            "endLine": 20,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "meshsizevaluechanged",
+          "startLine": 25,
+          "endLine": 31,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 2,
+            "endLine": 25,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "meshtargetconnected",
+          "startLine": 33,
+          "endLine": 35,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "connect",
+          "startLine": 37,
+          "endLine": 41,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 2,
+            "endLine": 37,
+            "endColumn": 9
+          }
+        }
+      ]
+    }
+  }
+}

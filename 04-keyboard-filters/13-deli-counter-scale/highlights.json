@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keymappings",
+          "startLine": 42,
+          "endLine": 64,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 10,
+            "endLine": 50,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "keydown-plus",
+          "startLine": 82,
+          "endLine": 83,
+          "focus": {
+            "startLine": 83,
+            "startColumn": 28,
+            "endLine": 83,
+            "endColumn": 40
+          }
+        }
+      ]
+    },
+    "deli_scale_controller.js": {
+      "regions": [
+        {
+          "name": "keyboardevent-key",
+          "startLine": 41,
+          "endLine": 48,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 18,
+            "endLine": 43,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "keydown-0",
+          "startLine": 50,
+          "endLine": 54,
+          "focus": {
+            "startLine": 52,
+            "startColumn": 9,
+            "endLine": 52,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "keydown-dot",
+          "startLine": 56,
+          "endLine": 58,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 13,
+            "endLine": 58,
+            "endColumn": 34
+          }
+        }
+      ]
+    }
+  }
+}

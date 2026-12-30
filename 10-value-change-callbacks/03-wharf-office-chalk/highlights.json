@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "berth_chalk_controller.js": {
+      "regions": [
+        {
+          "name": "berthnamevaluechanged",
+          "startLine": 16,
+          "endLine": 19,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 2,
+            "endLine": 16,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "draftfeetvaluechanged",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 2,
+            "endLine": 21,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "berthnamevalue",
+          "startLine": 27,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 9,
+            "endLine": 27,
+            "endColumn": 23
+          }
+        }
+      ]
+    },
+    "office_chalk.js": {
+      "regions": [
+        {
+          "name": "setattribute",
+          "startLine": 11,
+          "endLine": 12,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 7,
+            "endLine": 11,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

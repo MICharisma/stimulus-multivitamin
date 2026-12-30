@@ -1,0 +1,72 @@
+{
+  "title": "Garden work day",
+  "source": "work_day_controller.js",
+  "steps": [
+    {
+      "label": "Take a snapshot of the garden plots",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Register a new plot by inserting its node",
+      "api": "dataset",
+      "regions": [
+        {
+          "name": "dataset",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the new roster immediately",
+      "api": "plotTargets",
+      "regions": [
+        {
+          "name": "plottargets",
+          "role": "primary"
+        },
+        {
+          "name": "dataset",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check whether the callback has run yet",
+      "api": "Array.includes",
+      "regions": [
+        {
+          "name": "array-includes",
+          "role": "primary"
+        },
+        {
+          "name": "dataset",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Unpack the plot name in the later callback",
+      "api": "plotTargetConnected",
+      "regions": [
+        {
+          "name": "plottargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "array-includes",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

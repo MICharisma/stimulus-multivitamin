@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-controller",
+          "startLine": 81,
+          "endLine": 81,
+          "focus": {
+            "startLine": 81,
+            "startColumn": 35,
+            "endLine": 81,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "data-controller-2",
+          "startLine": 96,
+          "endLine": 96,
+          "focus": {
+            "startLine": 96,
+            "startColumn": 39,
+            "endLine": 96,
+            "endColumn": 64
+          }
+        }
+      ]
+    },
+    "comment_controller.js": {
+      "regions": [
+        {
+          "name": "closest",
+          "startLine": 18,
+          "endLine": 21,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 58,
+            "endLine": 20,
+            "endColumn": 79
+          }
+        },
+        {
+          "name": "optional-chaining",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 9,
+            "endLine": 23,
+            "endColumn": 24
+          }
+        }
+      ]
+    },
+    "comment_thread_controller.js": {
+      "regions": [
+        {
+          "name": "target",
+          "startLine": 44,
+          "endLine": 44,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 30,
+            "endLine": 44,
+            "endColumn": 44
+          }
+        }
+      ]
+    }
+  }
+}

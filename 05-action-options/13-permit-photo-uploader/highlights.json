@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "registeractionoption",
+          "startLine": 44,
+          "endLine": 81,
+          "focus": {
+            "startLine": 65,
+            "startColumn": 18,
+            "endLine": 65,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "prevent-stop",
+          "startLine": 107,
+          "endLine": 108,
+          "focus": {
+            "startLine": 108,
+            "startColumn": 66,
+            "endLine": 108,
+            "endColumn": 79
+          }
+        },
+        {
+          "name": "online-accepted",
+          "startLine": 113,
+          "endLine": 114,
+          "focus": {
+            "startLine": 114,
+            "startColumn": 74,
+            "endLine": 114,
+            "endColumn": 90
+          }
+        }
+      ]
+    },
+    "permit_upload_controller.js": {
+      "regions": [
+        {
+          "name": "datatransfer-files",
+          "startLine": 48,
+          "endLine": 52,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 24,
+            "endLine": 50,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "currenttarget",
+          "startLine": 54,
+          "endLine": 58,
+          "focus": {
+            "startLine": 55,
+            "startColumn": 18,
+            "endLine": 55,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

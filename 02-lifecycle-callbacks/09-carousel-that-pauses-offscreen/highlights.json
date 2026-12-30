@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "photo_carousel_controller.js": {
+      "regions": [
+        {
+          "name": "set",
+          "startLine": 41,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 33,
+            "endLine": 41,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "abortcontroller",
+          "startLine": 45,
+          "endLine": 52,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 21,
+            "endLine": 51,
+            "endColumn": 47
+          }
+        },
+        {
+          "name": "intersectionobserver",
+          "startLine": 54,
+          "endLine": 56,
+          "focus": {
+            "startLine": 54,
+            "startColumn": 9,
+            "endLine": 54,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 59,
+          "endLine": 63,
+          "focus": {
+            "startLine": 61,
+            "startColumn": 9,
+            "endLine": 61,
+            "endColumn": 36
+          }
+        }
+      ]
+    }
+  }
+}

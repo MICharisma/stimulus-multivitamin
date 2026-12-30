@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "files": {
+    "tide_staff_controller.js": {
+      "regions": [
+        {
+          "name": "throw",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 4,
+            "endLine": 19,
+            "endColumn": 9
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-handleerror",
+          "startLine": 39,
+          "endLine": 71,
+          "focus": {
+            "startLine": 59,
+            "startColumn": 6,
+            "endLine": 59,
+            "endColumn": 29
+          }
+        }
+      ]
+    },
+    "bell_watch_controller.js": {
+      "regions": [
+        {
+          "name": "target",
+          "startLine": 16,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 9,
+            "endLine": 17,
+            "endColumn": 22
+          }
+        }
+      ]
+    }
+  }
+}

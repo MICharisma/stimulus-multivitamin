@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 62,
+          "endLine": 67,
+          "focus": {
+            "startLine": 65,
+            "startColumn": 24,
+            "endLine": 65,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "data-class-2",
+          "startLine": 70,
+          "endLine": 70,
+          "focus": {
+            "startLine": 70,
+            "startColumn": 107,
+            "endLine": 70,
+            "endColumn": 116
+          }
+        }
+      ]
+    },
+    "paint_rack_controller.js": {
+      "regions": [
+        {
+          "name": "lowclass",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 38,
+            "endLine": 22,
+            "endColumn": 46
+          }
+        },
+        {
+          "name": "freshclass",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 29,
+            "endLine": 29,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

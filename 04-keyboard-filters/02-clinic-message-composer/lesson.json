@@ -1,0 +1,58 @@
+{
+  "title": "Clinic message composer",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Separate sending from a deliberate line break",
+      "api": "keydown.shift+enter",
+      "regions": [
+        {
+          "name": "keydown-shift-enter",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Prevent a newline and reject a blank note",
+      "api": "keydown.enter",
+      "regions": [
+        {
+          "name": "clinic_message_controller.js#keydown-enter",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-shift-enter",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add the signed note to Owen’s thread",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "clinic_message_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "clinic_message_controller.js#keydown-enter",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Let the browser insert the requested newline",
+      "api": "keydown.shift+enter",
+      "regions": [
+        {
+          "name": "clinic_message_controller.js#keydown-shift-enter-4",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-shift-enter",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

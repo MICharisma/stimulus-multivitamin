@@ -1,0 +1,58 @@
+{
+  "title": "Bell buoy ledger",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Give Partridge Point an explicit false",
+      "api": "Boolean",
+      "regions": [
+        {
+          "name": "boolean",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Omit the sounding attribute at Smith Island",
+      "api": "Boolean",
+      "regions": [
+        {
+          "name": "boolean-2",
+          "role": "primary"
+        },
+        {
+          "name": "boolean",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare each first reading with its previous one",
+      "api": "soundingValueChanged",
+      "regions": [
+        {
+          "name": "bell_buoy_controller.js#soundingvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "boolean-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "See which buoys reach the first paint",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "bell_buoy_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "bell_buoy_controller.js#soundingvaluechanged",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

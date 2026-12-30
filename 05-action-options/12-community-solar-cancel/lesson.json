@@ -1,0 +1,72 @@
+{
+  "title": "Community solar cancel",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Check whether the co-op member acknowledged cancellation",
+      "api": "registerActionOption",
+      "regions": [
+        {
+          "name": "registeractionoption",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the checkbox on the share controller",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "solar_share_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "registeractionoption",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Require acknowledgement on Cancel",
+      "api": ":confirmed",
+      "regions": [
+        {
+          "name": "confirmed",
+          "role": "primary"
+        },
+        {
+          "name": "solar_share_controller.js#target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Explain why a rejected option blocks the action",
+      "api": ":confirmed",
+      "regions": [
+        {
+          "name": "solar_share_controller.js#confirmed-4",
+          "role": "primary"
+        },
+        {
+          "name": "confirmed",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Let the member keep their share without checking the box",
+      "api": ":!confirmed",
+      "regions": [
+        {
+          "name": "confirmed-5",
+          "role": "primary"
+        },
+        {
+          "name": "registeractionoption",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

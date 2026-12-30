@@ -1,0 +1,58 @@
+{
+  "title": "Dosewallips tide gate",
+  "source": "tide_gate_controller.js",
+  "steps": [
+    {
+      "label": "Send the tide gate into ebb",
+      "api": "stageValue",
+      "regions": [
+        {
+          "name": "stagevalue",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Write the matching current only when it differs",
+      "api": "stageValueChanged",
+      "regions": [
+        {
+          "name": "stagevaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "stagevalue",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the current synchronously",
+      "api": "currentValue",
+      "regions": [
+        {
+          "name": "currentvalue",
+          "role": "primary"
+        },
+        {
+          "name": "stagevaluechanged",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Trace its own callback after the stage change",
+      "api": "currentValueChanged",
+      "regions": [
+        {
+          "name": "currentvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "currentvalue",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

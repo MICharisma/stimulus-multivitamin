@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "files": {
+    "recipe_box_controller.js": {
+      "regions": [
+        {
+          "name": "cardtargetconnected",
+          "startLine": 16,
+          "endLine": 22,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 2,
+            "endLine": 16,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "insertadjacenthtml",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 26,
+            "endLine": 31,
+            "endColumn": 44
+          }
+        }
+      ]
+    },
+    "recipe_card_controller.js": {
+      "regions": [
+        {
+          "name": "dataset-controller",
+          "startLine": 49,
+          "endLine": 52,
+          "focus": {
+            "startLine": 49,
+            "startColumn": 37,
+            "endLine": 49,
+            "endColumn": 55
+          }
+        }
+      ]
+    },
+    "recipe_editor_controller.js": {
+      "regions": [
+        {
+          "name": "this-identifier",
+          "startLine": 64,
+          "endLine": 69,
+          "focus": {
+            "startLine": 67,
+            "startColumn": 45,
+            "endLine": 67,
+            "endColumn": 60
+          }
+        }
+      ]
+    }
+  }
+}

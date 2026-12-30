@@ -1,0 +1,72 @@
+{
+  "title": "Archive request desk",
+  "source": "request_desk_controller.js",
+  "steps": [
+    {
+      "label": "Capture a static list when the archive opens",
+      "api": "querySelectorAll",
+      "regions": [
+        {
+          "name": "queryselectorall",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give one request an extra priority token",
+      "api": "data-*-target",
+      "regions": [
+        {
+          "name": "index.html#data-target",
+          "role": "primary"
+        },
+        {
+          "name": "queryselectorall",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare Stimulus with exact and token selectors",
+      "api": "slipTargets",
+      "regions": [
+        {
+          "name": "sliptargets",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "File a tax lien before the comparison",
+      "api": "insertBefore",
+      "regions": [
+        {
+          "name": "insertbefore",
+          "role": "primary"
+        },
+        {
+          "name": "sliptargets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the live targets against the old list",
+      "api": "slipTargets",
+      "regions": [
+        {
+          "name": "sliptargets-5",
+          "role": "primary"
+        },
+        {
+          "name": "insertbefore",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

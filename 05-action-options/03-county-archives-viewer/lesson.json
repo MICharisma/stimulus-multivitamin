@@ -1,0 +1,44 @@
+{
+  "title": "County archives viewer",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Limit dismissal to the archive backdrop",
+      "api": ":self",
+      "regions": [
+        {
+          "name": "self",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Show why clicks on the document leave it open",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "archives_viewer_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "self",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish the backdrop from the explicit Close control",
+      "api": "target",
+      "regions": [
+        {
+          "name": "archives_viewer_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "self",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

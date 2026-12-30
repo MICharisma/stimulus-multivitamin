@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-action",
+          "startLine": 81,
+          "endLine": 81,
+          "focus": {
+            "startLine": 81,
+            "startColumn": 85,
+            "endLine": 81,
+            "endColumn": 105
+          }
+        },
+        {
+          "name": "data-action-5",
+          "startLine": 82,
+          "endLine": 82,
+          "focus": {
+            "startLine": 82,
+            "startColumn": 66,
+            "endLine": 82,
+            "endColumn": 90
+          }
+        }
+      ]
+    },
+    "pilot_order_controller.js": {
+      "regions": [
+        {
+          "name": "target",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 9,
+            "endLine": 19,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "throw",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 4,
+            "endLine": 23,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "target-4",
+          "startLine": 26,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 9,
+            "endLine": 27,
+            "endColumn": 19
+          }
+        }
+      ]
+    }
+  }
+}

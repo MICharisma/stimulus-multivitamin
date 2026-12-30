@@ -1,0 +1,58 @@
+{
+  "title": "Municipal compost scale",
+  "source": "compost_scale_controller.js",
+  "steps": [
+    {
+      "label": "Pair each truck’s reweigh listener with its tonnage",
+      "api": "WeakMap.set",
+      "regions": [
+        {
+          "name": "weakmap-set",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Void the parks truck",
+      "api": "Element.remove",
+      "regions": [
+        {
+          "name": "element-remove",
+          "role": "primary"
+        },
+        {
+          "name": "weakmap-set",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Retire its exact listener",
+      "api": "truckTargetDisconnected",
+      "regions": [
+        {
+          "name": "trucktargetdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "element-remove",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remove the voided load from the total",
+      "api": "DOMStringMap",
+      "regions": [
+        {
+          "name": "domstringmap",
+          "role": "primary"
+        },
+        {
+          "name": "trucktargetdisconnected",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

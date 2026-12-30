@@ -1,0 +1,58 @@
+{
+  "title": "Unsaved-changes guard",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Watch ordinary edits and attempts to leave",
+      "api": "beforeunload@window",
+      "regions": [
+        {
+          "name": "beforeunload-window",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Request the browser prompt for an unsaved profile",
+      "api": "beforeunload",
+      "regions": [
+        {
+          "name": "unsaved_changes_controller.js#beforeunload",
+          "role": "primary"
+        },
+        {
+          "name": "beforeunload-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Intercept dashboard navigation separately",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action",
+          "role": "primary"
+        },
+        {
+          "name": "beforeunload-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Hold the destination until the user decides",
+      "api": "currentTarget",
+      "regions": [
+        {
+          "name": "unsaved_changes_controller.js#currenttarget",
+          "role": "primary"
+        },
+        {
+          "name": "data-action",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

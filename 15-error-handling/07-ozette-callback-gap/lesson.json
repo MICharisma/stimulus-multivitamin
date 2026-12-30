@@ -1,0 +1,50 @@
+{
+  "title": "Ozette callback gap",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Watch the normal report channel",
+      "api": "Application.handleError",
+      "regions": [
+        {
+          "name": "application-handleerror",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Fail a torn slip during target observation",
+      "api": "slipTargetConnected",
+      "regions": [
+        {
+          "name": "tide_book_controller.js#sliptargetconnected",
+          "role": "primary"
+        },
+        {
+          "name": "application-handleerror",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try a foul bearing in a value callback",
+      "api": "bearingValueChanged",
+      "regions": [
+        {
+          "name": "range_lamp_controller.js#bearingvaluechanged",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Try a parted cord in an outlet callback",
+      "api": "passBellOutletConnected",
+      "regions": [
+        {
+          "name": "horn_desk_controller.js#passbelloutletconnected",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

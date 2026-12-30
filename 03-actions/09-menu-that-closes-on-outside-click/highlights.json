@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "click-document",
+          "startLine": 83,
+          "endLine": 84,
+          "focus": {
+            "startLine": 84,
+            "startColumn": 28,
+            "endLine": 84,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "data-action",
+          "startLine": 89,
+          "endLine": 89,
+          "focus": {
+            "startLine": 89,
+            "startColumn": 76,
+            "endLine": 89,
+            "endColumn": 97
+          }
+        }
+      ]
+    },
+    "dropdown_menu_controller.js": {
+      "regions": [
+        {
+          "name": "target",
+          "startLine": 63,
+          "endLine": 65,
+          "focus": {
+            "startLine": 64,
+            "startColumn": 24,
+            "endLine": 64,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "contains",
+          "startLine": 95,
+          "endLine": 97,
+          "focus": {
+            "startLine": 96,
+            "startColumn": 57,
+            "endLine": 96,
+            "endColumn": 73
+          }
+        }
+      ]
+    }
+  }
+}

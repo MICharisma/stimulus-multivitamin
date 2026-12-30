@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-target",
+          "startLine": 66,
+          "endLine": 66,
+          "focus": {
+            "startLine": 66,
+            "startColumn": 78,
+            "endLine": 66,
+            "endColumn": 89
+          }
+        },
+        {
+          "name": "data-target-2",
+          "startLine": 81,
+          "endLine": 81,
+          "focus": {
+            "startLine": 81,
+            "startColumn": 78,
+            "endLine": 81,
+            "endColumn": 90
+          }
+        }
+      ]
+    },
+    "label_press_controller.js": {
+      "regions": [
+        {
+          "name": "hasvarietynametarget",
+          "startLine": 18,
+          "endLine": 27,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 14,
+            "endLine": 18,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "haswarningtarget",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 25,
+            "endLine": 28,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Willapa seed barge",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Leave the pump selector blank",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "data-outlet",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish that value from an absent attribute",
+      "api": "getAttribute",
+      "regions": [
+        {
+          "name": "seed_barge_controller.js#getattribute",
+          "role": "primary"
+        },
+        {
+          "name": "data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the station only on a match",
+      "api": "hasSeedPumpOutlet",
+      "regions": [
+        {
+          "name": "seed_barge_controller.js#hasseedpumpoutlet",
+          "role": "primary"
+        },
+        {
+          "name": "seed_barge_controller.js#getattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Catch a forced lookup on an unmatched barge",
+      "api": "seedPumpOutlet",
+      "regions": [
+        {
+          "name": "seed_barge_controller.js#seedpumpoutlet",
+          "role": "primary"
+        },
+        {
+          "name": "seed_barge_controller.js#hasseedpumpoutlet",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

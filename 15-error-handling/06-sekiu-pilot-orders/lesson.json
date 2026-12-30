@@ -1,0 +1,68 @@
+{
+  "title": "Sekiu pilot orders",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Put the winch between filing and stamping",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "File the order first",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "pilot_order_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "data-action",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Jam the winch in the middle action",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "pilot_order_controller.js#throw",
+          "role": "primary"
+        },
+        {
+          "name": "pilot_order_controller.js#target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "See which later action can still stamp the deck",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "pilot_order_controller.js#target-4",
+          "role": "primary"
+        },
+        {
+          "name": "pilot_order_controller.js#throw",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Ask for an undefined method instead",
+      "api": "data-action",
+      "regions": [
+        {
+          "name": "data-action-5",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

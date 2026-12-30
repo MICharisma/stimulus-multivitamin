@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "fog_horn_controller.js": {
+      "regions": [
+        {
+          "name": "throw",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 4,
+            "endLine": 19,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "throw-5",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 4,
+            "endLine": 24,
+            "endColumn": 9
+          }
+        }
+      ]
+    },
+    "application.js": {
+      "regions": [
+        {
+          "name": "map-get",
+          "startLine": 16,
+          "endLine": 23,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 19,
+            "endLine": 19,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "map-set",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 2,
+            "endLine": 24,
+            "endColumn": 13
+          }
+        },
+        {
+          "name": "console-groupcollapsed",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 2,
+            "endLine": 36,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

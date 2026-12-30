@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-register",
+          "startLine": 50,
+          "endLine": 60,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 28,
+            "endLine": 58,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "data-controller",
+          "startLine": 122,
+          "endLine": 122,
+          "focus": {
+            "startLine": 122,
+            "startColumn": 37,
+            "endLine": 122,
+            "endColumn": 59
+          }
+        }
+      ]
+    },
+    "plans/usage_estimator_controller.js": {
+      "regions": [
+        {
+          "name": "getcontrollerforelementandidentifier",
+          "startLine": 15,
+          "endLine": 19,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 71,
+            "endLine": 15,
+            "endColumn": 88
+          }
+        }
+      ]
+    },
+    "billing/autopay_discount_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 18,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 9,
+            "endLine": 23,
+            "endColumn": 24
+          }
+        }
+      ]
+    },
+    "plans/comparison_controller.js": {
+      "regions": [
+        {
+          "name": "target",
+          "startLine": 43,
+          "endLine": 47,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 29,
+            "endLine": 45,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

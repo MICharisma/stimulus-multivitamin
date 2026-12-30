@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 90,
+          "endLine": 99,
+          "focus": {
+            "startLine": 97,
+            "startColumn": 29,
+            "endLine": 97,
+            "endColumn": 43
+          }
+        }
+      ]
+    },
+    "traffic_board_controller.js": {
+      "regions": [
+        {
+          "name": "crowdedvaluechanged",
+          "startLine": 22,
+          "endLine": 25,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 2,
+            "endLine": 22,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "priorityclasses",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 11,
+            "endLine": 28,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "classlist-toggle",
+          "startLine": 47,
+          "endLine": 47,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 27,
+            "endLine": 47,
+            "endColumn": 43
+          }
+        }
+      ]
+    },
+    "lane_slip_controller.js": {
+      "regions": [
+        {
+          "name": "alarmclass",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 65,
+            "endLine": 19,
+            "endColumn": 75
+          }
+        }
+      ]
+    }
+  }
+}

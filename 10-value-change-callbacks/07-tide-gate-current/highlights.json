@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "tide_gate_controller.js": {
+      "regions": [
+        {
+          "name": "stagevaluechanged",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 2,
+            "endLine": 17,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "currentvalue",
+          "startLine": 20,
+          "endLine": 22,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 116,
+            "endLine": 20,
+            "endColumn": 128
+          }
+        },
+        {
+          "name": "currentvaluechanged",
+          "startLine": 24,
+          "endLine": 26,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 2,
+            "endLine": 24,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "stagevalue",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 22,
+            "endLine": 29,
+            "endColumn": 27
+          }
+        }
+      ]
+    }
+  }
+}

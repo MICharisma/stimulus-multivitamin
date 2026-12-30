@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "copy",
+          "startLine": 86,
+          "endLine": 86,
+          "focus": {
+            "startLine": 86,
+            "startColumn": 84,
+            "endLine": 86,
+            "endColumn": 114
+          }
+        },
+        {
+          "name": "data-action",
+          "startLine": 92,
+          "endLine": 92,
+          "focus": {
+            "startLine": 92,
+            "startColumn": 49,
+            "endLine": 92,
+            "endColumn": 69
+          }
+        }
+      ]
+    },
+    "api_token_controller.js": {
+      "regions": [
+        {
+          "name": "clipboard-writetext",
+          "startLine": 30,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 12,
+            "endLine": 32,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "clipboardevent-clipboarddata",
+          "startLine": 42,
+          "endLine": 46,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 10,
+            "endLine": 44,
+            "endColumn": 23
+          }
+        }
+      ]
+    }
+  }
+}

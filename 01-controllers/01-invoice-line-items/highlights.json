@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-register",
+          "startLine": 35,
+          "endLine": 43,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 27,
+            "endLine": 42,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "data-controller",
+          "startLine": 75,
+          "endLine": 75,
+          "focus": {
+            "startLine": 75,
+            "startColumn": 16,
+            "endLine": 75,
+            "endColumn": 43
+          }
+        }
+      ]
+    },
+    "line_item_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 18,
+          "endLine": 24,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 25,
+            "endLine": 21,
+            "endColumn": 61
+          }
+        }
+      ]
+    },
+    "invoice_controller.js": {
+      "regions": [
+        {
+          "name": "array-reduce",
+          "startLine": 37,
+          "endLine": 40,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 52,
+            "endLine": 37,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "getcontrollerforelementandidentifier",
+          "startLine": 52,
+          "endLine": 56,
+          "focus": {
+            "startLine": 54,
+            "startColumn": 37,
+            "endLine": 54,
+            "endColumn": 73
+          }
+        }
+      ]
+    }
+  }
+}

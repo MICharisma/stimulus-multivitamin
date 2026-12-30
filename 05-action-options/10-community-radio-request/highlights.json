@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "capture",
+          "startLine": 68,
+          "endLine": 69,
+          "focus": {
+            "startLine": 69,
+            "startColumn": 74,
+            "endLine": 69,
+            "endColumn": 82
+          }
+        },
+        {
+          "name": "stop",
+          "startLine": 79,
+          "endLine": 79,
+          "focus": {
+            "startLine": 79,
+            "startColumn": 121,
+            "endLine": 79,
+            "endColumn": 126
+          }
+        }
+      ]
+    },
+    "request_desk_controller.js": {
+      "regions": [
+        {
+          "name": "capture-2",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 21,
+            "endLine": 23,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "click-document",
+          "startLine": 32,
+          "endLine": 37,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 13,
+            "endLine": 35,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "stop-4",
+          "startLine": 40,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 9,
+            "endLine": 41,
+            "endColumn": 20
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "submit",
+          "startLine": 80,
+          "endLine": 80,
+          "focus": {
+            "startLine": 80,
+            "startColumn": 95,
+            "endLine": 80,
+            "endColumn": 119
+          }
+        },
+        {
+          "name": "data-action",
+          "startLine": 118,
+          "endLine": 118,
+          "focus": {
+            "startLine": 118,
+            "startColumn": 64,
+            "endLine": 118,
+            "endColumn": 90
+          }
+        }
+      ]
+    },
+    "stay_survey_controller.js": {
+      "regions": [
+        {
+          "name": "clonenode",
+          "startLine": 50,
+          "endLine": 55,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 76,
+            "endLine": 51,
+            "endColumn": 85
+          }
+        },
+        {
+          "name": "currenttarget",
+          "startLine": 57,
+          "endLine": 60,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 4,
+            "endLine": 58,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "preventdefault",
+          "startLine": 80,
+          "endLine": 87,
+          "focus": {
+            "startLine": 81,
+            "startColumn": 10,
+            "endLine": 81,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

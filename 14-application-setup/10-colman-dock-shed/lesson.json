@@ -1,0 +1,58 @@
+{
+  "title": "Colman Dock shed",
+  "source": "application.js",
+  "steps": [
+    {
+      "label": "Observe both the page and Colman Dock",
+      "api": "Application.start",
+      "regions": [
+        {
+          "name": "application-start",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give the same pier lamp two observers",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register",
+          "role": "primary"
+        },
+        {
+          "name": "application-start",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Separate the terminal shed under a different attribute",
+      "api": "controllerAttribute",
+      "regions": [
+        {
+          "name": "controllerattribute",
+          "role": "primary"
+        },
+        {
+          "name": "application-register",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Bind a lamp only inside the shed",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "application-register-4",
+          "role": "primary"
+        },
+        {
+          "name": "controllerattribute",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

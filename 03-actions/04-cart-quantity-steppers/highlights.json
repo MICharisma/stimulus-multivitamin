@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "input",
+          "startLine": 100,
+          "endLine": 101,
+          "focus": {
+            "startLine": 101,
+            "startColumn": 38,
+            "endLine": 101,
+            "endColumn": 67
+          }
+        },
+        {
+          "name": "data-action",
+          "startLine": 102,
+          "endLine": 102,
+          "focus": {
+            "startLine": 102,
+            "startColumn": 138,
+            "endLine": 102,
+            "endColumn": 157
+          }
+        }
+      ]
+    },
+    "cart_line_controller.js": {
+      "regions": [
+        {
+          "name": "value",
+          "startLine": 23,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 25,
+            "endLine": 24,
+            "endColumn": 33
+          }
+        }
+      ]
+    },
+    "shopping_cart_controller.js": {
+      "regions": [
+        {
+          "name": "dataset",
+          "startLine": 33,
+          "endLine": 39,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 36,
+            "endLine": 35,
+            "endColumn": 57
+          }
+        }
+      ]
+    }
+  }
+}

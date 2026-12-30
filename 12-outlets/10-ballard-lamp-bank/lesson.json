@@ -1,0 +1,72 @@
+{
+  "title": "Ballard lamp bank",
+  "source": "lamp_bank_controller.js",
+  "steps": [
+    {
+      "label": "Bring the spare lock lamp online",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "setattribute",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Record its life marker",
+      "api": "lockLampOutletConnected",
+      "regions": [
+        {
+          "name": "locklampoutletconnected",
+          "role": "primary"
+        },
+        {
+          "name": "setattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pull the small lamp inside the spare’s callback",
+      "api": "Element.remove",
+      "regions": [
+        {
+          "name": "element-remove",
+          "role": "primary"
+        },
+        {
+          "name": "locklampoutletconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check which disconnections the bank observed",
+      "api": "lockLampOutletDisconnected",
+      "regions": [
+        {
+          "name": "locklampoutletdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "element-remove",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the log with the live controller list",
+      "api": "lockLampOutlets",
+      "regions": [
+        {
+          "name": "locklampoutlets",
+          "role": "primary"
+        },
+        {
+          "name": "locklampoutletdisconnected",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Pier 91 shed office",
+  "source": "pier_controller.js",
+  "steps": [
+    {
+      "label": "Give the pier two kinds of lamp",
+      "api": "static outlets",
+      "regions": [
+        {
+          "name": "static-outlets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give the shed its own lamp getter",
+      "api": "static outlets",
+      "regions": [
+        {
+          "name": "pier_shed_controller.js#static-outlets-2",
+          "role": "primary"
+        },
+        {
+          "name": "static-outlets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Let two names share the shed selector",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "index.html#data-outlet",
+          "role": "primary"
+        },
+        {
+          "name": "pier_shed_controller.js#static-outlets-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Switch both views with one attribute",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "setattribute",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Verify the pile lamp stayed independent",
+      "api": "pileLampOutletElement",
+      "regions": [
+        {
+          "name": "pilelampoutletelement",
+          "role": "primary"
+        },
+        {
+          "name": "setattribute",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

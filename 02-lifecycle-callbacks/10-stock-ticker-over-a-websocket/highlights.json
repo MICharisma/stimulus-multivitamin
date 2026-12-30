@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "quote_row_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 11,
+            "endLine": 26,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 4,
+            "endLine": 30,
+            "endColumn": 22
+          }
+        }
+      ]
+    },
+    "quote_stream.js": {
+      "regions": [
+        {
+          "name": "set",
+          "startLine": 22,
+          "endLine": 29,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 34,
+            "endLine": 25,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "unsubscribe",
+          "startLine": 32,
+          "endLine": 35,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 18,
+            "endLine": 32,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "websocket-close",
+          "startLine": 76,
+          "endLine": 79,
+          "focus": {
+            "startLine": 77,
+            "startColumn": 6,
+            "endLine": 77,
+            "endColumn": 20
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keydown-shift-enter",
+          "startLine": 93,
+          "endLine": 93,
+          "focus": {
+            "startLine": 93,
+            "startColumn": 120,
+            "endLine": 93,
+            "endColumn": 139
+          }
+        }
+      ]
+    },
+    "clinic_message_controller.js": {
+      "regions": [
+        {
+          "name": "keydown-enter",
+          "startLine": 16,
+          "endLine": 23,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 10,
+            "endLine": 17,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "target",
+          "startLine": 24,
+          "endLine": 28,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 9,
+            "endLine": 25,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "keydown-shift-enter-4",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 2,
+            "endLine": 31,
+            "endColumn": 17
+          }
+        }
+      ]
+    }
+  }
+}

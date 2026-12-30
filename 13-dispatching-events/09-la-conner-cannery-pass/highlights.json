@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "retort_basket_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch",
+          "startLine": 18,
+          "endLine": 21,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 23,
+            "endLine": 18,
+            "endColumn": 31
+          }
+        }
+      ]
+    },
+    "cannery_floor_controller.js": {
+      "regions": [
+        {
+          "name": "customevent-detail",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 48,
+            "endLine": 22,
+            "endColumn": 67
+          }
+        },
+        {
+          "name": "batchinspectoroutlet",
+          "startLine": 25,
+          "endLine": 29,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 22,
+            "endLine": 26,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "removeattribute",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 17,
+            "endLine": 34,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

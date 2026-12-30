@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keyup-space-window",
+          "startLine": 66,
+          "endLine": 67,
+          "focus": {
+            "startLine": 67,
+            "startColumn": 76,
+            "endLine": 67,
+            "endColumn": 94
+          }
+        }
+      ]
+    },
+    "ferry_radio_controller.js": {
+      "regions": [
+        {
+          "name": "keydown-space",
+          "startLine": 21,
+          "endLine": 29,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 8,
+            "endLine": 25,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "keyup-space",
+          "startLine": 31,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 9,
+            "endLine": 34,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "blur-window",
+          "startLine": 37,
+          "endLine": 42,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 2,
+            "endLine": 37,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

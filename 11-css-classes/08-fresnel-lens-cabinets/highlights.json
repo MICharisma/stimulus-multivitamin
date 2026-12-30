@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 68,
+          "endLine": 73,
+          "focus": {
+            "startLine": 71,
+            "startColumn": 50,
+            "endLine": 71,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "data-class-2",
+          "startLine": 83,
+          "endLine": 88,
+          "focus": {
+            "startLine": 86,
+            "startColumn": 48,
+            "endLine": 86,
+            "endColumn": 59
+          }
+        }
+      ]
+    },
+    "lens_cabinet_controller.js": {
+      "regions": [
+        {
+          "name": "litclasses",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 20,
+            "endLine": 22,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "darkclasses",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 20,
+            "endLine": 26,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "classlist-remove",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 17,
+            "endLine": 30,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

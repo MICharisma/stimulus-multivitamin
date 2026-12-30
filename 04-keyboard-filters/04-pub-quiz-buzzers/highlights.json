@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keydown-a-window",
+          "startLine": 68,
+          "endLine": 69,
+          "focus": {
+            "startLine": 69,
+            "startColumn": 28,
+            "endLine": 69,
+            "endColumn": 44
+          }
+        }
+      ]
+    },
+    "quiz_board_controller.js": {
+      "regions": [
+        {
+          "name": "keyboardevent-key",
+          "startLine": 32,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 32,
+            "endLine": 34,
+            "endColumn": 55
+          }
+        },
+        {
+          "name": "preventdefault",
+          "startLine": 36,
+          "endLine": 39,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 10,
+            "endLine": 36,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

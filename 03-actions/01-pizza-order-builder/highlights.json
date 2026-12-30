@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-action",
+          "startLine": 80,
+          "endLine": 83,
+          "focus": {
+            "startLine": 80,
+            "startColumn": 72,
+            "endLine": 80,
+            "endColumn": 94
+          }
+        },
+        {
+          "name": "data-action-2",
+          "startLine": 97,
+          "endLine": 97,
+          "focus": {
+            "startLine": 97,
+            "startColumn": 93,
+            "endLine": 97,
+            "endColumn": 116
+          }
+        },
+        {
+          "name": "data-action-3",
+          "startLine": 112,
+          "endLine": 112,
+          "focus": {
+            "startLine": 112,
+            "startColumn": 129,
+            "endLine": 112,
+            "endColumn": 154
+          }
+        }
+      ]
+    },
+    "pizza_order_controller.js": {
+      "regions": [
+        {
+          "name": "currenttarget",
+          "startLine": 45,
+          "endLine": 49,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 18,
+            "endLine": 45,
+            "endColumn": 43
+          }
+        }
+      ]
+    }
+  }
+}

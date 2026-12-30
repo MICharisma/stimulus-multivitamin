@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "files": {
+    "horn_wire_controller.js": {
+      "regions": [
+        {
+          "name": "throw",
+          "startLine": 17,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 4,
+            "endLine": 19,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "async",
+          "startLine": 22,
+          "endLine": 26,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 2,
+            "endLine": 22,
+            "endColumn": 7
+          }
+        }
+      ]
+    },
+    "application.js": {
+      "regions": [
+        {
+          "name": "window-onerror",
+          "startLine": 17,
+          "endLine": 21,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 0,
+            "endLine": 17,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "unhandledrejection",
+          "startLine": 27,
+          "endLine": 31,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 25,
+            "endLine": 27,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "application-handleerror",
+          "startLine": 41,
+          "endLine": 45,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 0,
+            "endLine": 41,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "addeventlistener",
+          "startLine": 47,
+          "endLine": 49,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 38,
+            "endLine": 47,
+            "endColumn": 54
+          }
+        }
+      ]
+    }
+  }
+}

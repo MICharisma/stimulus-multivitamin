@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-outlet",
+          "startLine": 100,
+          "endLine": 100,
+          "focus": {
+            "startLine": 100,
+            "startColumn": 95,
+            "endLine": 100,
+            "endColumn": 104
+          }
+        }
+      ]
+    },
+    "seed_barge_controller.js": {
+      "regions": [
+        {
+          "name": "hasseedpumpoutlet",
+          "startLine": 25,
+          "endLine": 30,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 13,
+            "endLine": 25,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "seedpumpoutlet",
+          "startLine": 37,
+          "endLine": 44,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 24,
+            "endLine": 39,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "getattribute",
+          "startLine": 46,
+          "endLine": 49,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 35,
+            "endLine": 47,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

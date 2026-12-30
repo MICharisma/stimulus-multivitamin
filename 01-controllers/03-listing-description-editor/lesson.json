@@ -1,0 +1,58 @@
+{
+  "title": "Listing description editor",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Order the three controllers on one field",
+      "api": "data-controller",
+      "regions": [
+        {
+          "name": "data-controller",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Restore the listing before the other controllers read it",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "listing_draft_controller.js#connect",
+          "role": "primary"
+        },
+        {
+          "name": "data-controller",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Count the characters left for this listing",
+      "api": "Value",
+      "regions": [
+        {
+          "name": "character_budget_controller.js#value",
+          "role": "primary"
+        },
+        {
+          "name": "listing_draft_controller.js#connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Scan the restored text for flagged phrases",
+      "api": "Target",
+      "regions": [
+        {
+          "name": "fair_housing_check_controller.js#target",
+          "role": "primary"
+        },
+        {
+          "name": "listing_draft_controller.js#connect",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

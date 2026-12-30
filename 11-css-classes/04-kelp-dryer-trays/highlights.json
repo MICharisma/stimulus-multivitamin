@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 72,
+          "endLine": 78,
+          "focus": {
+            "startLine": 76,
+            "startColumn": 26,
+            "endLine": 76,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "data-class-2",
+          "startLine": 87,
+          "endLine": 92,
+          "focus": {
+            "startLine": 91,
+            "startColumn": 26,
+            "endLine": 91,
+            "endColumn": 38
+          }
+        }
+      ]
+    },
+    "dryer_tray_controller.js": {
+      "regions": [
+        {
+          "name": "scorchingclass",
+          "startLine": 23,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 38,
+            "endLine": 25,
+            "endColumn": 52
+          }
+        },
+        {
+          "name": "hasscorchingclass",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 27,
+            "endLine": 28,
+            "endColumn": 44
+          }
+        }
+      ]
+    }
+  }
+}

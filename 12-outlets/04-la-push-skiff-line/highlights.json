@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-outlet",
+          "startLine": 73,
+          "endLine": 77,
+          "focus": {
+            "startLine": 76,
+            "startColumn": 40,
+            "endLine": 76,
+            "endColumn": 54
+          }
+        }
+      ]
+    },
+    "skiff_line_controller.js": {
+      "regions": [
+        {
+          "name": "skiffoutletdisconnected",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 2,
+            "endLine": 25,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "setattribute",
+          "startLine": 29,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 17,
+            "endLine": 30,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "removeattribute",
+          "startLine": 33,
+          "endLine": 36,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 17,
+            "endLine": 34,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "setattribute-5",
+          "startLine": 38,
+          "endLine": 40,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 17,
+            "endLine": 39,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

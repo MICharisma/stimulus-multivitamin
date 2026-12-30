@@ -1,0 +1,54 @@
+{
+  "title": "CSA share signup",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Treat one farm share submission as a local signup",
+      "api": ":prevent:once",
+      "regions": [
+        {
+          "name": "prevent-once",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Show the confirmed pickup and retire the submit button",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "csa_signup_controller.js#defaultprevented",
+          "role": "primary"
+        },
+        {
+          "name": "prevent-once",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Cancel the link before testing the click target",
+      "api": ":prevent:self",
+      "regions": [
+        {
+          "name": "prevent-self",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reverse the options and try a click on the child",
+      "api": ":self:prevent",
+      "regions": [
+        {
+          "name": "self-prevent",
+          "role": "primary"
+        },
+        {
+          "name": "prevent-self",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

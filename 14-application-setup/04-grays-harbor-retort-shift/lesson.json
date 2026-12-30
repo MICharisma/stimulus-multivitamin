@@ -1,0 +1,60 @@
+{
+  "title": "Grays Harbor retort shift",
+  "source": "night_gate_controller.js",
+  "steps": [
+    {
+      "label": "Consult the shift before admitting the night gate",
+      "api": "shouldLoad",
+      "regions": [
+        {
+          "name": "shouldload",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare a method with a Boolean getter",
+      "api": "shouldLoad",
+      "regions": [
+        {
+          "name": "method_retort_controller.js#shouldload-2",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Refuse registration with a static field",
+      "api": "shouldLoad",
+      "regions": [
+        {
+          "name": "field_retort_controller.js#shouldload-3",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Try a nonempty string instead",
+      "api": "shouldLoad",
+      "regions": [
+        {
+          "name": "string_retort_controller.js#shouldload-4",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Revisit registration when the shift changes",
+      "api": "Application.register",
+      "regions": [
+        {
+          "name": "index.html#application-register",
+          "role": "primary"
+        },
+        {
+          "name": "shouldload",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

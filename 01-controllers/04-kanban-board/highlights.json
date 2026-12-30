@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-controller",
+          "startLine": 82,
+          "endLine": 82,
+          "focus": {
+            "startLine": 82,
+            "startColumn": 41,
+            "endLine": 82,
+            "endColumn": 72
+          }
+        }
+      ]
+    },
+    "kanban_board_controller.js": {
+      "regions": [
+        {
+          "name": "params",
+          "startLine": 19,
+          "endLine": 25,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 28,
+            "endLine": 19,
+            "endColumn": 46
+          }
+        }
+      ]
+    },
+    "kanban_column_controller.js": {
+      "regions": [
+        {
+          "name": "cardtargetconnected",
+          "startLine": 22,
+          "endLine": 28,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 2,
+            "endLine": 22,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "element-append",
+          "startLine": 30,
+          "endLine": 32,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 4,
+            "endLine": 31,
+            "endColumn": 26
+          }
+        }
+      ]
+    }
+  }
+}

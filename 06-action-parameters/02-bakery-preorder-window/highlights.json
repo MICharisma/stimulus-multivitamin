@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 62,
+          "endLine": 65,
+          "focus": {
+            "startLine": 64,
+            "startColumn": 36,
+            "endLine": 64,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "data-param-2",
+          "startLine": 74,
+          "endLine": 78,
+          "focus": {
+            "startLine": 78,
+            "startColumn": 36,
+            "endLine": 78,
+            "endColumn": 51
+          }
+        }
+      ]
+    },
+    "bakery_order_controller.js": {
+      "regions": [
+        {
+          "name": "object-hasown",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 17,
+            "endLine": 25,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "object-hasown-4",
+          "startLine": 28,
+          "endLine": 31,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 39,
+            "endLine": 28,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "brine_tag_controller.js": {
+      "regions": [
+        {
+          "name": "static-classes",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 2,
+            "endLine": 15,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "coldholdclass",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 48,
+            "endLine": 31,
+            "endColumn": 61
+          }
+        },
+        {
+          "name": "classlist-toggle",
+          "startLine": 35,
+          "endLine": 35,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 17,
+            "endLine": 35,
+            "endColumn": 33
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 65,
+          "endLine": 69,
+          "focus": {
+            "startLine": 68,
+            "startColumn": 25,
+            "endLine": 68,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

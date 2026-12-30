@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "keydown-meta-k-window",
+          "startLine": 69,
+          "endLine": 70,
+          "focus": {
+            "startLine": 70,
+            "startColumn": 28,
+            "endLine": 70,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "keydown-esc",
+          "startLine": 83,
+          "endLine": 86,
+          "focus": {
+            "startLine": 86,
+            "startColumn": 272,
+            "endLine": 86,
+            "endColumn": 283
+          }
+        }
+      ]
+    },
+    "command_palette_controller.js": {
+      "regions": [
+        {
+          "name": "preventdefault",
+          "startLine": 36,
+          "endLine": 40,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 10,
+            "endLine": 37,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "event-target",
+          "startLine": 42,
+          "endLine": 48,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 25,
+            "endLine": 43,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "focus",
+          "startLine": 52,
+          "endLine": 58,
+          "focus": {
+            "startLine": 56,
+            "startColumn": 9,
+            "endLine": 56,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

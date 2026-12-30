@@ -1,0 +1,27 @@
+{
+  "feature": "lifecycle-callbacks",
+  "title": "Lifecycle callbacks",
+  "covers": [
+    "initialize",
+    "connect",
+    "disconnect",
+    "clearInterval",
+    "Arrow function",
+    "AbortController",
+    "fetch",
+    "AbortController.abort",
+    "flatpickr",
+    "Value",
+    "sentinelTargetConnected",
+    "sentinelTargetDisconnected",
+    "setTimeout",
+    "MutationRecord",
+    "Set",
+    "IntersectionObserver",
+    "unsubscribe",
+    "WebSocket.close",
+    "Set.clear",
+    "URL.createObjectURL",
+    "onAirValueChanged"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Responsive navigation drawer",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Route global keys, hashes and width changes to the drawer",
+      "api": "resize@window",
+      "regions": [
+        {
+          "name": "resize-window",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Close with Escape",
+      "api": "keydown@document",
+      "regions": [
+        {
+          "name": "navigation_drawer_controller.js#keydown-document",
+          "role": "primary"
+        },
+        {
+          "name": "resize-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Open directly from the departments link",
+      "api": "hashchange@window",
+      "regions": [
+        {
+          "name": "navigation_drawer_controller.js#hashchange-window",
+          "role": "primary"
+        },
+        {
+          "name": "resize-window",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Reconcile the drawer only when the breakpoint changes",
+      "api": "resize@window",
+      "regions": [
+        {
+          "name": "navigation_drawer_controller.js#resize-window-4",
+          "role": "primary"
+        },
+        {
+          "name": "resize-window",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

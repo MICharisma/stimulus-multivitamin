@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "product_feed_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 18,
+          "endLine": 24,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 32,
+            "endLine": 19,
+            "endColumn": 52
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 30,
+          "endLine": 33,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 9,
+            "endLine": 31,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "sentineltargetconnected",
+          "startLine": 35,
+          "endLine": 37,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 2,
+            "endLine": 35,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "sentineltargetdisconnected",
+          "startLine": 39,
+          "endLine": 41,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 2,
+            "endLine": 39,
+            "endColumn": 28
+          }
+        }
+      ]
+    }
+  }
+}

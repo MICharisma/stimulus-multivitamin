@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-controller",
+          "startLine": 74,
+          "endLine": 76,
+          "focus": {
+            "startLine": 74,
+            "startColumn": 52,
+            "endLine": 74,
+            "endColumn": 82
+          }
+        }
+      ]
+    },
+    "listing_draft_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 20,
+          "endLine": 24,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 28,
+            "endLine": 21,
+            "endColumn": 39
+          }
+        }
+      ]
+    },
+    "character_budget_controller.js": {
+      "regions": [
+        {
+          "name": "value",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 32,
+            "endLine": 22,
+            "endColumn": 47
+          }
+        }
+      ]
+    },
+    "fair_housing_check_controller.js": {
+      "regions": [
+        {
+          "name": "target",
+          "startLine": 31,
+          "endLine": 33,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 26,
+            "endLine": 32,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

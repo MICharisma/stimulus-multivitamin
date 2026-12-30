@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "wick_lamp_controller.js": {
+      "regions": [
+        {
+          "name": "throw",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 4,
+            "endLine": 15,
+            "endColumn": 9
+          }
+        }
+      ]
+    },
+    "lens_cabinet_controller.js": {
+      "regions": [
+        {
+          "name": "throw-2",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 4,
+            "endLine": 20,
+            "endColumn": 9
+          }
+        }
+      ]
+    },
+    "application.js": {
+      "regions": [
+        {
+          "name": "logger-error",
+          "startLine": 15,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 18,
+            "endLine": 19,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "window-onerror",
+          "startLine": 38,
+          "endLine": 41,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 0,
+            "endLine": 38,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "addeventlistener",
+          "startLine": 43,
+          "endLine": 46,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 24,
+            "endLine": 43,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

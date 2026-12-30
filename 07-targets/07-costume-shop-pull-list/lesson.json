@@ -1,0 +1,44 @@
+{
+  "title": "Costume shop pull list",
+  "source": "pull_list_controller.js",
+  "steps": [
+    {
+      "label": "Hide costumes belonging to other departments",
+      "api": "pieceTargets",
+      "regions": [
+        {
+          "name": "piecetargets",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Filter the collection explicitly for the visible roster",
+      "api": "Array.filter",
+      "regions": [
+        {
+          "name": "array-filter",
+          "role": "primary"
+        },
+        {
+          "name": "piecetargets",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Find checked costumes even behind the filter",
+      "api": "pieceTargets",
+      "regions": [
+        {
+          "name": "piecetargets-3",
+          "role": "primary"
+        },
+        {
+          "name": "piecetargets",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

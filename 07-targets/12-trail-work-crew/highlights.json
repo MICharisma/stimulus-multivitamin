@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "work_crew_controller.js": {
+      "regions": [
+        {
+          "name": "static-targets",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 21,
+            "endLine": 13,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "volunteertargets",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 23,
+            "endLine": 20,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "insertbefore",
+          "startLine": 25,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 28,
+            "endLine": 28,
+            "endColumn": 40
+          }
+        },
+        {
+          "name": "element-append",
+          "startLine": 32,
+          "endLine": 37,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 4,
+            "endLine": 35,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

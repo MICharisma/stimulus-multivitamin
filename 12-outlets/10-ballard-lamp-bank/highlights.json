@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "lamp_bank_controller.js": {
+      "regions": [
+        {
+          "name": "locklampoutletconnected",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 2,
+            "endLine": 27,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "element-remove",
+          "startLine": 30,
+          "endLine": 36,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 8,
+            "endLine": 34,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "locklampoutletdisconnected",
+          "startLine": 39,
+          "endLine": 42,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 2,
+            "endLine": 39,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "setattribute",
+          "startLine": 48,
+          "endLine": 48,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 10,
+            "endLine": 48,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "locklampoutlets",
+          "startLine": 54,
+          "endLine": 54,
+          "focus": {
+            "startLine": 54,
+            "startColumn": 27,
+            "endLine": 54,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

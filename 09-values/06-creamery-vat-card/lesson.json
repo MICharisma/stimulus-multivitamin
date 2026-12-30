@@ -1,0 +1,54 @@
+{
+  "title": "Creamery vat card",
+  "source": "vat_card_controller.js",
+  "steps": [
+    {
+      "label": "Supply a vat temperature and typed defaults",
+      "api": "static values",
+      "regions": [
+        {
+          "name": "static-values",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Infer the same temperature from a literal",
+      "api": "static values",
+      "regions": [
+        {
+          "name": "shorthand_vat_controller.js#static-values-2",
+          "role": "primary"
+        },
+        {
+          "name": "static-values",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Add a culture by assigning a new array",
+      "api": "Array.concat",
+      "regions": [
+        {
+          "name": "array-concat",
+          "role": "primary"
+        },
+        {
+          "name": "static-values",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Spot the string that violates the declared type",
+      "api": "Number",
+      "regions": [
+        {
+          "name": "mismatched_vat_controller.js#number",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 62,
+          "endLine": 66,
+          "focus": {
+            "startLine": 64,
+            "startColumn": 37,
+            "endLine": 64,
+            "endColumn": 54
+          }
+        }
+      ]
+    },
+    "trail_kitchen_controller.js": {
+      "regions": [
+        {
+          "name": "event-params",
+          "startLine": 14,
+          "endLine": 17,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 60,
+            "endLine": 15,
+            "endColumn": 72
+          }
+        },
+        {
+          "name": "array-isarray",
+          "startLine": 19,
+          "endLine": 29,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 8,
+            "endLine": 19,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "object-hasown",
+          "startLine": 30,
+          "endLine": 35,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 21,
+            "endLine": 31,
+            "endColumn": 34
+          }
+        }
+      ]
+    }
+  }
+}

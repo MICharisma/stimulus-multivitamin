@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 79,
+          "endLine": 83,
+          "focus": {
+            "startLine": 82,
+            "startColumn": 51,
+            "endLine": 82,
+            "endColumn": 61
+          }
+        }
+      ]
+    },
+    "foghorn_key_controller.js": {
+      "regions": [
+        {
+          "name": "classlist-toggle",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 37,
+            "endLine": 21,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "classlist-toggle-3",
+          "startLine": 26,
+          "endLine": 28,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 32,
+            "endLine": 27,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "soundingclasses",
+          "startLine": 33,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 22,
+            "endLine": 33,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

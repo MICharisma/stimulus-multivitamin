@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-param",
+          "startLine": 63,
+          "endLine": 66,
+          "focus": {
+            "startLine": 65,
+            "startColumn": 30,
+            "endLine": 65,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "data-param-2",
+          "startLine": 71,
+          "endLine": 72,
+          "focus": {
+            "startLine": 72,
+            "startColumn": 34,
+            "endLine": 72,
+            "endColumn": 52
+          }
+        }
+      ]
+    },
+    "watch_log_controller.js": {
+      "regions": [
+        {
+          "name": "event-params",
+          "startLine": 19,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 10,
+            "endLine": 19,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "event-params-4",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 33,
+            "endLine": 24,
+            "endColumn": 44
+          }
+        }
+      ]
+    }
+  }
+}

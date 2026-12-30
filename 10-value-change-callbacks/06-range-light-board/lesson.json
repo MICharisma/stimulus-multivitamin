@@ -1,0 +1,60 @@
+{
+  "title": "New Dungeness range",
+  "source": "front_range_controller.js",
+  "steps": [
+    {
+      "label": "Remove the front light’s color",
+      "api": "undefined",
+      "regions": [
+        {
+          "name": "undefined",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Scrape the rear attribute without a setter",
+      "api": "removeAttribute",
+      "regions": [
+        {
+          "name": "rear_range_controller.js#removeattribute",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Remove an explicit zero intensity",
+      "api": "undefined",
+      "regions": [
+        {
+          "name": "zero_lamp_controller.js#undefined-3",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check both readings against the numeric default",
+      "api": "intensityValueChanged",
+      "regions": [
+        {
+          "name": "zero_lamp_controller.js#intensityvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "zero_lamp_controller.js#undefined-3",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare removing a blank name",
+      "api": "nameValue",
+      "regions": [
+        {
+          "name": "blank_slip_controller.js#namevalue",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

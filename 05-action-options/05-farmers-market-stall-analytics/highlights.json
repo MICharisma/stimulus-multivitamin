@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "capture",
+          "startLine": 67,
+          "endLine": 69,
+          "focus": {
+            "startLine": 68,
+            "startColumn": 63,
+            "endLine": 68,
+            "endColumn": 71
+          }
+        },
+        {
+          "name": "stop",
+          "startLine": 76,
+          "endLine": 76,
+          "focus": {
+            "startLine": 76,
+            "startColumn": 117,
+            "endLine": 76,
+            "endColumn": 122
+          }
+        }
+      ]
+    },
+    "market_directory_controller.js": {
+      "regions": [
+        {
+          "name": "target",
+          "startLine": 23,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 21,
+            "endLine": 25,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "target-4",
+          "startLine": 28,
+          "endLine": 31,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 21,
+            "endLine": 30,
+            "endColumn": 36
+          }
+        }
+      ]
+    }
+  }
+}

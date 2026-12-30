@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "score_poller_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 27,
+          "endLine": 34,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 8,
+            "endLine": 29,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 36,
+          "endLine": 38,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 9,
+            "endLine": 37,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "abortcontroller",
+          "startLine": 51,
+          "endLine": 53,
+          "focus": {
+            "startLine": 52,
+            "startColumn": 24,
+            "endLine": 52,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "fetch",
+          "startLine": 56,
+          "endLine": 61,
+          "focus": {
+            "startLine": 56,
+            "startColumn": 55,
+            "endLine": 56,
+            "endColumn": 77
+          }
+        },
+        {
+          "name": "abortcontroller-abort",
+          "startLine": 72,
+          "endLine": 77,
+          "focus": {
+            "startLine": 75,
+            "startColumn": 9,
+            "endLine": 75,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

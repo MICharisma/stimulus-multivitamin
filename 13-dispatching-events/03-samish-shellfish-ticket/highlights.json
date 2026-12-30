@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "bed_ticket_controller.js": {
+      "regions": [
+        {
+          "name": "detail",
+          "startLine": 15,
+          "endLine": 20,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 10,
+            "endLine": 15,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "dispatch",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 23,
+            "endLine": 21,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "detail-4",
+          "startLine": 26,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 29,
+            "endLine": 28,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "detail-5",
+          "startLine": 33,
+          "endLine": 34,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 44,
+            "endLine": 33,
+            "endColumn": 56
+          }
+        }
+      ]
+    },
+    "buyer_board_controller.js": {
+      "regions": [
+        {
+          "name": "customevent-detail",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 19,
+            "endLine": 18,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

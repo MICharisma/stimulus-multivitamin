@@ -1,0 +1,58 @@
+{
+  "title": "Slip Point light schema",
+  "source": "application.js",
+  "steps": [
+    {
+      "label": "Rename the light’s controller, action and scoped attributes",
+      "api": "defaultSchema",
+      "regions": [
+        {
+          "name": "defaultschema",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Extend the standard keys with the horn",
+      "api": "keyMappings",
+      "regions": [
+        {
+          "name": "keymappings",
+          "role": "primary"
+        },
+        {
+          "name": "defaultschema",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Replace the entire map on the comparison board",
+      "api": "keyMappings",
+      "regions": [
+        {
+          "name": "keymappings-3",
+          "role": "primary"
+        },
+        {
+          "name": "keymappings",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Start both boards under their own schemas",
+      "api": "Application.start",
+      "regions": [
+        {
+          "name": "application-start",
+          "role": "primary"
+        },
+        {
+          "name": "keymappings-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

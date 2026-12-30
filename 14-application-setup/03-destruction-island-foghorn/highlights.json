@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-register",
+          "startLine": 37,
+          "endLine": 67,
+          "focus": {
+            "startLine": 47,
+            "startColumn": 20,
+            "endLine": 47,
+            "endColumn": 39
+          }
+        }
+      ]
+    },
+    "fog_horn_controller.js": {
+      "regions": [
+        {
+          "name": "hasreadingtarget",
+          "startLine": 19,
+          "endLine": 24,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 13,
+            "endLine": 19,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "afterload",
+          "startLine": 30,
+          "endLine": 36,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 9,
+            "endLine": 30,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "element-append",
+          "startLine": 44,
+          "endLine": 45,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 4,
+            "endLine": 44,
+            "endColumn": 30
+          }
+        }
+      ]
+    }
+  }
+}

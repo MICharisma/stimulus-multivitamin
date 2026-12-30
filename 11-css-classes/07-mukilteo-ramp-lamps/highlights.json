@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "ramp_lamp_controller.js": {
+      "regions": [
+        {
+          "name": "statevaluechanged",
+          "startLine": 18,
+          "endLine": 23,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 2,
+            "endLine": 18,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "statevalue",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 9,
+            "endLine": 26,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "switch",
+          "startLine": 29,
+          "endLine": 37,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 20,
+            "endLine": 34,
+            "endColumn": 34
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 85,
+          "endLine": 92,
+          "focus": {
+            "startLine": 89,
+            "startColumn": 37,
+            "endLine": 89,
+            "endColumn": 50
+          }
+        }
+      ]
+    }
+  }
+}

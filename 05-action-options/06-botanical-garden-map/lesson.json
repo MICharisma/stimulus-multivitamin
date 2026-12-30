@@ -1,0 +1,54 @@
+{
+  "title": "Botanical garden map",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Claim wheel input over the conservatory plan",
+      "api": ":!passive:prevent",
+      "regions": [
+        {
+          "name": "passive-prevent",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Zoom in bounded increments",
+      "api": "WheelEvent.deltaY",
+      "regions": [
+        {
+          "name": "garden_map_controller.js#wheelevent-deltay",
+          "role": "primary"
+        },
+        {
+          "name": "passive-prevent",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Leave the adjacent trail notes scrollable",
+      "api": ":passive",
+      "regions": [
+        {
+          "name": "passive",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Report the cancellation state in that second pane",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "garden_map_controller.js#defaultprevented",
+          "role": "primary"
+        },
+        {
+          "name": "passive",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

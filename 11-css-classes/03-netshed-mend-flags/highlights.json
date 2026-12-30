@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 68,
+          "endLine": 72,
+          "focus": {
+            "startLine": 71,
+            "startColumn": 39,
+            "endLine": 71,
+            "endColumn": 46
+          }
+        }
+      ]
+    },
+    "mend_flag_controller.js": {
+      "regions": [
+        {
+          "name": "urgentclass",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 39,
+            "endLine": 22,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "urgentclasses",
+          "startLine": 27,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 34,
+            "endLine": 27,
+            "endColumn": 55
+          }
+        },
+        {
+          "name": "classlist-remove",
+          "startLine": 32,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 20,
+            "endLine": 32,
+            "endColumn": 36
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "hoist_log_controller.js": {
+      "regions": [
+        {
+          "name": "static-outlets",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 2,
+            "endLine": 15,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "winchoutlet",
+          "startLine": 23,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 24,
+            "endLine": 23,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "winchoutletelement",
+          "startLine": 32,
+          "endLine": 34,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 21,
+            "endLine": 33,
+            "endColumn": 39
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-outlet",
+          "startLine": 74,
+          "endLine": 78,
+          "focus": {
+            "startLine": 77,
+            "startColumn": 39,
+            "endLine": 77,
+            "endColumn": 52
+          }
+        }
+      ]
+    },
+    "winch_controller.js": {
+      "regions": [
+        {
+          "name": "ease",
+          "startLine": 14,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 4,
+            "endLine": 16,
+            "endColumn": 27
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "prevent",
+          "startLine": 67,
+          "endLine": 68,
+          "focus": {
+            "startLine": 68,
+            "startColumn": 72,
+            "endLine": 68,
+            "endColumn": 80
+          }
+        },
+        {
+          "name": "keydown-enter-prevent",
+          "startLine": 87,
+          "endLine": 89,
+          "focus": {
+            "startLine": 89,
+            "startColumn": 60,
+            "endLine": 89,
+            "endColumn": 79
+          }
+        }
+      ]
+    },
+    "minutes_editor_controller.js": {
+      "regions": [
+        {
+          "name": "defaultprevented",
+          "startLine": 21,
+          "endLine": 26,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 57,
+            "endLine": 24,
+            "endColumn": 73
+          }
+        },
+        {
+          "name": "defaultprevented-4",
+          "startLine": 34,
+          "endLine": 40,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 49,
+            "endLine": 39,
+            "endColumn": 65
+          }
+        }
+      ]
+    }
+  }
+}

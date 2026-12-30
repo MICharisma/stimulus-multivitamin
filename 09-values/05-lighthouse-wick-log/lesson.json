@@ -1,0 +1,58 @@
+{
+  "title": "Lighthouse wick log",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Keep the field name inside the lamp object",
+      "api": "data-*-value",
+      "regions": [
+        {
+          "name": "data-value",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Declare both lamp readings as objects",
+      "api": "Object",
+      "regions": [
+        {
+          "name": "wick_log_controller.js#object",
+          "role": "primary"
+        },
+        {
+          "name": "data-value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Shorten the wick while preserving the oil",
+      "api": "lampValue",
+      "regions": [
+        {
+          "name": "wick_log_controller.js#lampvalue",
+          "role": "primary"
+        },
+        {
+          "name": "wick_log_controller.js#object",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Catch an array supplied for the spare object",
+      "api": "spareLampValue",
+      "regions": [
+        {
+          "name": "wick_log_controller.js#sparelampvalue",
+          "role": "primary"
+        },
+        {
+          "name": "wick_log_controller.js#lampvalue",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

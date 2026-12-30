@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "hydrophone_controller.js": {
+      "regions": [
+        {
+          "name": "bearingvaluechanged",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 2,
+            "endLine": 21,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "cleartimeout",
+          "startLine": 23,
+          "endLine": 25,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 4,
+            "endLine": 23,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "bearingvalue",
+          "startLine": 27,
+          "endLine": 31,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 9,
+            "endLine": 28,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 33,
+          "endLine": 35,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 2,
+            "endLine": 33,
+            "endColumn": 12
+          }
+        }
+      ]
+    }
+  }
+}

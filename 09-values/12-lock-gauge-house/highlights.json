@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "gauge_controller.js": {
+      "regions": [
+        {
+          "name": "static-values",
+          "startLine": 16,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 4,
+            "endLine": 17,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "housezerofeetvalue",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 9,
+            "endLine": 26,
+            "endColumn": 27
+          }
+        }
+      ]
+    },
+    "gauge_house_controller.js": {
+      "regions": [
+        {
+          "name": "static-values-2",
+          "startLine": 14,
+          "endLine": 17,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 4,
+            "endLine": 15,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "poolfeetvalue",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 9,
+            "endLine": 24,
+            "endColumn": 22
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-value",
+          "startLine": 63,
+          "endLine": 69,
+          "focus": {
+            "startLine": 66,
+            "startColumn": 13,
+            "endLine": 66,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

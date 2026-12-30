@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-value",
+          "startLine": 61,
+          "endLine": 66,
+          "focus": {
+            "startLine": 65,
+            "startColumn": 26,
+            "endLine": 65,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "data-value-2",
+          "startLine": 93,
+          "endLine": 93,
+          "focus": {
+            "startLine": 93,
+            "startColumn": 98,
+            "endLine": 93,
+            "endColumn": 110
+          }
+        }
+      ]
+    },
+    "tide_staff_controller.js": {
+      "regions": [
+        {
+          "name": "heightvaluechanged",
+          "startLine": 16,
+          "endLine": 20,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 2,
+            "endLine": 16,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "connect",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 2,
+            "endLine": 22,
+            "endColumn": 9
+          }
+        }
+      ]
+    }
+  }
+}

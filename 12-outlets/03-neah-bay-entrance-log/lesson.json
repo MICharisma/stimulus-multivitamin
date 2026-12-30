@@ -1,0 +1,72 @@
+{
+  "title": "Neah Bay entrance log",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Subscribe the entrance log to matching staffs",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "data-outlet",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read station height and the element’s watch marker",
+      "api": "tideStaffOutletConnected",
+      "regions": [
+        {
+          "name": "entrance_log_controller.js#tidestaffoutletconnected",
+          "role": "primary"
+        },
+        {
+          "name": "data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pull a staff’s controller off the board",
+      "api": "removeAttribute",
+      "regions": [
+        {
+          "name": "entrance_log_controller.js#removeattribute",
+          "role": "primary"
+        },
+        {
+          "name": "entrance_log_controller.js#tidestaffoutletconnected",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Log the final station and lifecycle state",
+      "api": "tideStaffOutletDisconnected",
+      "regions": [
+        {
+          "name": "entrance_log_controller.js#tidestaffoutletdisconnected",
+          "role": "primary"
+        },
+        {
+          "name": "entrance_log_controller.js#removeattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Restore the staff’s controller",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "entrance_log_controller.js#setattribute",
+          "role": "primary"
+        },
+        {
+          "name": "entrance_log_controller.js#tidestaffoutletdisconnected",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

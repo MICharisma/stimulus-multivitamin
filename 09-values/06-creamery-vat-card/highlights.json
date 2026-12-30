@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "files": {
+    "vat_card_controller.js": {
+      "regions": [
+        {
+          "name": "static-values",
+          "startLine": 16,
+          "endLine": 22,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 33,
+            "endLine": 18,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "array-concat",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 30,
+            "endLine": 34,
+            "endColumn": 50
+          }
+        }
+      ]
+    },
+    "shorthand_vat_controller.js": {
+      "regions": [
+        {
+          "name": "static-values-2",
+          "startLine": 14,
+          "endLine": 20,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 4,
+            "endLine": 16,
+            "endColumn": 19
+          }
+        }
+      ]
+    },
+    "mismatched_vat_controller.js": {
+      "regions": [
+        {
+          "name": "number",
+          "startLine": 12,
+          "endLine": 14,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 33,
+            "endLine": 13,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

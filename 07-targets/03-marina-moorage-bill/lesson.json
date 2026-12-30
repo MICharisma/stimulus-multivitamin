@@ -1,0 +1,58 @@
+{
+  "title": "Marina moorage bill",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Expose the slip fee under two controller names",
+      "api": "data-*-target",
+      "regions": [
+        {
+          "name": "data-target",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add power on the bill",
+      "api": "slipFeeTarget",
+      "regions": [
+        {
+          "name": "moorage_bill_controller.js#slipfeetarget",
+          "role": "primary"
+        },
+        {
+          "name": "data-target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Post only the slip fee to the ledger",
+      "api": "chargeTarget",
+      "regions": [
+        {
+          "name": "moorage_bill_ledger_controller.js#chargetarget",
+          "role": "primary"
+        },
+        {
+          "name": "data-target",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Share the dollar formatter between desks",
+      "api": "Intl.NumberFormat",
+      "regions": [
+        {
+          "name": "usd.js#intl-numberformat",
+          "role": "primary"
+        },
+        {
+          "name": "moorage_bill_ledger_controller.js#chargetarget",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

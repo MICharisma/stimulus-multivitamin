@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "application.js": {
+      "regions": [
+        {
+          "name": "application-start",
+          "startLine": 6,
+          "endLine": 7,
+          "focus": {
+            "startLine": 6,
+            "startColumn": 13,
+            "endLine": 6,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "controllerattribute",
+          "startLine": 8,
+          "endLine": 9,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 39,
+            "endLine": 8,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "application-register",
+          "startLine": 12,
+          "endLine": 13,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 14,
+            "endLine": 12,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "application-register-4",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 0,
+            "endLine": 14,
+            "endColumn": 13
+          }
+        }
+      ]
+    }
+  }
+}

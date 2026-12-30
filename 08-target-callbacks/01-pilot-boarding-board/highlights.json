@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "pilot_board_controller.js": {
+      "regions": [
+        {
+          "name": "shiptargetconnected",
+          "startLine": 37,
+          "endLine": 39,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 2,
+            "endLine": 37,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "shiptargetdisconnected",
+          "startLine": 41,
+          "endLine": 43,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 2,
+            "endLine": 41,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "connect",
+          "startLine": 45,
+          "endLine": 47,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 2,
+            "endLine": 45,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 49,
+          "endLine": 51,
+          "focus": {
+            "startLine": 49,
+            "startColumn": 2,
+            "endLine": 49,
+            "endColumn": 12
+          }
+        },
+        {
+          "name": "removeattribute",
+          "startLine": 53,
+          "endLine": 55,
+          "focus": {
+            "startLine": 54,
+            "startColumn": 17,
+            "endLine": 54,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

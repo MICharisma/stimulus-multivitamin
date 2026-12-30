@@ -1,0 +1,58 @@
+{
+  "title": "Fog signal board",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Start with the silent horn and a crew on watch",
+      "api": "Boolean",
+      "regions": [
+        {
+          "name": "boolean",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Contrast the spellings 0 and 00",
+      "api": "Boolean",
+      "regions": [
+        {
+          "name": "boolean-2",
+          "role": "primary"
+        },
+        {
+          "name": "boolean",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare uppercase false with the word no",
+      "api": "Boolean",
+      "regions": [
+        {
+          "name": "boolean-3",
+          "role": "primary"
+        },
+        {
+          "name": "boolean-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read and rewrite the Boolean through a property",
+      "api": "soundingValue",
+      "regions": [
+        {
+          "name": "signal_horn_controller.js#soundingvalue",
+          "role": "primary"
+        },
+        {
+          "name": "boolean-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

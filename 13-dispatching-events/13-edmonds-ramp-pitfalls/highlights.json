@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "files": {
+    "ramp_bell_controller.js": {
+      "regions": [
+        {
+          "name": "dispatch",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 23,
+            "endLine": 23,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "mouseevent",
+          "startLine": 27,
+          "endLine": 32,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 23,
+            "endLine": 29,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "prefix",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 6,
+            "endLine": 36,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "customevent",
+          "startLine": 42,
+          "endLine": 46,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 17,
+            "endLine": 44,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "target",
+          "startLine": 49,
+          "endLine": 53,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 6,
+            "endLine": 51,
+            "endColumn": 30
+          }
+        }
+      ]
+    },
+    "ramp_deck_controller.js": {
+      "regions": [
+        {
+          "name": "customevent-detail",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 4,
+            "endLine": 18,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

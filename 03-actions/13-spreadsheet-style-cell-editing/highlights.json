@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "click-document",
+          "startLine": 78,
+          "endLine": 79,
+          "focus": {
+            "startLine": 79,
+            "startColumn": 28,
+            "endLine": 79,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "click",
+          "startLine": 98,
+          "endLine": 98,
+          "focus": {
+            "startLine": 98,
+            "startColumn": 85,
+            "endLine": 98,
+            "endColumn": 114
+          }
+        }
+      ]
+    },
+    "harvest_board_controller.js": {
+      "regions": [
+        {
+          "name": "currenttarget",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 13,
+            "endLine": 35,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "target",
+          "startLine": 45,
+          "endLine": 47,
+          "focus": {
+            "startLine": 46,
+            "startColumn": 34,
+            "endLine": 46,
+            "endColumn": 54
+          }
+        },
+        {
+          "name": "keyboardevent-key",
+          "startLine": 52,
+          "endLine": 56,
+          "focus": {
+            "startLine": 52,
+            "startColumn": 22,
+            "endLine": 52,
+            "endColumn": 30
+          }
+        }
+      ]
+    }
+  }
+}

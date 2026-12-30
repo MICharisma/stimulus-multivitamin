@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "prevent-once",
+          "startLine": 73,
+          "endLine": 73,
+          "focus": {
+            "startLine": 73,
+            "startColumn": 57,
+            "endLine": 73,
+            "endColumn": 70
+          }
+        },
+        {
+          "name": "prevent-self",
+          "startLine": 97,
+          "endLine": 97,
+          "focus": {
+            "startLine": 97,
+            "startColumn": 75,
+            "endLine": 97,
+            "endColumn": 88
+          }
+        },
+        {
+          "name": "self-prevent",
+          "startLine": 104,
+          "endLine": 104,
+          "focus": {
+            "startLine": 104,
+            "startColumn": 82,
+            "endLine": 104,
+            "endColumn": 95
+          }
+        }
+      ]
+    },
+    "csa_signup_controller.js": {
+      "regions": [
+        {
+          "name": "defaultprevented",
+          "startLine": 26,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 45,
+            "endLine": 32,
+            "endColumn": 61
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Greenhouse watering round",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Mark one pour with litres, shade and a bed code",
+      "api": "data-*-param",
+      "regions": [
+        {
+          "name": "data-param",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the typed defaults from the greenhouse bed",
+      "api": "Value",
+      "regions": [
+        {
+          "name": "greenhouse_bed_controller.js#value",
+          "role": "primary"
+        },
+        {
+          "name": "data-param",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the decoded action parameters",
+      "api": "event.params",
+      "regions": [
+        {
+          "name": "greenhouse_bed_controller.js#event-params",
+          "role": "primary"
+        },
+        {
+          "name": "greenhouse_bed_controller.js#value",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the literal attribute text with dataset",
+      "api": "DOMStringMap",
+      "regions": [
+        {
+          "name": "greenhouse_bed_controller.js#domstringmap",
+          "role": "primary"
+        },
+        {
+          "name": "greenhouse_bed_controller.js#event-params",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Ilwaco end labeler",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Leave an explicit empty class",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Provide only whitespace",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "data-class-2",
+          "role": "primary"
+        },
+        {
+          "name": "data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare presence with the singular and plural getters",
+      "api": "hasJammedClass",
+      "regions": [
+        {
+          "name": "end_labeler_controller.js#hasjammedclass",
+          "role": "primary"
+        },
+        {
+          "name": "data-class-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "See what a singular add receives",
+      "api": "jammedClass",
+      "regions": [
+        {
+          "name": "end_labeler_controller.js#jammedclass",
+          "role": "primary"
+        },
+        {
+          "name": "end_labeler_controller.js#hasjammedclass",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Spread the empty list into the same operation",
+      "api": "jammedClasses",
+      "regions": [
+        {
+          "name": "end_labeler_controller.js#jammedclasses",
+          "role": "primary"
+        },
+        {
+          "name": "end_labeler_controller.js#hasjammedclass",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

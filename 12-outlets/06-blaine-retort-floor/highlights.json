@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-outlet",
+          "startLine": 67,
+          "endLine": 71,
+          "focus": {
+            "startLine": 70,
+            "startColumn": 47,
+            "endLine": 70,
+            "endColumn": 60
+          }
+        }
+      ]
+    },
+    "retort_floor_controller.js": {
+      "regions": [
+        {
+          "name": "retortshelloutletelements",
+          "startLine": 28,
+          "endLine": 34,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 28,
+            "endLine": 30,
+            "endColumn": 53
+          }
+        },
+        {
+          "name": "retortshelloutletconnected",
+          "startLine": 43,
+          "endLine": 46,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 2,
+            "endLine": 43,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "retortshelloutlet",
+          "startLine": 48,
+          "endLine": 55,
+          "focus": {
+            "startLine": 50,
+            "startColumn": 25,
+            "endLine": 50,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "registershell",
+          "startLine": 57,
+          "endLine": 59,
+          "focus": {
+            "startLine": 57,
+            "startColumn": 2,
+            "endLine": 57,
+            "endColumn": 15
+          }
+        }
+      ]
+    }
+  }
+}

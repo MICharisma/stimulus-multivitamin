@@ -1,0 +1,58 @@
+{
+  "title": "Session timeout warning",
+  "source": "session_timeout_controller.js",
+  "steps": [
+    {
+      "label": "Start with neither warning nor countdown",
+      "api": "initialize",
+      "regions": [
+        {
+          "name": "initialize",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give each session a fresh activity window",
+      "api": "connect",
+      "regions": [
+        {
+          "name": "connect",
+          "role": "primary"
+        },
+        {
+          "name": "initialize",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remember the last interaction without losing the receiver",
+      "api": "Arrow function",
+      "regions": [
+        {
+          "name": "arrow-function",
+          "role": "primary"
+        },
+        {
+          "name": "connect",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Retire both timers and the activity listeners",
+      "api": "disconnect",
+      "regions": [
+        {
+          "name": "disconnect",
+          "role": "primary"
+        },
+        {
+          "name": "arrow-function",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

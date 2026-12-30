@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 64,
+          "endLine": 70,
+          "focus": {
+            "startLine": 67,
+            "startColumn": 28,
+            "endLine": 67,
+            "endColumn": 44
+          }
+        }
+      ]
+    },
+    "damper_board_controller.js": {
+      "regions": [
+        {
+          "name": "map",
+          "startLine": 34,
+          "endLine": 40,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 23,
+            "endLine": 36,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "classlist-contains",
+          "startLine": 42,
+          "endLine": 47,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 23,
+            "endLine": 44,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "classlist-toggle",
+          "startLine": 49,
+          "endLine": 54,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 19,
+            "endLine": 51,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

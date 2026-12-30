@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "lot_countdown_controller.js": {
+      "regions": [
+        {
+          "name": "initialize",
+          "startLine": 27,
+          "endLine": 33,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 4,
+            "endLine": 31,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "connect",
+          "startLine": 35,
+          "endLine": 41,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 29,
+            "endLine": 40,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 43,
+          "endLine": 45,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 9,
+            "endLine": 44,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "clearinterval",
+          "startLine": 77,
+          "endLine": 79,
+          "focus": {
+            "startLine": 78,
+            "startColumn": 4,
+            "endLine": 78,
+            "endColumn": 17
+          }
+        }
+      ]
+    }
+  }
+}

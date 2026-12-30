@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "stay_dates_controller.js": {
+      "regions": [
+        {
+          "name": "currenttarget",
+          "startLine": 66,
+          "endLine": 68,
+          "focus": {
+            "startLine": 67,
+            "startColumn": 20,
+            "endLine": 67,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "pointerenter",
+          "startLine": 70,
+          "endLine": 74,
+          "focus": {
+            "startLine": 72,
+            "startColumn": 9,
+            "endLine": 72,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "dataset-action",
+          "startLine": 204,
+          "endLine": 204,
+          "focus": {
+            "startLine": 204,
+            "startColumn": 16,
+            "endLine": 204,
+            "endColumn": 30
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "pointerleave",
+          "startLine": 99,
+          "endLine": 99,
+          "focus": {
+            "startLine": 99,
+            "startColumn": 84,
+            "endLine": 99,
+            "endColumn": 119
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Vet appointment calendar",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Separate month and year jumps with a modifier",
+      "api": "keydown.alt+page_down",
+      "regions": [
+        {
+          "name": "keydown-alt-page-down",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Map four arrows to day and week offsets",
+      "api": "keydown.down",
+      "regions": [
+        {
+          "name": "appointment_calendar_controller.js#keydown-down",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-alt-page-down",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Move a single calendar month",
+      "api": "keydown.page_down",
+      "regions": [
+        {
+          "name": "appointment_calendar_controller.js#keydown-page-down",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-alt-page-down",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Advance a whole year through the same calendar",
+      "api": "keydown.alt+page_down",
+      "regions": [
+        {
+          "name": "appointment_calendar_controller.js#keydown-alt-page-down-4",
+          "role": "primary"
+        },
+        {
+          "name": "keydown-alt-page-down",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

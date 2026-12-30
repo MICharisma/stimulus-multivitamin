@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "nursery_card_controller.js": {
+      "regions": [
+        {
+          "name": "traysvaluechanged",
+          "startLine": 41,
+          "endLine": 46,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 2,
+            "endLine": 41,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "array-push",
+          "startLine": 58,
+          "endLine": 62,
+          "focus": {
+            "startLine": 60,
+            "startColumn": 4,
+            "endLine": 60,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "traysvalue",
+          "startLine": 64,
+          "endLine": 66,
+          "focus": {
+            "startLine": 65,
+            "startColumn": 27,
+            "endLine": 65,
+            "endColumn": 44
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-value",
+          "startLine": 108,
+          "endLine": 108,
+          "focus": {
+            "startLine": 108,
+            "startColumn": 98,
+            "endLine": 108,
+            "endColumn": 112
+          }
+        }
+      ]
+    },
+    "hatchery_fax_controller.js": {
+      "regions": [
+        {
+          "name": "menuvaluechanged",
+          "startLine": 14,
+          "endLine": 18,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 2,
+            "endLine": 16,
+            "endColumn": 18
+          }
+        }
+      ]
+    }
+  }
+}

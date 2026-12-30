@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "beforeunload-window",
+          "startLine": 81,
+          "endLine": 82,
+          "focus": {
+            "startLine": 82,
+            "startColumn": 172,
+            "endLine": 82,
+            "endColumn": 191
+          }
+        },
+        {
+          "name": "data-action",
+          "startLine": 84,
+          "endLine": 84,
+          "focus": {
+            "startLine": 84,
+            "startColumn": 44,
+            "endLine": 84,
+            "endColumn": 74
+          }
+        }
+      ]
+    },
+    "unsaved_changes_controller.js": {
+      "regions": [
+        {
+          "name": "beforeunload",
+          "startLine": 61,
+          "endLine": 65,
+          "focus": {
+            "startLine": 64,
+            "startColumn": 4,
+            "endLine": 64,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "currenttarget",
+          "startLine": 67,
+          "endLine": 72,
+          "focus": {
+            "startLine": 70,
+            "startColumn": 30,
+            "endLine": 70,
+            "endColumn": 54
+          }
+        }
+      ]
+    }
+  }
+}

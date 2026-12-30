@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "lens_desk_controller.js": {
+      "regions": [
+        {
+          "name": "static-outlets",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 2,
+            "endLine": 13,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "lenscabinetoutlet",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 23,
+            "endLine": 21,
+            "endColumn": 40
+          }
+        },
+        {
+          "name": "keeperslateoutlet",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 24,
+            "endLine": 26,
+            "endColumn": 41
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-outlet",
+          "startLine": 76,
+          "endLine": 81,
+          "focus": {
+            "startLine": 80,
+            "startColumn": 25,
+            "endLine": 80,
+            "endColumn": 45
+          }
+        }
+      ]
+    }
+  }
+}

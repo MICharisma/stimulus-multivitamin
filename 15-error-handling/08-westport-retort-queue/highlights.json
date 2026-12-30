@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "retort_chart_controller.js": {
+      "regions": [
+        {
+          "name": "throw",
+          "startLine": 17,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 4,
+            "endLine": 19,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "async",
+          "startLine": 22,
+          "endLine": 25,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 2,
+            "endLine": 22,
+            "endColumn": 7
+          }
+        },
+        {
+          "name": "await",
+          "startLine": 27,
+          "endLine": 31,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 4,
+            "endLine": 29,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "promise-reject",
+          "startLine": 33,
+          "endLine": 36,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 11,
+            "endLine": 35,
+            "endColumn": 25
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "unhandledrejection",
+          "startLine": 36,
+          "endLine": 60,
+          "focus": {
+            "startLine": 51,
+            "startColumn": 31,
+            "endLine": 51,
+            "endColumn": 49
+          }
+        }
+      ]
+    }
+  }
+}

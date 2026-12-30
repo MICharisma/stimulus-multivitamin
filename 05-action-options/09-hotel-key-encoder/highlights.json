@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "files": {
+    "index.html": {
+      "regions": [
+        {
+          "name": "once-prevent",
+          "startLine": 68,
+          "endLine": 69,
+          "focus": {
+            "startLine": 69,
+            "startColumn": 117,
+            "endLine": 69,
+            "endColumn": 130
+          }
+        },
+        {
+          "name": "once",
+          "startLine": 81,
+          "endLine": 81,
+          "focus": {
+            "startLine": 81,
+            "startColumn": 82,
+            "endLine": 81,
+            "endColumn": 87
+          }
+        }
+      ]
+    },
+    "key_encoder_controller.js": {
+      "regions": [
+        {
+          "name": "keyboardevent-key",
+          "startLine": 23,
+          "endLine": 30,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 11,
+            "endLine": 26,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "defaultprevented",
+          "startLine": 32,
+          "endLine": 36,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 35,
+            "endLine": 35,
+            "endColumn": 51
+          }
+        }
+      ]
+    }
+  }
+}

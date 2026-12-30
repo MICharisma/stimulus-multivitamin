@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "photo_upload_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 34,
+            "endLine": 19,
+            "endColumn": 47
+          }
+        },
+        {
+          "name": "url-createobjecturl",
+          "startLine": 25,
+          "endLine": 26,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 24,
+            "endLine": 25,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "abortcontroller",
+          "startLine": 28,
+          "endLine": 31,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 84,
+            "endLine": 29,
+            "endColumn": 108
+          }
+        },
+        {
+          "name": "disconnect",
+          "startLine": 33,
+          "endLine": 38,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 27,
+            "endLine": 36,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

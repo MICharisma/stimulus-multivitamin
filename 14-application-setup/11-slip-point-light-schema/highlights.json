@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "application.js": {
+      "regions": [
+        {
+          "name": "defaultschema",
+          "startLine": 5,
+          "endLine": 11,
+          "focus": {
+            "startLine": 6,
+            "startColumn": 5,
+            "endLine": 6,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "keymappings",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 17,
+            "endLine": 12,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "keymappings-3",
+          "startLine": 15,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 17,
+            "endLine": 17,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "application-start",
+          "startLine": 20,
+          "endLine": 23,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 14,
+            "endLine": 20,
+            "endColumn": 31
+          }
+        }
+      ]
+    }
+  }
+}

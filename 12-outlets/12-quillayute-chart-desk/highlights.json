@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "files": {
+    "chart_desk_controller.js": {
+      "regions": [
+        {
+          "name": "static-outlets",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 2,
+            "endLine": 11,
+            "endColumn": 16
+          }
+        }
+      ]
+    },
+    "tide_desk_controller.js": {
+      "regions": [
+        {
+          "name": "static-outlets-2",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 2,
+            "endLine": 11,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "hornoutletelement",
+          "startLine": 16,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 19,
+            "endLine": 16,
+            "endColumn": 36
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-outlet",
+          "startLine": 93,
+          "endLine": 99,
+          "focus": {
+            "startLine": 96,
+            "startColumn": 15,
+            "endLine": 96,
+            "endColumn": 36
+          }
+        }
+      ]
+    },
+    "collision_plate_controller.js": {
+      "regions": [
+        {
+          "name": "static-outlets-5",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 21,
+            "endLine": 12,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "keeperlogoutletelement",
+          "startLine": 15,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 30,
+            "endLine": 20,
+            "endColumn": 52
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "tool_wall_controller.js": {
+      "regions": [
+        {
+          "name": "connect",
+          "startLine": 21,
+          "endLine": 27,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 2,
+            "endLine": 21,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "tooltargetconnected",
+          "startLine": 29,
+          "endLine": 34,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 2,
+            "endLine": 29,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "setattribute",
+          "startLine": 41,
+          "endLine": 41,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 9,
+            "endLine": 41,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "element-append",
+          "startLine": 48,
+          "endLine": 49,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 9,
+            "endLine": 48,
+            "endColumn": 26
+          }
+        }
+      ]
+    }
+  }
+}

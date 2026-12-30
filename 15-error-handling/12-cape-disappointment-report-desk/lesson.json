@@ -1,0 +1,68 @@
+{
+  "title": "Cape Disappointment report desk",
+  "source": "fog_horn_controller.js",
+  "steps": [
+    {
+      "label": "Repeat a stuck solenoid",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "throw",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Group matching messages inside one second",
+      "api": "Map.get",
+      "regions": [
+        {
+          "name": "application.js#map-get",
+          "role": "primary"
+        },
+        {
+          "name": "throw",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Remember the accepted report and its action index",
+      "api": "Map.set",
+      "regions": [
+        {
+          "name": "application.js#map-set",
+          "role": "primary"
+        },
+        {
+          "name": "application.js#map-get",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep the full details under one console heading",
+      "api": "console.groupCollapsed",
+      "regions": [
+        {
+          "name": "application.js#console-groupcollapsed",
+          "role": "primary"
+        },
+        {
+          "name": "application.js#map-set",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Try an independent cracked lens report",
+      "api": "throw",
+      "regions": [
+        {
+          "name": "throw-5",
+          "role": "primary"
+        }
+      ]
+    }
+  ]
+}

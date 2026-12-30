@@ -1,0 +1,72 @@
+{
+  "title": "Blaine retort floor",
+  "source": "index.html",
+  "steps": [
+    {
+      "label": "Point to the shell before registration",
+      "api": "data-*-outlet",
+      "regions": [
+        {
+          "name": "data-outlet",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare live elements with available controllers",
+      "api": "retortShellOutletElements",
+      "regions": [
+        {
+          "name": "retort_floor_controller.js#retortshelloutletelements",
+          "role": "primary"
+        },
+        {
+          "name": "data-outlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Catch the missing singular controller",
+      "api": "retortShellOutlet",
+      "regions": [
+        {
+          "name": "retort_floor_controller.js#retortshelloutlet",
+          "role": "primary"
+        },
+        {
+          "name": "retort_floor_controller.js#retortshelloutletelements",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Register the missing type",
+      "api": "registerShell",
+      "regions": [
+        {
+          "name": "retort_floor_controller.js#registershell",
+          "role": "primary"
+        },
+        {
+          "name": "retort_floor_controller.js#retortshelloutlet",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Observe the shell once it joins the floor",
+      "api": "retortShellOutletConnected",
+      "regions": [
+        {
+          "name": "retort_floor_controller.js#retortshelloutletconnected",
+          "role": "primary"
+        },
+        {
+          "name": "retort_floor_controller.js#registershell",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

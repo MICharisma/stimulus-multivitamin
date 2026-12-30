@@ -1,0 +1,54 @@
+{
+  "title": "Wharf office chalk",
+  "source": "berth_chalk_controller.js",
+  "steps": [
+    {
+      "label": "Change the berth and draft through setters",
+      "api": "berthNameValue",
+      "regions": [
+        {
+          "name": "berthnamevalue",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Let the office make a change directly on the card",
+      "api": "setAttribute",
+      "regions": [
+        {
+          "name": "office_chalk.js#setattribute",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Record the name from either source",
+      "api": "berthNameValueChanged",
+      "regions": [
+        {
+          "name": "berthnamevaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "office_chalk.js#setattribute",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Trace the draft independently",
+      "api": "draftFeetValueChanged",
+      "regions": [
+        {
+          "name": "draftfeetvaluechanged",
+          "role": "primary"
+        },
+        {
+          "name": "berthnamevaluechanged",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

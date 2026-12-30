@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "files": {
+    "chart_correction_controller.js": {
+      "regions": [
+        {
+          "name": "static-classes",
+          "startLine": 17,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 2,
+            "endLine": 17,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "staleclasses",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 28,
+            "endLine": 25,
+            "endColumn": 40
+          }
+        },
+        {
+          "name": "getattribute",
+          "startLine": 33,
+          "endLine": 41,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 47,
+            "endLine": 34,
+            "endColumn": 59
+          }
+        }
+      ]
+    },
+    "plate_object_controller.js": {
+      "regions": [
+        {
+          "name": "static-classes-4",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 19,
+            "endLine": 12,
+            "endColumn": 27
+          }
+        }
+      ]
+    },
+    "plate_string_controller.js": {
+      "regions": [
+        {
+          "name": "static-classes-5",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 19,
+            "endLine": 11,
+            "endColumn": 26
+          }
+        }
+      ]
+    }
+  }
+}

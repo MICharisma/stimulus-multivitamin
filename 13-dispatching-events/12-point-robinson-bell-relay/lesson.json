@@ -1,0 +1,58 @@
+{
+  "title": "Point Robinson bell relay",
+  "source": "bell_relay_controller.js",
+  "steps": [
+    {
+      "label": "Start the outer strike with a log",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "dispatch",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Dispatch a reply before the strike finishes",
+      "api": "prefix",
+      "regions": [
+        {
+          "name": "relay_log_controller.js#prefix",
+          "role": "primary"
+        },
+        {
+          "name": "dispatch",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Record the reply’s own veto",
+      "api": "defaultPrevented",
+      "regions": [
+        {
+          "name": "relay_log_controller.js#defaultprevented",
+          "role": "primary"
+        },
+        {
+          "name": "relay_log_controller.js#prefix",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Relay only up to the agreed hop limit",
+      "api": "dispatch",
+      "regions": [
+        {
+          "name": "relay_log_controller.js#dispatch-4",
+          "role": "primary"
+        },
+        {
+          "name": "relay_log_controller.js#defaultprevented",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

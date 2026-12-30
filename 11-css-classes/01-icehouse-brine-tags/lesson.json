@@ -1,0 +1,58 @@
+{
+  "title": "Icehouse brine tags",
+  "source": "brine_tag_controller.js",
+  "steps": [
+    {
+      "label": "Declare a logical name for the brine tag",
+      "api": "static classes",
+      "regions": [
+        {
+          "name": "static-classes",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Supply the icehouse’s own cold style",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "index.html#data-class",
+          "role": "primary"
+        },
+        {
+          "name": "static-classes",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read whether that style is active",
+      "api": "coldHoldClass",
+      "regions": [
+        {
+          "name": "coldholdclass",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-class",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Change the state with the configured token",
+      "api": "classList.toggle",
+      "regions": [
+        {
+          "name": "classlist-toggle",
+          "role": "primary"
+        },
+        {
+          "name": "coldholdclass",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

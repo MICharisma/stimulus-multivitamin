@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "files": {
+    "gillnet_tally_controller.js": {
+      "regions": [
+        {
+          "name": "static-classes",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 2,
+            "endLine": 13,
+            "endColumn": 16
+          }
+        },
+        {
+          "name": "overlimitclass",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 36,
+            "endLine": 21,
+            "endColumn": 50
+          }
+        }
+      ]
+    },
+    "reefnet_tally_controller.js": {
+      "regions": [
+        {
+          "name": "static-classes-2",
+          "startLine": 12,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 2,
+            "endLine": 13,
+            "endColumn": 16
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "data-class",
+          "startLine": 81,
+          "endLine": 87,
+          "focus": {
+            "startLine": 84,
+            "startColumn": 15,
+            "endLine": 84,
+            "endColumn": 45
+          }
+        }
+      ]
+    }
+  }
+}

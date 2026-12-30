@@ -1,0 +1,58 @@
+{
+  "title": "Lummi reefnet tally",
+  "source": "gillnet_tally_controller.js",
+  "steps": [
+    {
+      "label": "Declare the catch limit on the base tally",
+      "api": "static classes",
+      "regions": [
+        {
+          "name": "static-classes",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add a soaked state on the reefnet tally",
+      "api": "static classes",
+      "regions": [
+        {
+          "name": "reefnet_tally_controller.js#static-classes-2",
+          "role": "primary"
+        },
+        {
+          "name": "static-classes",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Supply the inherited limit under the subclass name",
+      "api": "data-*-class",
+      "regions": [
+        {
+          "name": "index.html#data-class",
+          "role": "primary"
+        },
+        {
+          "name": "reefnet_tally_controller.js#static-classes-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read that limit with the inherited action",
+      "api": "overLimitClass",
+      "regions": [
+        {
+          "name": "overlimitclass",
+          "role": "primary"
+        },
+        {
+          "name": "index.html#data-class",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

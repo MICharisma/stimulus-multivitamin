@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "hive_stack_controller.js": {
+      "regions": [
+        {
+          "name": "static-values",
+          "startLine": 15,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 27,
+            "endLine": 16,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "array-push",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 9,
+            "endLine": 24,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "framesvalue",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 23,
+            "endLine": 29,
+            "endColumn": 44
+          }
+        }
+      ]
+    },
+    "empty_super_controller.js": {
+      "regions": [
+        {
+          "name": "array",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 28,
+            "endLine": 13,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "array-push-5",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 9,
+            "endLine": 20,
+            "endColumn": 25
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "files": {
+    "bay_tile_controller.js": {
+      "regions": [
+        {
+          "name": "faultvaluechanged",
+          "startLine": 21,
+          "endLine": 28,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 2,
+            "endLine": 21,
+            "endColumn": 19
+          }
+        },
+        {
+          "name": "throw",
+          "startLine": 39,
+          "endLine": 39,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 4,
+            "endLine": 39,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "catch",
+          "startLine": 42,
+          "endLine": 49,
+          "focus": {
+            "startLine": 45,
+            "startColumn": 6,
+            "endLine": 45,
+            "endColumn": 11
+          }
+        },
+        {
+          "name": "faultvalue",
+          "startLine": 51,
+          "endLine": 53,
+          "focus": {
+            "startLine": 52,
+            "startColumn": 9,
+            "endLine": 52,
+            "endColumn": 19
+          }
+        }
+      ]
+    },
+    "index.html": {
+      "regions": [
+        {
+          "name": "application-handleerror",
+          "startLine": 39,
+          "endLine": 60,
+          "focus": {
+            "startLine": 48,
+            "startColumn": 21,
+            "endLine": 48,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}
