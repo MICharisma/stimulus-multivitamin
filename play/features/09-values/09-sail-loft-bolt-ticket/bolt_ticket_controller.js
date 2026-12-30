@@ -31,7 +31,7 @@ export default class extends Controller {
     report(
       this.readingTarget,
       // region: hasmeshsizevalue
-      // focus: hasMeshSizeValue
+      // focus: this.hasMeshSizeValue
       `${textOf(this.boltNameTarget)} mesh ${JSON.stringify(this.meshSizeValue)}.`,
       `hasMeshSizeValue ${this.hasMeshSizeValue}.`,
       `Cloth ${JSON.stringify(this.clothNameValue)}.`,

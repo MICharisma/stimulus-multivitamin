@@ -24,7 +24,7 @@ export default class extends Controller {
   }
 
   // region: defaultprevented
-  // focus: defaultPrevented
+  // focus: event.defaultPrevented
   joinShare(event) {
     this.joinCount += 1
     const share = this.selectedShare

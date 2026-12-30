@@ -17,7 +17,7 @@ export default class extends Controller {
 
   note(event) {
     // region: defaultprevented
-    // focus: defaultPrevented
+    // focus: event.defaultPrevented
     this.readingTarget.textContent = `Wharf saw defaultPrevented ${event.defaultPrevented}. vessel ${event.detail.vessel}.`
     // endregion: defaultprevented
   }
