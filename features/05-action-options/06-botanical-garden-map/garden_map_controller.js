@@ -28,7 +28,7 @@ export default class extends Controller {
   // endregion: wheelevent-deltay
 
   // region: defaultprevented
-  // focus: defaultPrevented
+  // focus: event.defaultPrevented
   notePassiveWheel(event) {
     this.notesStatusTarget.textContent = `Trail notes scrolled (defaultPrevented=${event.defaultPrevented}). A :passive listener cannot cancel the wheel.`
   }

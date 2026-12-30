@@ -15,7 +15,7 @@
 const UNDER = "controllers"
 
 // region: importmap
-// focus: script[type=import
+// focus: script[type=importmap]
 export function readControllerSpecifiers() {
   const imports = JSON.parse(document.querySelector("script[type=importmap]").text).imports
   return Object.keys(imports).filter((key) => key.startsWith(`${UNDER}/`) && key.endsWith("_controller"))

@@ -19,7 +19,7 @@ export default class extends Controller {
   }
 
   // region: defaultprevented
-  // focus: defaultPrevented
+  // focus: event.defaultPrevented
   saveDraft(event) {
     this.saveCount += 1
     const stamp = new Date().toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", second: "2-digit" })
@@ -35,7 +35,7 @@ export default class extends Controller {
   }
 
   // region: defaultprevented-4
-  // focus: defaultPrevented
+  // focus: event.defaultPrevented
   findPassage(event) {
     const needle = this.findFieldTarget.value.trim().toLowerCase()
     const haystack = this.bodyTarget.value.toLowerCase()

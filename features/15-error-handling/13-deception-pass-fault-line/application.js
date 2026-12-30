@@ -42,7 +42,7 @@ application.logger = {
 }
 
 // region: application-handleerror
-// focus: throw
+// focus: throw new Error("reporter jammed")
 application.handleError = (error, message, detail) => {
   if (mode === "reporter-throws") {
     mode = "record"

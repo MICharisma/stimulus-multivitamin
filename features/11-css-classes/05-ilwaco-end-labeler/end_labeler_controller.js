@@ -38,7 +38,7 @@ export default class extends Controller {
       this.readingTarget,
       `${textOf(this.lineNameTarget)} ${how}.`,
       // region: hasjammedclass
-      // focus: hasJammedClass
+      // focus: this.hasJammedClass
       `hasJammedClass ${this.hasJammedClass}.`,
       `jammedClass ${this.hasJammedClass ? String(this.jammedClass) : "(missing)"}.`,
       `jammedClasses ${JSON.stringify(this.jammedClasses)}.`,

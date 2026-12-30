@@ -25,7 +25,7 @@ export default class extends Controller {
     const watch = this.application.getControllerForElementAndIdentifier(outer, "watch-flag")
     // endregion: getcontrollerforelementandidentifier
     // region: getcontrollerforelementandidentifier-4
-    // focus: shoreBell
+    // focus: getControllerForElementAndIdentifier(shore, "fog-bell")
     const missing = this.application.getControllerForElementAndIdentifier(outer, "shore-bell")
     const shoreBell = this.application.getControllerForElementAndIdentifier(shore, "fog-bell")
     const crossed = this.application.getControllerForElementAndIdentifier(inner, "watch-flag")

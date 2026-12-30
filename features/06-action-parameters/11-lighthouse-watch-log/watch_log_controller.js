@@ -17,7 +17,7 @@ export default class extends Controller {
     const field = event.target
     const typed = field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement ? field.value : ""
     // region: event-params
-    // focus: visitorName
+    // focus: event.params.visitorName
     const visitorName = event.params.visitorName === undefined ? "missing" : event.params.visitorName
     this.stampTarget.textContent = `Stamped the ${event.params.watchName} watch at ${event.params.stationName}. visitorName is ${visitorName}. Visitor field says ${typed}.`
     // endregion: event-params
@@ -25,7 +25,7 @@ export default class extends Controller {
 
   markBuoy(event) {
     // region: event-params-4
-    // focus: stationName
+    // focus: event.params.stationName
     const station = event.params.stationName === undefined ? "missing" : event.params.stationName
     this.stampTarget.textContent = `${event.params.buoyName} at ${event.params.bearingDegrees} degrees (${kindOf(event.params.bearingDegrees)}). stationName is ${station} on the buoy.`
     // endregion: event-params-4

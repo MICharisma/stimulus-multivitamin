@@ -23,7 +23,7 @@ export default class extends Controller {
   }
 
   // region: connect
-  // focus: subscribe
+  // focus: subscribe(this.symbolValue, (quote) => this.render(quote))
   connect() {
     this.unsubscribe = subscribe(this.symbolValue, (quote) => this.render(quote))
   }
